@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-11-27T03:35:04Z",
+ "generated_at": "2026-11-30T02:35:05Z",
  "city": "montreal",
  "city_label": "Montréal",
  "timezone": "America/Toronto",
  "demo": false,
  "window": {
-  "start": "2026-11-27",
-  "end": "2027-05-26"
+  "start": "2026-11-30",
+  "end": "2027-05-29"
  },
  "sources": [
   {
    "id": "ra",
    "ok": true,
-   "events": 198
+   "events": 164
   },
   {
    "id": "piknic",
@@ -29,12 +29,12 @@
   {
    "id": "mtelus",
    "ok": true,
-   "events": 19
+   "events": 18
   },
   {
    "id": "ticketmaster",
    "ok": true,
-   "events": 41
+   "events": 40
   }
  ],
  "venue_order": [
@@ -47,42 +47,34 @@
   "stereo-bar",
   "theatre-fairmount",
   "ausgang-plaza",
-  "salon-daome",
   "sat",
+  "salon-daome",
   "s-a-t",
   "systeme",
   "studio-td",
   "le-red-room",
   "vino-disco",
-  "union-francaise-de-montreal",
   "entrepots-dominion",
-  "batiment-7",
   "foufounes",
   "p-tit-ours",
   "l-escogriffe-bar-spectacle",
   "fonderie-darling",
   "le-balcon",
-  "la-recre",
   "la-sotterenea",
-  "nwhr",
-  "white-wall-studio",
-  "blue-room",
   "entre-nous",
-  "breakglass-studios",
-  "tba-montreal",
+  "nwhr",
+  "blue-room",
   "cabaret-berlin",
-  "esc",
   "le-ritz",
-  "cafe-social-b-hive",
   "club-soda",
+  "esc",
+  "sans-soleil",
   "100lux",
-  "barbossa",
   "ctrllab-art-house-and-gallery",
-  "foil-gallery",
+  "la-recre",
   "le-ministere",
   "red-roof-church",
-  "sans-soleil",
-  "tba-15-ontario-street-east",
+  "tba-5720-rue-st-andre",
   "tba-check-description"
  ],
  "venues": [
@@ -125,26 +117,6 @@
    ]
   },
   {
-   "id": "barbossa",
-   "name": "Barbossa",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "batiment-7",
-   "name": "Bâtiment 7",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
    "id": "blue-room",
    "name": "Blue Room",
    "type": "club",
@@ -155,28 +127,8 @@
    "genres": []
   },
   {
-   "id": "breakglass-studios",
-   "name": "Breakglass Studios",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
    "id": "cabaret-berlin",
    "name": "Cabaret Berlin",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "cafe-social-b-hive",
-   "name": "Café Social B Hive",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -232,16 +184,6 @@
    "name": "ESC",
    "type": "club",
    "tier": 2,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "foil-gallery",
-   "name": "Foil Gallery",
-   "type": "club",
-   "tier": 1,
    "capacity": null,
    "address": "",
    "url": "",
@@ -526,8 +468,8 @@
    "genres": []
   },
   {
-   "id": "tba-15-ontario-street-east",
-   "name": "TBA - 15 Ontario Street East",
+   "id": "tba-5720-rue-st-andre",
+   "name": "TBA - 5720 RUE St-André",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -538,16 +480,6 @@
   {
    "id": "tba-check-description",
    "name": "TBA - CHECK DESCRIPTION",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "tba-montreal",
-   "name": "TBA - Montreal",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -570,28 +502,8 @@
    ]
   },
   {
-   "id": "union-francaise-de-montreal",
-   "name": "Union Française de Montréal",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
    "id": "vino-disco",
    "name": "Vino Disco",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "white-wall-studio",
-   "name": "White Wall Studio",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -601,6 +513,16 @@
   }
  ],
  "artists": [
+  {
+   "id": "7az-1",
+   "name": "7AZ (1)",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
   {
    "id": "999adj",
    "name": "999ADJ",
@@ -619,16 +541,6 @@
    "popularity": 10,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485105569c1011ddd6d3cb00af9e",
-   "known": false
-  },
-  {
-   "id": "achel",
-   "name": "ACHEL",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/1e100c0996f1f738fd584e71f7bf6994/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -702,16 +614,6 @@
    "known": false
   },
   {
-   "id": "alexx7",
-   "name": "ALEXX7",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "alina",
    "name": "Alina (MTL)",
    "tier": 0,
@@ -782,26 +684,6 @@
    "known": false
   },
   {
-   "id": "anish-kumar",
-   "name": "Anish Kumar",
-   "tier": 0,
-   "score": 54,
-   "popularity": 54,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d20bc18a564f9303777882f4",
-   "known": false
-  },
-  {
-   "id": "anna-wilder",
-   "name": "ANNA WILDER",
-   "tier": 0,
-   "score": 12,
-   "popularity": 12,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178f1f60f7fd28f7d71df653dda",
-   "known": false
-  },
-  {
    "id": "anthea",
    "name": "Anthea",
    "tier": 0,
@@ -852,26 +734,6 @@
    "known": false
   },
   {
-   "id": "asha-4",
-   "name": "Asha (4)",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "askim",
-   "name": "AṢKIM",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "atelier-de-danse-waacking",
    "name": "ATELIER DE DANSE WAACKING",
    "tier": 0,
@@ -889,6 +751,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17846b2f165de9e8bcbea8eeacb",
+   "known": false
+  },
+  {
+   "id": "aurelie-schleger",
+   "name": "Aurélie Schleger",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -982,16 +854,6 @@
    "known": false
   },
   {
-   "id": "beathead",
-   "name": "Beathead",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178df594214074a34c4751386ec",
-   "known": false
-  },
-  {
    "id": "ben-ufo",
    "name": "Ben UFO",
    "tier": 0,
@@ -1062,16 +924,6 @@
    "known": false
   },
   {
-   "id": "bonobo",
-   "name": "Bonobo",
-   "tier": 0,
-   "score": 76,
-   "popularity": 76,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178c66e2d7422967d6f6f5ab905",
-   "known": false
-  },
-  {
    "id": "boogie-t",
    "name": "Boogie T",
    "tier": 0,
@@ -1079,16 +931,6 @@
    "popularity": 54,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178830745c7b90cace9c0d6c1e1",
-   "known": false
-  },
-  {
-   "id": "boomy",
-   "name": "Boomy",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851e84d68f7e825dded10e1bb3f",
    "known": false
   },
   {
@@ -1112,6 +954,16 @@
    "popularity": 43,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178abeb54b10aea6d18e1255692",
+   "known": false
+  },
+  {
+   "id": "breakcheck",
+   "name": "Breakcheck",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -1215,16 +1067,6 @@
    "known": false
   },
   {
-   "id": "chinamito",
-   "name": "CHINAMITO",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "chippy-nonstop",
    "name": "Chippy Nonstop",
    "tier": 0,
@@ -1275,16 +1117,6 @@
    "known": false
   },
   {
-   "id": "cidoine",
-   "name": "Cidoine",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "ciel",
    "name": "Ciel",
    "tier": 0,
@@ -1325,13 +1157,13 @@
    "known": false
   },
   {
-   "id": "clinton-sly",
-   "name": "Clinton Sly",
+   "id": "cmd",
+   "name": "CMD",
    "tier": 0,
-   "score": 19,
-   "popularity": 19,
+   "score": 0,
+   "popularity": 0,
    "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1784901711e439a95480dd12276",
+   "image": "https://i.scdn.co/image/ab67616d000048510c7ffe51a299cd59818b5c6f",
    "known": false
   },
   {
@@ -1375,36 +1207,6 @@
    "known": false
   },
   {
-   "id": "corinita",
-   "name": "Corinita",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "cpr-annie",
-   "name": "CPR Annie",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "crissemarqueur",
-   "name": "CrisseMarqueur",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "cuerpos",
    "name": "CUERPOS",
    "tier": 0,
@@ -1412,16 +1214,6 @@
    "popularity": 5,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178bdbaf6de27ed1a2b4d1de980",
-   "known": false
-  },
-  {
-   "id": "d-b-y",
-   "name": "D.B.Y.",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1787dd52de52c5d012076238356",
    "known": false
   },
   {
@@ -1475,16 +1267,6 @@
    "known": false
   },
   {
-   "id": "david-morales",
-   "name": "David Morales",
-   "tier": 0,
-   "score": 69,
-   "popularity": 69,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17895985c17f4964a0417da944b",
-   "known": false
-  },
-  {
    "id": "dawny",
    "name": "dawny",
    "tier": 0,
@@ -1525,16 +1307,6 @@
    "known": false
   },
   {
-   "id": "deiker-mora-birthday-sesh",
-   "name": "DEIKER MORA BIRTHDAY SESH",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "devault",
    "name": "Devault",
    "tier": 0,
@@ -1542,16 +1314,6 @@
    "popularity": 67,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178669860fe69ee33857a3bdeb6",
-   "known": false
-  },
-  {
-   "id": "dick-lee",
-   "name": "Dick Lee",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851708733921a26fc47766b78f6",
    "known": false
   },
   {
@@ -1572,16 +1334,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/217dda88979d0006cb2b4a0b31dd5907/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "distraction4ever",
-   "name": "distraction4ever",
-   "tier": 0,
-   "score": 21,
-   "popularity": 21,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17850516b911d8dae13fad9515d",
    "known": false
   },
   {
@@ -1775,6 +1527,16 @@
    "known": false
   },
   {
+   "id": "dusk-2",
+   "name": "dusk (2)",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "duza",
    "name": "DUZA",
    "tier": 0,
@@ -1838,8 +1600,8 @@
    "id": "elli-acula",
    "name": "Elli Acula",
    "tier": 0,
-   "score": 26,
-   "popularity": 26,
+   "score": 33,
+   "popularity": 33,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1780872487d91083cc94021dc23",
    "known": false
@@ -1852,6 +1614,16 @@
    "popularity": 86,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1783e75cf25e89d1ea730b48c73",
+   "known": false
+  },
+  {
+   "id": "emil-paquin",
+   "name": "Emil Paquin",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -1885,16 +1657,6 @@
    "known": false
   },
   {
-   "id": "esse-ran",
-   "name": "Esse Ran",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851a67e0ca0d596bd946391e6c8",
-   "known": false
-  },
-  {
    "id": "esther-cote",
    "name": "Esther Côté",
    "tier": 0,
@@ -1925,16 +1687,6 @@
    "known": false
   },
   {
-   "id": "famu",
-   "name": "FAMÜ",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/774e36026f51e1c0e1eeb74dddcdf4db/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
    "id": "fatboy-slim",
    "name": "Fatboy Slim",
    "tier": 0,
@@ -1942,16 +1694,6 @@
    "popularity": 83,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178c20ed3229eeced918966a009",
-   "known": false
-  },
-  {
-   "id": "fate-2",
-   "name": "Fate (2)",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -1972,16 +1714,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "ficilio",
-   "name": "Ficilio",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851050f519426dd0f834b5e82ab",
    "known": false
   },
   {
@@ -2045,16 +1777,6 @@
    "known": false
   },
   {
-   "id": "franky-rizardo",
-   "name": "Franky Rizardo",
-   "tier": 0,
-   "score": 79,
-   "popularity": 79,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17871d730a241b960a71e93483b",
-   "known": false
-  },
-  {
    "id": "fred-everything",
    "name": "Fred Everything",
    "tier": 0,
@@ -2085,16 +1807,6 @@
    "known": false
   },
   {
-   "id": "frits-wentink",
-   "name": "Frits Wentink",
-   "tier": 0,
-   "score": 37,
-   "popularity": 37,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178c65426d726b91d702250746e",
-   "known": false
-  },
-  {
    "id": "frost-children",
    "name": "Frost Children",
    "tier": 0,
@@ -2108,8 +1820,8 @@
    "id": "future-exit",
    "name": "Future Exit",
    "tier": 0,
-   "score": 30,
-   "popularity": 30,
+   "score": 28,
+   "popularity": 28,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17806af1c46fa4777d9710ad282",
    "known": false
@@ -2165,6 +1877,16 @@
    "known": false
   },
   {
+   "id": "gi-gi",
+   "name": "Gi Gi",
+   "tier": 0,
+   "score": 27,
+   "popularity": 27,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1788804ea06df701a052245fac8",
+   "known": false
+  },
+  {
    "id": "girl-ultra-montreal",
    "name": "Girl Ultra - Montréal",
    "tier": 0,
@@ -2192,16 +1914,6 @@
    "popularity": 38,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1784684efb3e87b99b6e79cb121",
-   "known": false
-  },
-  {
-   "id": "gonima",
-   "name": "gonima",
-   "tier": 0,
-   "score": 34,
-   "popularity": 34,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178bf1311546afbec3f9ed52bfb",
    "known": false
   },
   {
@@ -2235,16 +1947,6 @@
    "known": false
   },
   {
-   "id": "great-dain",
-   "name": "Great Dain",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1787e300894f28297e3916efee0",
-   "known": false
-  },
-  {
    "id": "groceries",
    "name": "Groceries",
    "tier": 0,
@@ -2262,16 +1964,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "guaiyaru",
-   "name": "GUAIYARU",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d2f493003fa96c5758a124e6",
    "known": false
   },
   {
@@ -2375,16 +2067,6 @@
    "known": false
   },
   {
-   "id": "hilel-lev",
-   "name": "Hilel Lev",
-   "tier": 0,
-   "score": 44,
-   "popularity": 44,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1786c7b4e3826fd588c46ac7747",
-   "known": false
-  },
-  {
    "id": "homesick",
    "name": "HomeSick",
    "tier": 0,
@@ -2437,16 +2119,6 @@
    "known": false
   },
   {
-   "id": "ian-asher",
-   "name": "Ian Asher",
-   "tier": 0,
-   "score": 91,
-   "popularity": 91,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d187406161b028580b4903c1",
-   "known": false
-  },
-  {
    "id": "ian-jackman",
    "name": "Ian Jackman",
    "tier": 0,
@@ -2454,26 +2126,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "icky-magdala",
-   "name": "Icky Magdala",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d0000485177429de03a29e10ebba58132",
-   "known": false
-  },
-  {
-   "id": "idhem",
-   "name": "IDHEM",
-   "tier": 0,
-   "score": 9,
-   "popularity": 9,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178dbd8cd9fb6d2366ddc9d1724",
    "known": false
   },
   {
@@ -2557,16 +2209,6 @@
    "known": false
   },
   {
-   "id": "inside-blur",
-   "name": "Inside Blur",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d47737204617b28c554072ff",
-   "known": false
-  },
-  {
    "id": "invt",
    "name": "INVT",
    "tier": 0,
@@ -2574,16 +2216,6 @@
    "popularity": 8,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178e79a7b87607d9a2118d97305",
-   "known": false
-  },
-  {
-   "id": "iration-steppas",
-   "name": "Iration Steppas",
-   "tier": 0,
-   "score": 31,
-   "popularity": 31,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178ade992e7a04424d7f201ff5a",
    "known": false
   },
   {
@@ -2680,16 +2312,6 @@
    "known": false
   },
   {
-   "id": "jen-cardini",
-   "name": "Jen Cardini",
-   "tier": 0,
-   "score": 42,
-   "popularity": 42,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d7c7de6782f5f79be339bd0e",
-   "known": false
-  },
-  {
    "id": "jersey",
    "name": "Jersey",
    "tier": 0,
@@ -2740,6 +2362,16 @@
    "known": false
   },
   {
+   "id": "jon-raja",
+   "name": "Jon Raja",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "joon",
    "name": "JOON",
    "tier": 0,
@@ -2757,16 +2389,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178880d66b183a36d13009c9e82",
-   "known": false
-  },
-  {
-   "id": "joseph-crime",
-   "name": "Joseph Crime",
-   "tier": 0,
-   "score": 17,
-   "popularity": 17,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17882b3700f4bd2cf5aaf472e23",
    "known": false
   },
   {
@@ -2844,16 +2466,6 @@
    ],
    "image": "https://i.scdn.co/image/ab6761610000f17865eb52c5da399f337626be07",
    "known": true
-  },
-  {
-   "id": "key-watch",
-   "name": "key watch",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1782f3c86982c6c99389d4979e4",
-   "known": false
   },
   {
    "id": "kid-francescoli",
@@ -2936,6 +2548,16 @@
    "known": false
   },
   {
+   "id": "kruelty",
+   "name": "KRUELTY",
+   "tier": 0,
+   "score": 57,
+   "popularity": 57,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178ba38f5b72fd429cfeded2b68",
+   "known": false
+  },
+  {
    "id": "l-ultime-soiree-disco-chic",
    "name": "L'Ultime Soirée Disco Chic",
    "tier": 0,
@@ -2986,16 +2608,6 @@
    "known": false
   },
   {
-   "id": "layton-giordani",
-   "name": "Layton Giordani",
-   "tier": 0,
-   "score": 71,
-   "popularity": 71,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1781c4a89caa76ae4f1d3232f61",
-   "known": false
-  },
-  {
    "id": "layz",
    "name": "Layz",
    "tier": 0,
@@ -3003,16 +2615,6 @@
    "popularity": 46,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178ca559f088e7842c0e7d6af07",
-   "known": false
-  },
-  {
-   "id": "les-soirees-systeme",
-   "name": "Les Soirées Système",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -3076,16 +2678,6 @@
    "known": false
   },
   {
-   "id": "lou-celsius",
-   "name": "Lou Celsius",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "loukeman",
    "name": "Loukeman",
    "tier": 0,
@@ -3103,16 +2695,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d000048519c645704462f654593e32c25",
-   "known": false
-  },
-  {
-   "id": "lulu-lamontagne-unbecoming-single-release",
-   "name": "Lulu Lamontagne — 'Unbecoming' Single Release",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -3209,20 +2791,10 @@
    "id": "manuel-falardeau",
    "name": "Manuel Falardeau",
    "tier": 0,
-   "score": 36,
-   "popularity": 36,
+   "score": 33,
+   "popularity": 33,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17887537f746042c1867ee666d3",
-   "known": false
-  },
-  {
-   "id": "maral",
-   "name": "Maral",
-   "tier": 0,
-   "score": 14,
-   "popularity": 14,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1784f5e85d1d56b2182116fc502",
    "known": false
   },
   {
@@ -3246,16 +2818,6 @@
    "popularity": 19,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178235789022269e039261304b8",
-   "known": false
-  },
-  {
-   "id": "marnigurl",
-   "name": "Marnigurl",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -3309,26 +2871,6 @@
    "known": false
   },
   {
-   "id": "melek",
-   "name": "Melek",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/810cbd517e1f74c7e69f12c0eaab8b30/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "metizo",
-   "name": "Metizo",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d000048512ce7779997c675d469986be5",
-   "known": false
-  },
-  {
    "id": "mezz",
    "name": "Mezz",
    "tier": 0,
@@ -3366,16 +2908,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17825016c5b04cfec1fcff062e3",
-   "known": false
-  },
-  {
-   "id": "milsif",
-   "name": "MilSif",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -3419,16 +2951,6 @@
    "known": false
   },
   {
-   "id": "mnsa",
-   "name": "MNSA",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "modal-nodes",
    "name": "Modal Nodes",
    "tier": 0,
@@ -3456,16 +2978,6 @@
    "popularity": 35,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17891ba43e80257e53f27b66ba8",
-   "known": false
-  },
-  {
-   "id": "monitors",
-   "name": "Monitors",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1786c0ac37bfb089b684040948d",
    "known": false
   },
   {
@@ -3516,26 +3028,6 @@
    "popularity": 46,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/5afdd90ed961718c0c7197f16b22d67e/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "myfanwy",
-   "name": "myfanwy",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "nadim-maghzal",
-   "name": "Nadim Maghzal",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -3689,16 +3181,6 @@
    "known": false
   },
   {
-   "id": "o-b-f",
-   "name": "O.B.F",
-   "tier": 0,
-   "score": 58,
-   "popularity": 58,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1782c870d65a4841b3f91d98f94",
-   "known": false
-  },
-  {
    "id": "objekt",
    "name": "Objekt",
    "tier": 0,
@@ -3739,16 +3221,6 @@
    "known": false
   },
   {
-   "id": "olympe4000",
-   "name": "Olympe4000",
-   "tier": 0,
-   "score": 16,
-   "popularity": 16,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1782b84bd65a2e74587b6504e9a",
-   "known": false
-  },
-  {
    "id": "orion-4",
    "name": "orion (4)",
    "tier": 0,
@@ -3762,8 +3234,8 @@
    "id": "oshana",
    "name": "Oshana",
    "tier": 0,
-   "score": 10,
-   "popularity": 10,
+   "score": 12,
+   "popularity": 12,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485190c5c539a718c940f815643e",
    "known": false
@@ -3821,16 +3293,6 @@
   {
    "id": "p3co",
    "name": "P3CO",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "paper-skies-greyscale",
-   "name": "PAPER SKIES - GREYSCALE",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -3899,16 +3361,6 @@
    "known": false
   },
   {
-   "id": "plier-baggage",
-   "name": "Plier Baggage",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "pom-1",
    "name": "POM (1)",
    "tier": 0,
@@ -3926,16 +3378,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "pretty-privilege",
-   "name": "Pretty Privilege",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851d2f3e23dcf1551ec98c91921",
    "known": false
   },
   {
@@ -4152,16 +3594,6 @@
    "known": false
   },
   {
-   "id": "saliah",
-   "name": "Saliah",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1783d39f1872eecfa17fe445f1f",
-   "known": false
-  },
-  {
    "id": "salome",
    "name": "SALOME",
    "tier": 0,
@@ -4189,16 +3621,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "sara-lazz",
-   "name": "SARA LAZZ",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -4282,16 +3704,6 @@
    "known": false
   },
   {
-   "id": "simbasol",
-   "name": "Simbasōl",
-   "tier": 0,
-   "score": 31,
-   "popularity": 31,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178d99988fd3b68e8df80e09f08",
-   "known": false
-  },
-  {
    "id": "simply-city",
    "name": "Simply City",
    "tier": 0,
@@ -4352,18 +3764,18 @@
    "known": false
   },
   {
-   "id": "solar-punk",
-   "name": "Solar Punk",
+   "id": "solstice-noir",
+   "name": "Solstice Noir",
    "tier": 0,
-   "score": 0,
-   "popularity": 0,
+   "score": 8,
+   "popularity": null,
    "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d000048512700c1a9e943dccee4c67e01",
+   "image": "",
    "known": false
   },
   {
-   "id": "solstice-noir",
-   "name": "Solstice Noir",
+   "id": "somebody3lse",
+   "name": "somebody3lse",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -4382,16 +3794,6 @@
    "known": false
   },
   {
-   "id": "stazia",
-   "name": "Stazia",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178277b980ae303d54f1ddb2d57",
-   "known": false
-  },
-  {
    "id": "stef-agostino",
    "name": "Stef Agostino",
    "tier": 0,
@@ -4405,20 +3807,10 @@
    "id": "stoned-level",
    "name": "Stoned Level",
    "tier": 0,
-   "score": 39,
-   "popularity": 39,
+   "score": 38,
+   "popularity": 38,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17865af213630ba3942b46a0fc6",
-   "known": false
-  },
-  {
-   "id": "sugar",
-   "name": "Sugar",
-   "tier": 0,
-   "score": 45,
-   "popularity": 45,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178befa0bdb911335018ba7c321",
    "known": false
   },
   {
@@ -4459,16 +3851,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "sydney-sarayeva",
-   "name": "Sydney Sarayeva",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1781d1d8e1784ca67ede5bfda17",
    "known": false
   },
   {
@@ -4524,16 +3906,6 @@
   {
    "id": "terre",
    "name": "Terre",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "teykirisi",
-   "name": "Teykirisi",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -4632,16 +4004,6 @@
    "known": false
   },
   {
-   "id": "tupi-collective",
-   "name": "Tupi Collective",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "turtle-nex",
    "name": "turtle nex",
    "tier": 0,
@@ -4659,26 +4021,6 @@
    "popularity": 69,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178a8b8bb3cdad637364db0b269",
-   "known": false
-  },
-  {
-   "id": "ultreme",
-   "name": "Ultreme",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "ume",
-   "name": "UME (CAN)",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -4722,16 +4064,6 @@
    "known": false
   },
   {
-   "id": "vampire-disko-debut-at-cabaret",
-   "name": "VAMPIRE DISKO DEBUT AT CABARET",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "vandelux",
    "name": "Vandelux (DJ set)",
    "tier": 0,
@@ -4752,16 +4084,6 @@
    "known": false
   },
   {
-   "id": "venus-in-foil",
-   "name": "Venus in Foil",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "vibran",
    "name": "VIBRAN",
    "tier": 0,
@@ -4779,6 +4101,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485171b8687bfb14ff59457053e0",
+   "known": false
+  },
+  {
+   "id": "vike-king",
+   "name": "VIKE KING",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -4809,16 +4141,6 @@
    "popularity": 0,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/af7803ab09bc75a0b6efc6ac42efbc18/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "wetdogg",
-   "name": "wetdogg",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -4882,16 +4204,6 @@
    "known": false
   },
   {
-   "id": "yvnni",
-   "name": "YVNNI",
-   "tier": 0,
-   "score": 10,
-   "popularity": 10,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1780956aae884c43627827eb0ea",
-   "known": false
-  },
-  {
    "id": "zac-martel",
    "name": "Zac Martel",
    "tier": 0,
@@ -4899,16 +4211,6 @@
    "popularity": 27,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17844b3e8e77782a2c48de28f4b",
-   "known": false
-  },
-  {
-   "id": "zaidokhi",
-   "name": "Zaidokhi",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178326ac877c6976b0f90772c6f",
    "known": false
   },
   {
@@ -4922,13 +4224,13 @@
    "known": false
   },
   {
-   "id": "zeina",
-   "name": "Zeina",
+   "id": "zi",
+   "name": "zi!",
    "tier": 0,
-   "score": 61,
-   "popularity": 61,
+   "score": 8,
+   "popularity": null,
    "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178a58d1a152ad0ee87b6001ff7",
+   "image": "",
    "known": false
   },
   {
@@ -4943,1906 +4245,6 @@
   }
  ],
  "events": [
-  {
-   "id": "1ada259b9fc8",
-   "title": "Ian Asher",
-   "venue_id": "new-city-gas",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "ian-asher",
-     "name": "Ian Asher",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://newcitygas.com/event/ian-asher-208811/",
-   "event_url": "https://ra.co/events/2554723",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2554723"
-    },
-    {
-     "id": "new_city_gas",
-     "url": "https://newcitygas.com/event/ian-asher-208811/"
-    }
-   ],
-   "interest": {
-    "score": 84,
-    "tier": 3,
-    "reasons": [
-     "tête d'affiche : Ian Asher (91)",
-     "lieu : New City Gas (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "bef711e1fbec",
-   "title": "27 Years of Stereo: Franky Rizardo - Manu",
-   "venue_id": "stereo",
-   "night": "2026-11-27",
-   "start": "2026-11-27T23:59:00.000",
-   "end": "2026-11-28T08:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "franky-rizardo",
-     "name": "Franky Rizardo",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "deep house",
-    "electro"
-   ],
-   "families": [
-    "House",
-    "Électro & bass"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2570205",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2570205"
-    }
-   ],
-   "interest": {
-    "score": 75,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Franky Rizardo (79)",
-     "lieu : Stereo (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "ac36e221250e",
-   "title": "Bonobo - Distance In Static (Live)",
-   "venue_id": "mtelus",
-   "night": "2026-11-27",
-   "start": "2026-11-27T20:00:00.000",
-   "end": "2026-11-27T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "bonobo",
-     "name": "Bonobo",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "anish-kumar",
-     "name": "Anish Kumar",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "electronica"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://www.ticketmaster.ca/event/310064C38979357F?lang=fr-ca&brand=mtelus",
-   "event_url": "https://ra.co/events/2589329",
-   "image": "https://images.ctfassets.net/3yxl57nu0yl4/7bq4z4ViVLkLCLyb6s2kh5/08d3b98763833c147aed0df566907f84/Bonobo.png",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2589329"
-    },
-    {
-     "id": "mtelus",
-     "url": "https://evenko.ca/fr/evenements/mtelus/bonobo?code=e008607"
-    },
-    {
-     "id": "ticketmaster",
-     "url": "https://www.ticketmaster.ca/bonobo-distance-in-static-live-north-montreal-quebec-11-27-2026/event/310064C38979357F"
-    }
-   ],
-   "interest": {
-    "score": 61,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Bonobo (76)",
-     "lieu : MTELUS (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "badc7209db6b",
-   "title": "Zeina, Ostrich",
-   "venue_id": "salon-daome",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:30:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "zeina",
-     "name": "Zeina",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "ostrich",
-     "name": "Ostrich",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "house",
-    "deep house"
-   ],
-   "families": [
-    "Techno",
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2568610",
-   "event_url": "https://ra.co/events/2568610",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2568610"
-    }
-   ],
-   "interest": {
-    "score": 56,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Zeina (61)",
-     "lieu : Salon Daome (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "bebd79585fef",
-   "title": "IDHEM x HALO x .ape x ACHEL x Offstat x Peypo x ZEHD",
-   "venue_id": "union-francaise-de-montreal",
-   "night": "2026-11-27",
-   "start": "2026-11-27T20:00:00.000",
-   "end": "2026-11-27T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "halo",
-     "name": "HALO",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "idhem",
-     "name": "IDHEM",
-     "billing": "support"
-    },
-    {
-     "artist_id": "achel",
-     "name": "ACHEL",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "pop",
-    "electronica"
-   ],
-   "families": [
-    "Pop & club",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2573628",
-   "event_url": "https://ra.co/events/2573628",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2573628"
-    }
-   ],
-   "interest": {
-    "score": 52,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : HALO (64)",
-     "lieu : Union Française de Montréal (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "dcde17f27370",
-   "title": "ALL NIGHT x Dure Vie — Jen Cardini • Olympe4000 • Metizo • Evita",
-   "venue_id": "sat",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T05:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "jen-cardini",
-     "name": "Jen Cardini",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "evita",
-     "name": "Evita",
-     "billing": "support"
-    },
-    {
-     "artist_id": "olympe4000",
-     "name": "Olympe4000",
-     "billing": "support"
-    },
-    {
-     "artist_id": "metizo",
-     "name": "Metizo",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "ambient",
-    "trance",
-    "techno",
-    "club",
-    "house",
-    "minimal techno"
-   ],
-   "families": [
-    "Techno",
-    "House",
-    "Trance & hard",
-    "Pop & club",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2566044",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2566044"
-    }
-   ],
-   "interest": {
-    "score": 42,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : Jen Cardini (42)",
-     "lieu : SAT (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "0e7b120a5862",
-   "title": "Cidoine & Friends W/Frits Wentink",
-   "venue_id": "la-recre",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "frits-wentink",
-     "name": "Frits Wentink",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "cidoine",
-     "name": "Cidoine",
-     "billing": "support"
-    },
-    {
-     "artist_id": "wetdogg",
-     "name": "wetdogg",
-     "billing": "support"
-    },
-    {
-     "artist_id": "silktits",
-     "name": "Silktits",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house",
-    "electro"
-   ],
-   "families": [
-    "House",
-    "Électro & bass"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2545138",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2545138"
-    }
-   ],
-   "interest": {
-    "score": 33,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Frits Wentink (37)",
-     "lieu : La Récré (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "fc2552b1f813",
-   "title": "NOS: Moonrise - Simbasōl // FAMÜ // Kbob",
-   "venue_id": "nwhr",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T07:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "simbasol",
-     "name": "Simbasōl",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "famu",
-     "name": "FAMÜ",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "progressive house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2576033",
-   "event_url": "https://ra.co/events/2576033",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2576033"
-    }
-   ],
-   "interest": {
-    "score": 28,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Simbasōl (31)",
-     "lieu : NWHR (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "d9d477d52455",
-   "title": "homeby6 3 YEAR ANNIVERSARY RAVE",
-   "venue_id": "tba-montreal",
-   "night": "2026-11-27",
-   "start": "2026-11-27T23:00:00.000",
-   "end": "2026-11-28T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "runa",
-     "name": "Runa",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "distraction4ever",
-     "name": "distraction4ever",
-     "billing": "support"
-    },
-    {
-     "artist_id": "maral",
-     "name": "Maral",
-     "billing": "support"
-    },
-    {
-     "artist_id": "h1bou",
-     "name": "h1bou",
-     "billing": "support"
-    },
-    {
-     "artist_id": "corinita",
-     "name": "Corinita",
-     "billing": "support"
-    },
-    {
-     "artist_id": "askim",
-     "name": "AṢKIM",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2585220",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2585220"
-    }
-   ],
-   "interest": {
-    "score": 23,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Runa (22)",
-     "lieu : TBA - Montreal (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "4f85940728bc",
-   "title": "GABA Collective invites UME",
-   "venue_id": "bar-datcha",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "ume",
-     "name": "UME (CAN)",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "club",
-    "latin bass"
-   ],
-   "families": [
-    "Afro & latin",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2575146",
-   "event_url": "https://ra.co/events/2575146",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2575146"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : UME (CAN) (8)",
-     "lieu : Bar Datcha (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "a6f300a382a4",
-   "title": "LATEX. // BLASPHEMY // MONTREAL",
-   "venue_id": "esc",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "crissemarqueur",
-     "name": "CrisseMarqueur",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "cuerpos",
-     "name": "CUERPOS",
-     "billing": "support"
-    },
-    {
-     "artist_id": "pretty-privilege",
-     "name": "Pretty Privilege",
-     "billing": "support"
-    },
-    {
-     "artist_id": "ficilio",
-     "name": "Ficilio",
-     "billing": "support"
-    },
-    {
-     "artist_id": "boomy",
-     "name": "Boomy",
-     "billing": "support"
-    },
-    {
-     "artist_id": "marnigurl",
-     "name": "Marnigurl",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2576025",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2576025"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : CrisseMarqueur (8)",
-     "lieu : ESC (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "13f4c9fc5650",
-   "title": "Monitors b2b Napo Lugo - Kressel (Live) - Staziä",
-   "venue_id": "stereo-bar",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "monitors",
-     "name": "Monitors",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "napo-lugo",
-     "name": "Napo Lugo",
-     "billing": "support"
-    },
-    {
-     "artist_id": "stazia",
-     "name": "Stazia",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2575333",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2575333"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Monitors (0)",
-     "lieu : Stereo Bar (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "50d8006af03f",
-   "title": "PAPER SKIES - GREYSCALE",
-   "venue_id": "newspeak",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "paper-skies-greyscale",
-     "name": "PAPER SKIES - GREYSCALE",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "dubstep"
-   ],
-   "families": [
-    "Électro & bass"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2570958",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2570958"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : PAPER SKIES - GREYSCALE (8)",
-     "lieu : Newspeak (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "b1047b31e813",
-   "title": "Ambient Book Club",
-   "venue_id": "foil-gallery",
-   "night": "2026-11-27",
-   "start": "2026-11-27T19:00:00.000",
-   "end": "2026-11-27T21:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "teykirisi",
-     "name": "Teykirisi",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "ambient"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2593127",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2593127"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Teykirisi (8)",
-     "lieu : Foil Gallery (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "ef9cd46c75fa",
-   "title": "Electric Avenues",
-   "venue_id": "barbossa",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "venus-in-foil",
-     "name": "Venus in Foil",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "myfanwy",
-     "name": "myfanwy",
-     "billing": "support"
-    },
-    {
-     "artist_id": "nicky",
-     "name": "nicky_",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "bass",
-    "club"
-   ],
-   "families": [
-    "Électro & bass",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2589888",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2589888"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Venus in Foil (8)",
-     "lieu : Barbossa (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "162a78774c3a",
-   "title": "Festival Triste x Humidex Records",
-   "venue_id": "systeme",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "lou-celsius",
-     "name": "Lou Celsius",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "fate-2",
-     "name": "Fate (2)",
-     "billing": "support"
-    },
-    {
-     "artist_id": "asha-4",
-     "name": "Asha (4)",
-     "billing": "support"
-    },
-    {
-     "artist_id": "esse-ran",
-     "name": "Esse Ran",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "bass",
-    "dub techno",
-    "dub",
-    "breakbeat"
-   ],
-   "families": [
-    "Techno",
-    "Électro & bass",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2563871",
-   "event_url": "https://ra.co/events/2563871",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2563871"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Lou Celsius (8)",
-     "lieu : Système (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "e95c3ef3249f",
-   "title": "Lulu Lamontagne — 'Unbecoming' Single Release with Plier Baggage + Great Dain",
-   "venue_id": "breakglass-studios",
-   "night": "2026-11-27",
-   "start": "2026-11-27T19:30:00.000",
-   "end": "2026-11-28T00:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "lulu-lamontagne-unbecoming-single-release",
-     "name": "Lulu Lamontagne — 'Unbecoming' Single Release",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "plier-baggage",
-     "name": "Plier Baggage",
-     "billing": "support"
-    },
-    {
-     "artist_id": "great-dain",
-     "name": "Great Dain",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "post-punk"
-   ],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2575180",
-   "event_url": "https://ra.co/events/2575180",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2575180"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Lulu Lamontagne — 'Unbecoming' Single Release (8)",
-     "lieu : Breakglass Studios (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "bd0026b2bd35",
-   "title": "NICHE PARTY",
-   "venue_id": "tba-15-ontario-street-east",
-   "night": "2026-11-27",
-   "start": "2026-11-27T21:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "alexx7",
-     "name": "ALEXX7",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "pop",
-    "techno"
-   ],
-   "families": [
-    "Techno",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2583026",
-   "event_url": "https://ra.co/events/2583026",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2583026"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : ALEXX7 (8)",
-     "lieu : TBA - 15 Ontario Street East (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "0605f010b808",
-   "title": "Vino Disco Fridays: MilSif & Friends",
-   "venue_id": "vino-disco",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "milsif",
-     "name": "MilSif",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2572163",
-   "event_url": "https://ra.co/events/2572163",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2572163"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : MilSif (8)",
-     "lieu : Vino Disco (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "2b5cd9ce273b",
-   "title": "Berkaï / CINQ MARS b2b JULIAN VASQUEZ",
-   "venue_id": "blue-room",
-   "night": "2026-11-27",
-   "start": "2026-11-27T22:00:00.000",
-   "end": "2026-11-28T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "berkai",
-     "name": "Berkaï",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "electronica"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2591952",
-   "event_url": "https://ra.co/events/2591952",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2591952"
-    }
-   ],
-   "interest": {
-    "score": 6,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Berkaï (0)",
-     "lieu : Blue Room (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "fcc81dbf6c8c",
-   "title": "[DSTRKT] Layton Giordani",
-   "venue_id": "new-city-gas",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "layton-giordani",
-     "name": "Layton Giordani",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "anna-wilder",
-     "name": "ANNA WILDER",
-     "billing": "support"
-    },
-    {
-     "artist_id": "sara-lazz",
-     "name": "SARA LAZZ",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "electro"
-   ],
-   "families": [
-    "Électro & bass"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://newcitygas.com/event/layton-giordani-202728/",
-   "event_url": "https://ra.co/events/2517862",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2517862"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2570972"
-    },
-    {
-     "id": "new_city_gas",
-     "url": "https://newcitygas.com/event/layton-giordani-202728/"
-    }
-   ],
-   "interest": {
-    "score": 69,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Layton Giordani (71)",
-     "lieu : New City Gas (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "48a90681884c",
-   "title": "27 Years of Stereo: David Morales (All Night Long)",
-   "venue_id": "stereo",
-   "night": "2026-11-28",
-   "start": "2026-11-28T23:59:00.000",
-   "end": "2026-11-29T09:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "david-morales",
-     "name": "David Morales",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2570208",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2570208"
-    }
-   ],
-   "interest": {
-    "score": 68,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : David Morales (69)",
-     "lieu : Stereo (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "43e3820bea49",
-   "title": "Hilel Lev (All Night Long)",
-   "venue_id": "stereo-bar",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "hilel-lev",
-     "name": "Hilel Lev",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2575336",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2575336"
-    }
-   ],
-   "interest": {
-    "score": 50,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : Hilel Lev (44)",
-     "lieu : Stereo Bar (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "02629c81f930",
-   "title": "Bridges to Dub presents: Dubwise Sessions 5 with OBF x Iration Steppas",
-   "venue_id": "batiment-7",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "o-b-f",
-     "name": "O.B.F",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "iration-steppas",
-     "name": "Iration Steppas",
-     "billing": "support"
-    },
-    {
-     "artist_id": "runa",
-     "name": "Runa",
-     "billing": "support"
-    },
-    {
-     "artist_id": "clinton-sly",
-     "name": "Clinton Sly",
-     "billing": "support"
-    },
-    {
-     "artist_id": "asha-4",
-     "name": "Asha (4)",
-     "billing": "support"
-    },
-    {
-     "artist_id": "icky-magdala",
-     "name": "Icky Magdala",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "bass",
-    "dub"
-   ],
-   "families": [
-    "Électro & bass",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2567830",
-   "event_url": "https://ra.co/events/2567830",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2567830"
-    }
-   ],
-   "interest": {
-    "score": 48,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : O.B.F (58)",
-     "lieu : Bâtiment 7 (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "772e54a2ecc0",
-   "title": "Sugar + CPR Annie + wetdogg + DJ Frog",
-   "venue_id": "systeme",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "sugar",
-     "name": "Sugar",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "dj-frog",
-     "name": "DJ Frog",
-     "billing": "support"
-    },
-    {
-     "artist_id": "cpr-annie",
-     "name": "CPR Annie",
-     "billing": "support"
-    },
-    {
-     "artist_id": "wetdogg",
-     "name": "wetdogg",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "ebm",
-    "electro",
-    "house",
-    "acid",
-    "minimal",
-    "minimal techno"
-   ],
-   "families": [
-    "Techno",
-    "House",
-    "Électro & bass",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2563872",
-   "event_url": "https://ra.co/events/2563872",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2563872"
-    }
-   ],
-   "interest": {
-    "score": 38,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Sugar (45)",
-     "lieu : Système (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "e440119523e5",
-   "title": "Chrystalis with kore, gonima, Vivian Li, Owen Gilbride",
-   "venue_id": "white-wall-studio",
-   "night": "2026-11-28",
-   "start": "2026-11-28T19:30:00.000",
-   "end": "2026-11-28T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "gonima",
-     "name": "gonima",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "vivian-li",
-     "name": "Vivian Li",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "ambient",
-    "idm"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2564165",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2564165"
-    }
-   ],
-   "interest": {
-    "score": 30,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : gonima (34)",
-     "lieu : White Wall Studio (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "f08a2830c721",
-   "title": "Interdependence Sunset Session Montréal",
-   "venue_id": "cafe-social-b-hive",
-   "night": "2026-11-28",
-   "start": "2026-11-28T18:00:00.000",
-   "end": "2026-11-28T22:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "joseph-crime",
-     "name": "Joseph Crime",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "zaidokhi",
-     "name": "Zaidokhi",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "progressive house",
-    "deep house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2552798",
-   "event_url": "https://ra.co/events/2552798",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2552798"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Joseph Crime (17)",
-     "lieu : Café Social B Hive (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "6557b62d4007",
-   "title": "Laylit #154 with Saliah (UK)",
-   "venue_id": "ausgang-plaza",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "mnsa",
-     "name": "MNSA",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "nadim-maghzal",
-     "name": "Nadim Maghzal",
-     "billing": "support"
-    },
-    {
-     "artist_id": "saliah",
-     "name": "Saliah",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "club"
-   ],
-   "families": [
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2547668",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2547668"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : MNSA (8)",
-     "lieu : Ausgang Plaza (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "f9bd0aa2d7fd",
-   "title": "T.I.T.S",
-   "venue_id": "salon-daome",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:30:00.000",
-   "end": "2026-11-29T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "ccil",
-     "name": "ccil",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "no-police",
-     "name": "No Police",
-     "billing": "support"
-    },
-    {
-     "artist_id": "inside-blur",
-     "name": "Inside Blur",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "house",
-    "trance",
-    "electro"
-   ],
-   "families": [
-    "Techno",
-    "House",
-    "Électro & bass",
-    "Trance & hard"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2568611",
-   "event_url": "https://ra.co/events/2568611",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2568611"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : ccil (8)",
-     "lieu : Salon Daome (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "5a900c8f23f5",
-   "title": "Vino Disco Saturdays: Ultreme, Tali Rose, YVNNI, Giuliano (EXTENDED 6AM)",
-   "venue_id": "vino-disco",
-   "night": "2026-11-28",
-   "start": "2026-11-28T20:00:00.000",
-   "end": "2026-11-29T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "yvnni",
-     "name": "YVNNI",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "ultreme",
-     "name": "Ultreme",
-     "billing": "support"
-    },
-    {
-     "artist_id": "tali-rose",
-     "name": "Tali Rose",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2572167",
-   "event_url": "https://ra.co/events/2572167",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2572167"
-    }
-   ],
-   "interest": {
-    "score": 13,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : YVNNI (10)",
-     "lieu : Vino Disco (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "0e074581c165",
-   "title": "Church of AlpaKa 3.0 - Techno / Psy",
-   "venue_id": "esc",
-   "night": "2026-11-28",
-   "start": "2026-11-28T21:00:00.000",
-   "end": "2026-11-29T07:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "beathead",
-     "name": "Beathead",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "solar-punk",
-     "name": "Solar Punk",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "psytrance"
-   ],
-   "families": [
-    "Techno",
-    "Trance & hard"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2579320",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2579320"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Beathead (0)",
-     "lieu : ESC (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "e109902824ea",
-   "title": "GUAIYARU / CHINAMITO & DEIKER MORA BIRTHDAY SESH",
-   "venue_id": "blue-room",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "chinamito",
-     "name": "CHINAMITO",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "deiker-mora-birthday-sesh",
-     "name": "DEIKER MORA BIRTHDAY SESH",
-     "billing": "support"
-    },
-    {
-     "artist_id": "guaiyaru",
-     "name": "GUAIYARU",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "electronica",
-    "tech house"
-   ],
-   "families": [
-    "House",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2591945",
-   "event_url": "https://ra.co/events/2591945",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2591945"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : CHINAMITO (8)",
-     "lieu : Blue Room (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "a4e73541f946",
-   "title": "NONSTOP: Sydney Sarayeva, Kridelka, Hey: Albert, Benji b2b Colmee, DUROCHER",
-   "venue_id": "bar-datcha",
-   "night": "2026-11-28",
-   "start": "2026-11-28T23:00:00.000",
-   "end": "2026-11-29T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "sydney-sarayeva",
-     "name": "Sydney Sarayeva",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "durocher",
-     "name": "DUROCHER",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "club",
-    "electronica",
-    "house"
-   ],
-   "families": [
-    "House",
-    "Pop & club",
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2565064",
-   "event_url": "https://ra.co/events/2565064",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2565064"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Sydney Sarayeva (0)",
-     "lieu : Bar Datcha (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "c040074fd212",
-   "title": "Suray Sertin - Montréal",
-   "venue_id": "newspeak",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "dick-lee",
-     "name": "Dick Lee",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "melek",
-     "name": "Melek",
-     "billing": "support"
-    },
-    {
-     "artist_id": "key-watch",
-     "name": "key watch",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house",
-    "garage"
-   ],
-   "families": [
-    "House",
-    "Électro & bass"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2554959",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2554959"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Dick Lee (0)",
-     "lieu : Newspeak (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "e8dd5c941fd8",
-   "title": "VAMPIRE DISKO DEBUT AT CABARET",
-   "venue_id": "cabaret-berlin",
-   "night": "2026-11-28",
-   "start": "2026-11-28T22:00:00.000",
-   "end": "2026-11-29T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "vampire-disko-debut-at-cabaret",
-     "name": "VAMPIRE DISKO DEBUT AT CABARET",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2583359",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2583359"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : VAMPIRE DISKO DEBUT AT CABARET (8)",
-     "lieu : Cabaret Berlin (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "6262d8cef8b2",
-   "title": "EAVESDROP",
-   "venue_id": "breakglass-studios",
-   "night": "2026-11-29",
-   "start": "2026-11-29T14:00:00.000",
-   "end": "2026-11-29T20:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "dj-frog",
-     "name": "DJ Frog",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "s-talbot",
-     "name": "s.talbot",
-     "billing": "support"
-    },
-    {
-     "artist_id": "d-b-y",
-     "name": "D.B.Y.",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "ambient",
-    "downtempo"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2585115",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2585115"
-    }
-   ],
-   "interest": {
-    "score": 23,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : DJ Frog (23)",
-     "lieu : Breakglass Studios (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "ed6975fad051",
-   "title": "Dahomey T-Dance - Don Barbarino, Uzi, Pattes de Velour",
-   "venue_id": "salon-daome",
-   "night": "2026-11-29",
-   "start": "2026-11-29T18:00:00.000",
-   "end": "2026-11-29T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "uzi-soulmeka",
-     "name": "UZI (Soulmeka)",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "don-barbarino",
-     "name": "Don Barbarino",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2577391",
-   "event_url": "https://ra.co/events/2577391",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2577391"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : UZI (Soulmeka) (8)",
-     "lieu : Salon Daome (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "f577820c9e20",
-   "title": "Tupi Collective",
-   "venue_id": "systeme",
-   "night": "2026-11-29",
-   "start": "2026-11-29T18:00:00.000",
-   "end": "2026-11-30T01:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "tupi-collective",
-     "name": "Tupi Collective",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2572226",
-   "event_url": "https://ra.co/events/2572226",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2572226"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Tupi Collective (8)",
-     "lieu : Système (palier 1)"
-    ]
-   }
-  },
   {
    "id": "cdf5e908be82",
    "title": "Baby Jane - Montréal",
@@ -8325,6 +5727,47 @@
    }
   },
   {
+   "id": "c41f0387912c",
+   "title": "Techno Crudo X ESC",
+   "venue_id": "esc",
+   "night": "2026-12-05",
+   "start": "2026-12-05T22:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "vike-king",
+     "name": "VIKE KING",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2596030",
+   "event_url": "https://ra.co/events/2596030",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596030"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : VIKE KING (8)",
+     "lieu : ESC (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "7af39df366f9",
    "title": "ATELIER DE DANSE WAACKING avec Nubian Néné",
    "venue_id": "100lux",
@@ -8363,6 +5806,65 @@
     "reasons": [
      "tête d'affiche : ATELIER DE DANSE WAACKING (8)",
      "lieu : 100Lux (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "7b8117e8010b",
+   "title": "Amour & Damādam",
+   "venue_id": "tba-5720-rue-st-andre",
+   "night": "2026-12-05",
+   "start": "2026-12-05T14:00:00.000",
+   "end": "2026-12-05T22:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "zi",
+     "name": "zi!",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "breakcheck",
+     "name": "Breakcheck",
+     "billing": "support"
+    },
+    {
+     "artist_id": "dusk-2",
+     "name": "dusk (2)",
+     "billing": "support"
+    },
+    {
+     "artist_id": "jon-raja",
+     "name": "Jon Raja",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno",
+    "acid",
+    "house"
+   ],
+   "families": [
+    "Techno",
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2595756",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595756"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : zi! (8)",
+     "lieu : TBA - 5720 RUE St-André (palier 1)"
     ]
    }
   },
@@ -8489,6 +5991,59 @@
     "reasons": [
      "tête d'affiche : GrandHuit (18)",
      "lieu : Système (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "2577db5418b6",
+   "title": "moodswings",
+   "venue_id": "sans-soleil",
+   "night": "2026-12-06",
+   "start": "2026-12-06T22:00:00.000",
+   "end": "2026-12-07T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "emil-paquin",
+     "name": "Emil Paquin",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "somebody3lse",
+     "name": "somebody3lse",
+     "billing": "support"
+    },
+    {
+     "artist_id": "cmd",
+     "name": "CMD",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "bass"
+   ],
+   "families": [
+    "House",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2595588",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595588"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Emil Paquin (8)",
+     "lieu : Sans Soleil (palier 1)"
     ]
    }
   },
@@ -8940,6 +6495,71 @@
    }
   },
   {
+   "id": "e6cf1a64e2de",
+   "title": "Datcha Nonstop: x3butterfly, Fieldnote, Karuna, Syd Woz",
+   "venue_id": "bar-datcha",
+   "night": "2026-12-11",
+   "start": "2026-12-11T23:00:00.000",
+   "end": "2026-12-12T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "runa",
+     "name": "Runa",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "syd-woz",
+     "name": "Syd Woz",
+     "billing": "support"
+    },
+    {
+     "artist_id": "x3butterfly",
+     "name": "x3butterfly",
+     "billing": "support"
+    },
+    {
+     "artist_id": "field-note",
+     "name": "Field Note",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "electro",
+    "techno",
+    "house",
+    "bass",
+    "dub",
+    "breakbeat"
+   ],
+   "families": [
+    "Techno",
+    "House",
+    "Électro & bass",
+    "Trance & hard",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2584289",
+   "event_url": "https://ra.co/events/2584289",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2584289"
+    }
+   ],
+   "interest": {
+    "score": 28,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Runa (22)",
+     "lieu : Bar Datcha (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "baea812cbc58",
    "title": "arkan x Système",
    "venue_id": "systeme",
@@ -9029,43 +6649,6 @@
     "reasons": [
      "tête d'affiche : Shirlee (8)",
      "lieu : Salon Daome (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "2c8a831e2534",
-   "title": "Datcha Nonstop: x3butterfly, Fieldnote, Karuna",
-   "venue_id": "bar-datcha",
-   "night": "2026-12-11",
-   "start": "2026-12-11T23:00:00.000",
-   "end": "2026-12-12T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "x3butterfly",
-     "name": "x3butterfly",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2584289",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2584289"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : x3butterfly (0)",
-     "lieu : Bar Datcha (palier 2)"
     ]
    }
   },
@@ -9339,10 +6922,10 @@
     }
    ],
    "interest": {
-    "score": 40,
+    "score": 39,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Stoned Level (39)",
+     "tête d'affiche : Stoned Level (38)",
      "lieu : Studio TD (palier 2)"
     ]
    }
@@ -9693,8 +7276,8 @@
    }
   },
   {
-   "id": "709cebb90624",
-   "title": "GuestLists Records presents :",
+   "id": "feaa19058cbb",
+   "title": "Guest List Records presents : Gufaah / dawny / Javier Fernandez / ccil / sø.lēne_",
    "venue_id": "blue-room",
    "night": "2026-12-12",
    "start": "2026-12-12T23:00:00.000",
@@ -9785,8 +7368,8 @@
    }
   },
   {
-   "id": "a80a7a7f9d0a",
-   "title": "Madeline Goldstien, Johny Couteau, Puggy Beales, and Hocus",
+   "id": "194dcbc736d0",
+   "title": "Madeline Goldstein, Johny Couteau, Puggy Beales, and Hocus",
    "venue_id": "tba-check-description",
    "night": "2026-12-12",
    "start": "2026-12-12T21:00:00.000",
@@ -10074,10 +7657,13 @@
     }
    ],
    "genres": [
+    "hardcore",
+    "industrial",
     "ebm"
    ],
    "families": [
-    "Techno"
+    "Techno",
+    "Trance & hard"
    ],
    "price_min": null,
    "currency": "CAD",
@@ -10969,8 +8555,8 @@
    "end": "2026-12-21T01:00:00.000",
    "lineup": [
     {
-     "artist_id": "les-soirees-systeme",
-     "name": "Les Soirées Système",
+     "artist_id": "gi-gi",
+     "name": "Gi Gi",
      "billing": "headliner"
     }
    ],
@@ -10989,10 +8575,10 @@
     }
    ],
    "interest": {
-    "score": 12,
+    "score": 25,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Les Soirées Système (8)",
+     "tête d'affiche : Gi Gi (27)",
      "lieu : Système (palier 1)"
     ]
    }
@@ -11006,13 +8592,13 @@
    "end": "2026-12-26T03:00:00.000",
    "lineup": [
     {
-     "artist_id": "manuel-falardeau",
-     "name": "Manuel Falardeau",
+     "artist_id": "latour",
+     "name": "Latour",
      "billing": "headliner"
     },
     {
-     "artist_id": "latour",
-     "name": "Latour",
+     "artist_id": "manuel-falardeau",
+     "name": "Manuel Falardeau",
      "billing": "support"
     }
    ],
@@ -11041,7 +8627,7 @@
     "score": 44,
     "tier": 1,
     "reasons": [
-     "tête d'affiche : Manuel Falardeau (36)",
+     "tête d'affiche : Latour (36)",
      "lieu : Stereo Bar (palier 3)"
     ]
    }
@@ -11197,10 +8783,10 @@
     }
    ],
    "interest": {
-    "score": 25,
+    "score": 27,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Oshana (10)",
+     "tête d'affiche : Oshana (12)",
      "lieu : Stereo (palier 3)"
     ]
    }
@@ -12017,6 +9603,54 @@
    }
   },
   {
+   "id": "bf25ec368182",
+   "title": "OUTRAGE x OVERLOUD: NYE",
+   "venue_id": "nwhr",
+   "night": "2026-12-31",
+   "start": "2026-12-31T22:00:00.000",
+   "end": "2027-01-01T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "7az-1",
+     "name": "7AZ (1)",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "d-blavatsky",
+     "name": "D.Blavatsky",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "hardcore",
+    "industrial"
+   ],
+   "families": [
+    "Techno",
+    "Trance & hard"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2595983",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595983"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : 7AZ (1) (8)",
+     "lieu : NWHR (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "ab910761ee10",
    "title": "RESO NONSTOP NYE: Tali Rose, Duza, Back5pin, Colmee b2b DUROCHER",
    "venue_id": "bar-datcha",
@@ -12140,6 +9774,64 @@
     "reasons": [
      "tête d'affiche : Chus (23)",
      "lieu : Stereo (palier 3)"
+    ]
+   }
+  },
+  {
+   "id": "8f352f557171",
+   "title": "OUTRAGE W/ KRUELTY",
+   "venue_id": "entrepots-dominion",
+   "night": "2027-01-08",
+   "start": "2027-01-08T22:00:00.000",
+   "end": "2027-01-09T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "kruelty",
+     "name": "KRUELTY",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "aurelie-schleger",
+     "name": "Aurélie Schleger",
+     "billing": "support"
+    },
+    {
+     "artist_id": "7az-1",
+     "name": "7AZ (1)",
+     "billing": "support"
+    },
+    {
+     "artist_id": "katamina",
+     "name": "KATAMINA",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "hardcore",
+    "industrial"
+   ],
+   "families": [
+    "Techno",
+    "Trance & hard"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2595967",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595967"
+    }
+   ],
+   "interest": {
+    "score": 47,
+    "tier": 1,
+    "reasons": [
+     "tête d'affiche : KRUELTY (57)",
+     "lieu : Entrepôts Dominion (palier 1)"
     ]
    }
   },
@@ -15870,81 +13562,6 @@
  "spotlight": [
   {
    "kind": "event",
-   "day": "VEN 27 NOV",
-   "title": "Ian Asher",
-   "venue": "New City Gas",
-   "time": "22:00 → 03:00",
-   "tier": 3,
-   "reason": "",
-   "supports": "",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5ebd187406161b028580b4903c1",
-   "event_id": "1ada259b9fc8"
-  },
-  {
-   "kind": "event",
-   "day": "VEN 27 NOV",
-   "title": "Franky Rizardo",
-   "venue": "Stereo",
-   "time": "23:59 → 08:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5eb71d730a241b960a71e93483b",
-   "event_id": "bef711e1fbec"
-  },
-  {
-   "kind": "event",
-   "day": "VEN 27 NOV",
-   "title": "Bonobo",
-   "venue": "MTELUS",
-   "time": "20:00 → 23:00",
-   "tier": 2,
-   "reason": "Live",
-   "supports": "Anish Kumar",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5ebc66e2d7422967d6f6f5ab905",
-   "event_id": "ac36e221250e"
-  },
-  {
-   "kind": "event",
-   "day": "SAM 28 NOV",
-   "title": "Layton Giordani",
-   "venue": "New City Gas",
-   "time": "22:00 → 03:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "ANNA WILDER, SARA LAZZ",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5eb1c4a89caa76ae4f1d3232f61",
-   "event_id": "fcc81dbf6c8c"
-  },
-  {
-   "kind": "event",
-   "day": "SAM 28 NOV",
-   "title": "David Morales",
-   "venue": "Stereo",
-   "time": "23:59 → 09:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5eb95985c17f4964a0417da944b",
-   "event_id": "48a90681884c"
-  },
-  {
-   "kind": "event",
    "day": "MER 2 DEC",
    "title": "Baby Jane",
    "venue": "Theatre Fairmount",
@@ -15990,6 +13607,21 @@
   },
   {
    "kind": "event",
+   "day": "SAM 5 DEC",
+   "title": "HALO",
+   "venue": "Bar Datcha",
+   "time": "22:00 → 03:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "HEY: ALBERT",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5ebf24b13888650d71e050092b9",
+   "event_id": "c4719dd08d9a"
+  },
+  {
+   "kind": "event",
    "day": "VEN 11 DEC",
    "title": "Tommy Phillips",
    "venue": "Stereo Bar",
@@ -16020,6 +13652,51 @@
   },
   {
    "kind": "event",
+   "day": "SAM 12 DEC",
+   "title": "Conrad Taylor",
+   "venue": "Newspeak",
+   "time": "22:00 → 03:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5eb7e5a049c9fa8419cbf25777f",
+   "event_id": "3363444931d8"
+  },
+  {
+   "kind": "event",
+   "day": "SAM 12 DEC",
+   "title": "Midnight Mass",
+   "venue": "Le Red Room",
+   "time": "22:00 → 03:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5eb07d236ee61152b4fad8b1e6a",
+   "event_id": "b957e7777232"
+  },
+  {
+   "kind": "event",
+   "day": "LUN 14 DEC",
+   "title": "Unkle",
+   "venue": "Theatre Fairmount",
+   "time": "20:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5ebac89f1cb4f6881854f55f761",
+   "event_id": "07c78d7e0ab0"
+  },
+  {
+   "kind": "event",
    "day": "MER 16 DEC",
    "title": "Lynnic",
    "venue": "Newspeak",
@@ -16047,6 +13724,21 @@
    "footer2": "",
    "photo": "https://i.scdn.co/image/ab6761610000e5ebb6fff16f1d7f5569cbdf42ac",
    "event_id": "abe9bea2e37f"
+  },
+  {
+   "kind": "event",
+   "day": "MAR 29 DEC",
+   "title": "Josh Baker",
+   "venue": "New City Gas",
+   "time": "21:00 → 03:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "Jay Pryor, Mezz",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5ebe5cc0458e5c13ef8ab6c2441",
+   "event_id": "606036914856"
   }
  ]
 }

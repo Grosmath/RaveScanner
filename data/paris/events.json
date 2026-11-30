@@ -1,25 +1,25 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-11-29T17:29:02Z",
+ "generated_at": "2026-11-30T02:35:39Z",
  "city": "paris",
  "city_label": "Paris",
  "timezone": "Europe/Paris",
  "demo": false,
  "window": {
-  "start": "2026-11-29",
-  "end": "2027-05-28"
+  "start": "2026-11-30",
+  "end": "2027-05-29"
  },
  "sources": [
   {
    "id": "ra",
    "ok": true,
-   "events": 307
+   "events": 302
   },
   {
    "id": "dice",
    "ok": true,
-   "events": 31
+   "events": 30
   }
  ],
  "venue_order": [
@@ -39,12 +39,12 @@
   "la-bellevilloise",
   "le-trabendo",
   "panic-room",
-  "la-cite-fertile",
   "le-grand-dome",
   "parc-des-expositions",
   "petit-bain",
   "la-station-gare-des-mines",
   "cabaret-sauvage",
+  "la-cite-fertile",
   "cite-de-la-musique",
   "le-211",
   "le-bataclan",
@@ -81,9 +81,8 @@
   "les-relais-solidaires",
   "mains-doeuvres",
   "maison-populaire",
+  "punk-paradise",
   "communale-saint-ouen",
-  "le-klub",
-  "le-zeralda",
   "dock-b",
   "tba-aubervilliers",
   "42-marches",
@@ -96,10 +95,10 @@
   "le-chinois",
   "le-cirque-electrique",
   "le-discobar",
+  "le-generator-paris",
   "le-poisson-volant",
   "magasins-generaux",
   "philharmonie-de-paris",
-  "punk-paradise",
   "silencio",
   "tba-kolo",
   "tba-le-tlm-paris-105-rue-curial-75019-paris-france",
@@ -108,6 +107,8 @@
   "workshow",
   "le-gambetta-club",
   "la-mecanique-ondulatoire",
+  "le-klub",
+  "le-zeralda",
   "poush",
   "swell-dance",
   "terminus"
@@ -605,6 +606,16 @@
   {
    "id": "le-gambetta-club",
    "name": "Le Gambetta Club",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "le-generator-paris",
+   "name": "LE Generator Paris",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -1151,16 +1162,6 @@
    "known": true
   },
   {
-   "id": "a-440",
-   "name": "A-440",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
    "id": "a4",
    "name": "A4",
    "tier": 0,
@@ -1478,16 +1479,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "amin",
-   "name": "amin",
-   "tier": 0,
-   "score": 29,
-   "popularity": 29,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/28abc16f5b6a62c89048058512ebcf7c/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -2031,10 +2022,10 @@
    "id": "camporeale",
    "name": "Camporeale (FR)",
    "tier": 0,
-   "score": 6,
-   "popularity": 6,
+   "score": 5,
+   "popularity": 5,
    "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1786b0d74f842171013f43449c0",
+   "image": "https://i.scdn.co/image/ab6761610000f1786f1b816b5277de2cb667f09f",
    "known": false
   },
   {
@@ -2628,6 +2619,16 @@
    "known": false
   },
   {
+   "id": "dj-ass-tits",
+   "name": "DJ ASS TITS",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "dj-beluga92",
    "name": "DJ Beluga92",
    "tier": 0,
@@ -2948,16 +2949,6 @@
    "known": false
   },
   {
-   "id": "emira",
-   "name": "EMIRA",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/ec03268cd351c9f2086d5b0d5fb72b3e/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
    "id": "emma-b",
    "name": "Emma B",
    "tier": 0,
@@ -2995,16 +2986,6 @@
    "popularity": 17,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/d2e73f010696fe18767e61abaf5b0bad/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "equus-belli",
-   "name": "Equus Belli",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -3075,16 +3056,6 @@
    "popularity": 76,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178976162a7d8f6d64d20b9874f",
-   "known": false
-  },
-  {
-   "id": "evnr",
-   "name": "EVNR",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/057491c903e168d5c711a9ef58264452/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -3518,16 +3489,6 @@
    "known": false
   },
   {
-   "id": "greyborn",
-   "name": "Greyborn",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17841a75232f7931d7b4ea990d9",
-   "known": false
-  },
-  {
    "id": "groove-boys-project",
    "name": "Groove Boys Project",
    "tier": 0,
@@ -3845,7 +3806,7 @@
    "name": "Interplanetary Criminal",
    "tier": 3,
    "score": 78,
-   "popularity": 79,
+   "popularity": 78,
    "genres": [
     "uk garage",
     "bass"
@@ -3881,16 +3842,6 @@
    "popularity": 50,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1783cf026701b09a005058ba19d",
-   "known": false
-  },
-  {
-   "id": "ixpe",
-   "name": "Ixpé",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -4131,6 +4082,16 @@
    "popularity": 31,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485106e14fe1e83d258c411098a9",
+   "known": false
+  },
+  {
+   "id": "kaleifroscope-au-generator-3",
+   "name": "DJ Set Kaléifroscope Au Generator #3",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -4577,8 +4538,8 @@
    "id": "laze",
    "name": "Laze",
    "tier": 0,
-   "score": 7,
-   "popularity": 7,
+   "score": 8,
+   "popularity": 8,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/eeb1d9def226b4e54d305b6bcb9d74c5/250x250-000000-80-0-0.jpg",
    "known": false
@@ -4721,16 +4682,6 @@
    "popularity": 71,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17857ed4ee8c3ecb65edca402b5",
-   "known": false
-  },
-  {
-   "id": "lolsnake",
-   "name": "LOLSNAKE",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -4914,16 +4865,6 @@
    "known": false
   },
   {
-   "id": "madame-k",
-   "name": "Madame K",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/a285a2ffb6bd8f00603909f1ce7cbce1/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
    "id": "mademoiselle-caro",
    "name": "Mademoiselle Caro",
    "tier": 0,
@@ -4967,8 +4908,8 @@
    "id": "main-phase",
    "name": "Main Phase",
    "tier": 0,
-   "score": 47,
-   "popularity": 47,
+   "score": 45,
+   "popularity": 45,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178683b92c5a243ca051b6e5bd4",
    "known": false
@@ -5113,16 +5054,6 @@
    "popularity": null,
    "genres": [],
    "image": "",
-   "known": false
-  },
-  {
-   "id": "marina-george",
-   "name": "Marina George",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1784362a37d66ff4a17c1cc26df",
    "known": false
   },
   {
@@ -5859,16 +5790,6 @@
    "known": false
   },
   {
-   "id": "oda-et-l-orchidee-cosmique-au-klub",
-   "name": "Oda et L'Orchidée cosmique au Klub",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "ogazon",
    "name": "Ogazón",
    "tier": 0,
@@ -5929,6 +5850,16 @@
    "known": false
   },
   {
+   "id": "online-lipnem",
+   "name": "Online Lipnem",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851ccbc66fd41f0f6db405d0c86",
+   "known": false
+  },
+  {
    "id": "onur-ozer",
    "name": "Onur Özer",
    "tier": 0,
@@ -5986,16 +5917,6 @@
    "popularity": 58,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17861bf4c504c344eb911b4c901",
-   "known": false
-  },
-  {
-   "id": "palms-trax",
-   "name": "Palms Trax",
-   "tier": 0,
-   "score": 43,
-   "popularity": 43,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178014cf3f08ec1fe239f3f643b",
    "known": false
   },
   {
@@ -6899,16 +6820,6 @@
    "known": false
   },
   {
-   "id": "somewhere-soul",
-   "name": "Somewhere Soul",
-   "tier": 0,
-   "score": 37,
-   "popularity": 37,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17891b90ef2d14120ec964cb23a",
-   "known": false
-  },
-  {
    "id": "soraya",
    "name": "soraya (DE)",
    "tier": 0,
@@ -7410,22 +7321,12 @@
   },
   {
    "id": "un-dimanche",
-   "name": "Un Dimanche",
+   "name": "Un dimanche",
    "tier": 0,
    "score": 0,
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d00004851b674abb14e53671ef2061dc3",
-   "known": false
-  },
-  {
-   "id": "unconformist",
-   "name": "Unconformist",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1788647b8c6a79abf27a3be5b9d",
    "known": false
   },
   {
@@ -7609,6 +7510,16 @@
    "known": false
   },
   {
+   "id": "werfol",
+   "name": "Werfol",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178d5b54a86b33a8784de0ebf79",
+   "known": false
+  },
+  {
    "id": "westfall",
    "name": "Westfall",
    "tier": 0,
@@ -7662,8 +7573,8 @@
    "id": "yenkov",
    "name": "YENKOV",
    "tier": 0,
-   "score": 18,
-   "popularity": 18,
+   "score": 16,
+   "popularity": 16,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178de4a4d7ba61cf94aea091f5c",
    "known": false
@@ -7737,399 +7648,9 @@
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1789fd2a2feea34a45ce230c510",
    "known": false
-  },
-  {
-   "id": "znzl",
-   "name": "Znzl",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17895cadd87ec8047545fa31f71",
-   "known": false
   }
  ],
  "events": [
-  {
-   "id": "72c5f5b9f181",
-   "title": "Loophole X Complice: Interstice (Sunday Warehouse)",
-   "venue_id": "la-cite-fertile",
-   "night": "2026-11-29",
-   "start": "2026-11-29T12:00:00.000",
-   "end": "2026-11-29T22:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "forest",
-     "name": "Forest",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "lolsnake",
-     "name": "LOLSNAKE",
-     "billing": "support"
-    },
-    {
-     "artist_id": "equus-belli",
-     "name": "Equus Belli",
-     "billing": "support"
-    },
-    {
-     "artist_id": "znzl",
-     "name": "Znzl",
-     "billing": "support"
-    },
-    {
-     "artist_id": "emira",
-     "name": "EMIRA",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2567437",
-   "event_url": "https://ra.co/events/2567437",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2567437"
-    }
-   ],
-   "interest": {
-    "score": 44,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : Forest (45)",
-     "lieu : La Cité Fertile (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "1beb43d24e02",
-   "title": "extended - amin/a, Palms Trax",
-   "venue_id": "essaim",
-   "night": "2026-11-29",
-   "start": "2026-11-29T16:00:00.000",
-   "end": "2026-11-30T00:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "palms-trax",
-     "name": "Palms Trax",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "amin",
-     "name": "amin",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2516578",
-   "event_url": "https://ra.co/events/2516578",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2516578"
-    }
-   ],
-   "interest": {
-    "score": 37,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Palms Trax (43)",
-     "lieu : essaim (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "0de86764488f",
-   "title": "Un Dimanche avec Somewhere Soul",
-   "venue_id": "miniwax",
-   "night": "2026-11-29",
-   "start": "2026-11-29T15:00:00.000",
-   "end": "2026-11-29T19:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "somewhere-soul",
-     "name": "Somewhere Soul",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "un-dimanche",
-     "name": "Un Dimanche",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "funk / soul"
-   ],
-   "families": [
-    "Disco & funk"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2592695",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2592695"
-    }
-   ],
-   "interest": {
-    "score": 33,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Somewhere Soul (37)",
-     "lieu : Miniwax (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "b771cf84eb38",
-   "title": "AFTER O'CLOCK: Unconformist, Marina George, FRED DJAALEB dim. 29 nov., 06:00 16:00",
-   "venue_id": "glazart",
-   "night": "2026-11-29",
-   "start": "2026-11-29T06:00:00.000",
-   "end": "2026-11-29T16:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "marina-george",
-     "name": "Marina George",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "unconformist",
-     "name": "Unconformist",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2581390",
-   "event_url": "https://ra.co/events/2581390",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2581390"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Marina George (0)",
-     "lieu : Glazart (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "56b52306526b",
-   "title": "Discoquette Afterhours at Zeralda",
-   "venue_id": "le-zeralda",
-   "night": "2026-11-29",
-   "start": "2026-11-29T06:00:00.000",
-   "end": "2026-11-30T16:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "ixpe",
-     "name": "Ixpé",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "a-440",
-     "name": "A-440",
-     "billing": "support"
-    },
-    {
-     "artist_id": "evnr",
-     "name": "EVNR",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "progressive house",
-    "techno"
-   ],
-   "families": [
-    "Techno",
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2592404",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2592404"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Ixpé (8)",
-     "lieu : Le Zeralda (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "7f0c28460f52",
-   "title": "Greyborn, Oda et L'Orchidée cosmique au Klub",
-   "venue_id": "le-klub",
-   "night": "2026-11-29",
-   "start": "2026-11-29T18:30:00.000",
-   "end": "2026-11-29T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "oda-et-l-orchidee-cosmique-au-klub",
-     "name": "Oda et L'Orchidée cosmique au Klub",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "greyborn",
-     "name": "Greyborn",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "noise"
-   ],
-   "families": [
-    "Expérimental"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2537487",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2537487"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Oda et L'Orchidée cosmique au Klub (8)",
-     "lieu : Le Klub (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "387364a17da7",
-   "title": "LA RÉCRÉE",
-   "venue_id": "le-211",
-   "night": "2026-11-29",
-   "start": "2026-11-29T16:00:00+01:00",
-   "end": "2026-11-29T22:00:00+01:00",
-   "lineup": [
-    {
-     "artist_id": "madame-k",
-     "name": "Madame K",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "electronic"
-   ],
-   "families": [],
-   "price_min": 10.5,
-   "currency": "EUR",
-   "ticket_url": "https://dice.fm/event/x9vakl-la-rcre-29th-nov-211-paris-tickets",
-   "event_url": "https://dice.fm/event/x9vakl-la-rcre-29th-nov-211-paris-tickets",
-   "image": "https://dice-media.imgix.net/attachments/2026-11-20/7b077116-09d2-4a25-9834-4d3e8332d421.jpg?rect=0%2C410%2C3375%2C3375",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "dice",
-     "url": "https://dice.fm/event/x9vakl-la-rcre-29th-nov-211-paris-tickets"
-    }
-   ],
-   "interest": {
-    "score": 6,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Madame K (0)",
-     "lieu : Le 211 (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "9a6fb8f5634c",
-   "title": "MILE DIETRICH ALL NIGHT LONG",
-   "venue_id": "la-gare-le-gore",
-   "night": "2026-11-29",
-   "start": "2026-11-29T23:59:00.000",
-   "end": "2026-11-30T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "mila-dietrich",
-     "name": "Mila Dietrich",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "trance",
-    "techno"
-   ],
-   "families": [
-    "Techno",
-    "Trance & hard"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2577401",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2577401"
-    }
-   ],
-   "interest": {
-    "score": 6,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Mila Dietrich (0)",
-     "lieu : La Gare / Le Gore (palier 1)"
-    ]
-   }
-  },
   {
    "id": "b3bfe6f1314a",
    "title": "Glaive",
@@ -9249,6 +8770,11 @@
      "billing": "support"
     },
     {
+     "artist_id": "laze",
+     "name": "Laze",
+     "billing": "support"
+    },
+    {
      "artist_id": "erna",
      "name": "Erna (FR)",
      "billing": "support"
@@ -9256,11 +8782,6 @@
     {
      "artist_id": "pedro-present-olympe4000",
      "name": "Pedro present: Olympe4000",
-     "billing": "support"
-    },
-    {
-     "artist_id": "laze",
-     "name": "Laze",
      "billing": "support"
     },
     {
@@ -10184,6 +9705,59 @@
     "tier": 0,
     "reasons": [
      "tête d'affiche : Kriss (da-traxx recordings) (8)",
+     "lieu : Punk Paradise (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "83129943e301",
+   "title": "GUMO SIX",
+   "venue_id": "punk-paradise",
+   "night": "2026-12-04",
+   "start": "2026-12-04T23:59:00.000",
+   "end": "2026-12-05T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "dj-ass-tits",
+     "name": "DJ ASS TITS",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "werfol",
+     "name": "Werfol",
+     "billing": "support"
+    },
+    {
+     "artist_id": "online-lipnem",
+     "name": "Online Lipnem",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno",
+    "electronica"
+   ],
+   "families": [
+    "Techno",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2596249",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596249"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : DJ ASS TITS (8)",
      "lieu : Punk Paradise (palier 1)"
     ]
    }
@@ -11758,7 +11332,7 @@
     },
     {
      "artist_id": "un-dimanche",
-     "name": "Un Dimanche",
+     "name": "Un dimanche",
      "billing": "support"
     }
    ],
@@ -13605,6 +13179,49 @@
     "reasons": [
      "tête d'affiche : YOUR LOCAL HOUSE CLUB (8)",
      "lieu : Badaboum (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "cbf288a418ca",
+   "title": "DJ Set Kaléifroscope Au Generator #3",
+   "venue_id": "le-generator-paris",
+   "night": "2026-12-11",
+   "start": "2026-12-11T20:00:00.000",
+   "end": "2026-12-12T02:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "kaleifroscope-au-generator-3",
+     "name": "DJ Set Kaléifroscope Au Generator #3",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "afrobeat",
+    "r&b"
+   ],
+   "families": [
+    "Afro & latin",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2595992",
+   "event_url": "https://ra.co/events/2595992",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595992"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : DJ Set Kaléifroscope Au Generator #3 (8)",
+     "lieu : LE Generator Paris (palier 1)"
     ]
    }
   },
@@ -22598,13 +22215,13 @@
      "billing": "support"
     },
     {
-     "artist_id": "yenkov",
-     "name": "YENKOV",
+     "artist_id": "thelma",
+     "name": "THELMA",
      "billing": "support"
     },
     {
-     "artist_id": "thelma",
-     "name": "THELMA",
+     "artist_id": "yenkov",
+     "name": "YENKOV",
      "billing": "support"
     },
     {
