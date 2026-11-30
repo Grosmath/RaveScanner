@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-11-30T02:35:39Z",
+ "generated_at": "2026-11-30T22:04:36Z",
  "city": "paris",
  "city_label": "Paris",
  "timezone": "Europe/Paris",
@@ -14,7 +14,7 @@
   {
    "id": "ra",
    "ok": true,
-   "events": 302
+   "events": 314
   },
   {
    "id": "dice",
@@ -53,12 +53,14 @@
   "la-cigale",
   "miniwax",
   "la-maison-de-la-conversation",
+  "le-9b",
   "la-maroquinerie",
   "nouveau-casino",
   "glazart",
   "le-trianon",
   "wanderlust",
   "espace-alexandre-iii-bridge",
+  "popup",
   "elysee-montmartre",
   "bal-chavaux",
   "tba-75013",
@@ -68,6 +70,7 @@
   "la-rotonde-stalingrad",
   "tba-villa-riberolle-75020-paris-france",
   "tba-secret-place",
+  "tba-theatre-romain-rolland-villejuif",
   "eglise-saint-eustache",
   "badaboum",
   "la-marbrerie",
@@ -75,11 +78,12 @@
   "point-ephemere",
   "djoon",
   "bourse-de-commerce-pinault-collection",
-  "le-9b",
   "pamela-club",
   "l-olympia",
+  "le-mazette",
   "les-relais-solidaires",
   "mains-doeuvres",
+  "studio56",
   "maison-populaire",
   "punk-paradise",
   "communale-saint-ouen",
@@ -108,6 +112,7 @@
   "le-gambetta-club",
   "la-mecanique-ondulatoire",
   "le-klub",
+  "le-saint-merri",
   "le-zeralda",
   "poush",
   "swell-dance",
@@ -654,8 +659,28 @@
    "genres": []
   },
   {
+   "id": "le-mazette",
+   "name": "Le Mazette",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
    "id": "le-poisson-volant",
    "name": "Le Poisson Volant",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "le-saint-merri",
+   "name": "Le Saint Merri",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -871,6 +896,16 @@
    "genres": []
   },
   {
+   "id": "popup",
+   "name": "POPUP!",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
    "id": "poush",
    "name": "Poush",
    "type": "club",
@@ -925,6 +960,19 @@
    "address": "",
    "url": "",
    "genres": []
+  },
+  {
+   "id": "studio56",
+   "name": "Studio56",
+   "type": "club",
+   "tier": 2,
+   "capacity": 500,
+   "address": "Paris",
+   "url": "",
+   "genres": [
+    "techno",
+    "hard"
+   ]
   },
   {
    "id": "swell-dance",
@@ -999,6 +1047,16 @@
   {
    "id": "tba-secret-place",
    "name": "TBA - Secret Place",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "tba-theatre-romain-rolland-villejuif",
+   "name": "TBA - Théâtre Romain Rolland - Villejuif",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -1777,6 +1835,16 @@
    "known": false
   },
   {
+   "id": "baptiste-lagrave",
+   "name": "Baptiste Lagrave",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178d6cfb7b6fe4b29bc27817a6a",
+   "known": false
+  },
+  {
    "id": "barbara-boeing",
    "name": "Barbara Boeing",
    "tier": 0,
@@ -1959,6 +2027,16 @@
    "known": false
   },
   {
+   "id": "bonnie-spacey",
+   "name": "Bonnie Spacey",
+   "tier": 0,
+   "score": 27,
+   "popularity": 27,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178814c79d97e5e1b57a39dfd25",
+   "known": false
+  },
+  {
    "id": "break-the-stage-anniversary",
    "name": "Break The Stage Anniversary",
    "tier": 0,
@@ -1996,6 +2074,16 @@
    "popularity": 16,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178e3c8785621a0177e988bc00c",
+   "known": false
+  },
+  {
+   "id": "c-lyya",
+   "name": "C.LYYA",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178b2b1852454c90676ce74067d",
    "known": false
   },
   {
@@ -3400,12 +3488,22 @@
   },
   {
    "id": "geneva",
-   "name": "geneva",
+   "name": "Geneva_",
    "tier": 0,
    "score": 1,
    "popularity": 1,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17865e6744c3aa19e246c2e4530",
+   "known": false
+  },
+  {
+   "id": "georges",
+   "name": "Georges",
+   "tier": 0,
+   "score": 26,
+   "popularity": 26,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/3f86a110cb52e59e7a0f15ac4119f71a/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -3905,16 +4003,6 @@
    "known": false
   },
   {
-   "id": "japan-calling-mia-mao-2nd-anniversary",
-   "name": "JAPAN CALLING - MIA MAO 2ND ANNIVERSARY",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "jayda-g",
    "name": "Jayda G",
    "tier": 0,
@@ -4065,6 +4153,16 @@
    "known": false
   },
   {
+   "id": "kaarg",
+   "name": "KaArg",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "kacy",
    "name": "Kacy",
    "tier": 0,
@@ -4202,6 +4300,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1786a5842b1bf24514647248da3",
+   "known": false
+  },
+  {
+   "id": "ken-ishii",
+   "name": "Ken Ishii",
+   "tier": 0,
+   "score": 37,
+   "popularity": 37,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178f9bf3ba06b83bb39554d3b38",
    "known": false
   },
   {
@@ -4475,6 +4583,16 @@
    "known": false
   },
   {
+   "id": "lalisa",
+   "name": "Lalisa",
+   "tier": 0,
+   "score": 5,
+   "popularity": 5,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1788084d3897978f3e3fc6f41e0",
+   "known": false
+  },
+  {
    "id": "lamalice",
    "name": "LAMALICE",
    "tier": 0,
@@ -4492,6 +4610,16 @@
    "popularity": 66,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17885dbfda697c02bc156872fcd",
+   "known": false
+  },
+  {
+   "id": "larry-houl",
+   "name": "Larry Houl",
+   "tier": 0,
+   "score": 25,
+   "popularity": 25,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1788a2c17f92c684b6d9f5a19b1",
    "known": false
   },
   {
@@ -5407,6 +5535,16 @@
    "known": false
   },
   {
+   "id": "mokado",
+   "name": "Mokado",
+   "tier": 0,
+   "score": 50,
+   "popularity": 50,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178321534dc6f5689e2d95449a6",
+   "known": false
+  },
+  {
    "id": "molto",
    "name": "Molto",
    "tier": 0,
@@ -5439,16 +5577,6 @@
   {
    "id": "more-shield-run",
    "name": "More : Shield Run",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "moriss-power",
-   "name": "Moriss Power",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -5767,6 +5895,16 @@
    "popularity": 11,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/df124cdb202b939826aa504e3972b895/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "nyxvra",
+   "name": "Nyxvra",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17895a14239f31a73f8b7ef91ba",
    "known": false
   },
   {
@@ -6340,6 +6478,16 @@
    "known": false
   },
   {
+   "id": "rinzler",
+   "name": "Rinzler",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485167193a4fccb6f87b28ef8f00",
+   "known": false
+  },
+  {
    "id": "riria",
    "name": "RIRIA",
    "tier": 0,
@@ -6347,6 +6495,16 @@
    "popularity": 58,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178edeeb8d1058265cf5a4a54d0",
+   "known": false
+  },
+  {
+   "id": "risa-taniguchi",
+   "name": "Risa Taniguchi",
+   "tier": 0,
+   "score": 15,
+   "popularity": 15,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178d18ad01adb95783f6a2dfdcd",
    "known": false
   },
   {
@@ -6680,6 +6838,16 @@
    "known": false
   },
   {
+   "id": "shabaka",
+   "name": "Shabaka",
+   "tier": 0,
+   "score": 38,
+   "popularity": 38,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17833331998b6facb1b2e44e781",
+   "known": false
+  },
+  {
    "id": "shanti-celeste",
    "name": "Shanti Celeste",
    "tier": 0,
@@ -6772,6 +6940,16 @@
   {
    "id": "skrma",
    "name": "SKRMA",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "skrma-2",
+   "name": "SKRMA (2)",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -7010,6 +7188,16 @@
    "known": false
   },
   {
+   "id": "takaaki-itoh",
+   "name": "Takaaki Itoh",
+   "tier": 0,
+   "score": 17,
+   "popularity": 17,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178809062b458f6d993ad79b6fb",
+   "known": false
+  },
+  {
    "id": "talita-otovic",
    "name": "Talita Otović",
    "tier": 0,
@@ -7157,6 +7345,16 @@
    "popularity": 68,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1784cadec9a07cd964d1420a7bc",
+   "known": false
+  },
+  {
+   "id": "tiimal",
+   "name": "TIIMAL",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178c266d07b0f2198b7c0599adc",
    "known": false
   },
   {
@@ -7620,6 +7818,16 @@
    "known": false
   },
   {
+   "id": "yuada",
+   "name": "Yuada",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851edf20900eff12e7a1e29c72d",
+   "known": false
+  },
+  {
    "id": "yuko-araki",
    "name": "YUKO ARAKI",
    "tier": 0,
@@ -7689,6 +7897,73 @@
    }
   },
   {
+   "id": "f49faf42cb50",
+   "title": "Core W/ Lalisa ,Rinzler , Nyxvra",
+   "venue_id": "studio56",
+   "night": "2026-11-30",
+   "start": "2026-11-30T23:59:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "nyxvra",
+     "name": "Nyxvra",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "lalisa",
+     "name": "Lalisa",
+     "billing": "support"
+    },
+    {
+     "artist_id": "rinzler",
+     "name": "Rinzler",
+     "billing": "support"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597271",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597271"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Nyxvra (8)",
+     "lieu : Studio56 (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "34d753e82b0b",
    "title": "Acid Oslo",
    "venue_id": "la-gare-le-gore",
@@ -7726,6 +8001,49 @@
     "reasons": [
      "tête d'affiche : Acid Oslo (8)",
      "lieu : La Gare / Le Gore (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "1cb0f9ce9742",
+   "title": "Signal W/ Møz ,Dox , Bckweel",
+   "venue_id": "studio56",
+   "night": "2026-12-01",
+   "start": "2026-12-01T23:59:00.000",
+   "end": "2026-12-02T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "mz",
+     "name": "MØZ",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "techno",
+    "trance"
+   ],
+   "families": [
+    "Techno",
+    "Trance & hard"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597272",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597272"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : MØZ (8)",
+     "lieu : Studio56 (palier 2)"
     ]
    }
   },
@@ -8002,9 +8320,14 @@
    "end": "2026-12-03T06:00:00.000",
    "lineup": [
     {
+     "artist_id": "spicy-sofi",
+     "name": "Spicy Sofi",
+     "billing": "headliner"
+    },
+    {
      "artist_id": "in-tan",
      "name": "In-Tan",
-     "billing": "headliner"
+     "billing": "support"
     }
    ],
    "genres": [
@@ -8028,10 +8351,10 @@
     }
    ],
    "interest": {
-    "score": 6,
+    "score": 12,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : In-Tan (0)",
+     "tête d'affiche : Spicy Sofi (8)",
      "lieu : La Gare / Le Gore (palier 1)"
     ]
    }
@@ -8998,7 +9321,7 @@
     },
     {
      "artist_id": "geneva",
-     "name": "geneva",
+     "name": "Geneva_",
      "billing": "support"
     }
    ],
@@ -9160,6 +9483,59 @@
     "reasons": [
      "tête d'affiche : Carmen Sea (28)",
      "lieu : Bal Chavaux (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "e730b1f818bd",
+   "title": "Brunch On The Moon E.P Release Party",
+   "venue_id": "le-mazette",
+   "night": "2026-12-04",
+   "start": "2026-12-04T22:00:00.000",
+   "end": "2026-12-05T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "georges",
+     "name": "Georges",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "larry-houl",
+     "name": "Larry Houl",
+     "billing": "support"
+    },
+    {
+     "artist_id": "c-lyya",
+     "name": "C.LYYA",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "families": [
+    "House",
+    "Disco & funk"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597156",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597156"
+    }
+   ],
+   "interest": {
+    "score": 25,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Georges (26)",
+     "lieu : Le Mazette (palier 1)"
     ]
    }
   },
@@ -9743,7 +10119,7 @@
    ],
    "price_min": null,
    "currency": "CAD",
-   "ticket_url": "",
+   "ticket_url": "https://ra.co/events/2596249",
    "event_url": "https://ra.co/events/2596249",
    "image": "",
    "status": "confirmed",
@@ -10403,6 +10779,53 @@
     "reasons": [
      "tête d'affiche : Brodinski (45)",
      "lieu : Péniche Adélaïde (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "41ac244cceec",
+   "title": "KaArg & Friends",
+   "venue_id": "le-9b",
+   "night": "2026-12-05",
+   "start": "2026-12-05T23:00:00.000",
+   "end": "2026-12-06T04:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "friends",
+     "name": "Friends",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "kaarg",
+     "name": "KaArg",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno",
+    "acid"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597016",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597016"
+    }
+   ],
+   "interest": {
+    "score": 37,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Friends (43)",
+     "lieu : Le 9B (palier 1)"
     ]
    }
   },
@@ -13446,6 +13869,48 @@
    }
   },
   {
+   "id": "679ccec1e4c8",
+   "title": "Micro Beaubourg",
+   "venue_id": "le-saint-merri",
+   "night": "2026-12-11",
+   "start": "2026-12-11T21:30:00.000",
+   "end": "2026-12-12T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "tiimal",
+     "name": "TIIMAL",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "techno",
+    "acid"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2592746",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2592746"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : TIIMAL (0)",
+     "lieu : Le Saint Merri (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "05d8583f63c1",
    "title": "THE WAITING ROOM",
    "venue_id": "panic-room",
@@ -13918,8 +14383,8 @@
    }
   },
   {
-   "id": "ebc18bf5521a",
-   "title": "Herr Krank, Asaya, Kiosk 800, Traffic d'Orgasmes",
+   "id": "24dc5aad8521",
+   "title": "Herr Krank, Asaya, Kiosk 808, Trafic d'Orgasmes",
    "venue_id": "la-java",
    "night": "2026-12-12",
    "start": "2026-12-12T23:30:00.000",
@@ -13934,20 +14399,13 @@
      "artist_id": "asaya",
      "name": "Asaya",
      "billing": "support"
-    },
-    {
-     "artist_id": "moriss-power",
-     "name": "Moriss Power",
-     "billing": "support"
     }
    ],
    "genres": [
     "house",
-    "electro",
-    "acid"
+    "electro"
    ],
    "families": [
-    "Techno",
     "House",
     "Électro & bass"
    ],
@@ -13961,10 +14419,6 @@
     {
      "id": "ra",
      "url": "https://ra.co/events/2588603"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2595924"
     },
     {
      "id": "dice",
@@ -17969,17 +18423,22 @@
    }
   },
   {
-   "id": "dd49c9cca0d0",
-   "title": "soirée de soutien loveletter",
+   "id": "9402133a09bb",
+   "title": "Soirée de soutien Love Letter",
    "venue_id": "la-station-gare-des-mines",
    "night": "2026-12-20",
    "start": "2026-12-20T17:00:00.000",
    "end": "2026-12-20T23:59:00.000",
    "lineup": [
     {
+     "artist_id": "skrma-2",
+     "name": "SKRMA (2)",
+     "billing": "headliner"
+    },
+    {
      "artist_id": "kvkn",
      "name": "KVKN",
-     "billing": "headliner"
+     "billing": "support"
     },
     {
      "artist_id": "pepiita",
@@ -18009,21 +18468,25 @@
    ],
    "price_min": null,
    "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2595504",
+   "ticket_url": "https://ra.co/events/2597021",
+   "event_url": "https://ra.co/events/2597021",
    "image": "",
    "status": "confirmed",
    "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597021"
+    },
     {
      "id": "ra",
      "url": "https://ra.co/events/2595504"
     }
    ],
    "interest": {
-    "score": 18,
+    "score": 19,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : KVKN (8)",
+     "tête d'affiche : SKRMA (2) (8)",
      "lieu : La Station - Gare des Mines (palier 2)"
     ]
    }
@@ -20157,6 +20620,62 @@
    }
   },
   {
+   "id": "40549015bdf2",
+   "title": "JAPAN CALLING - MIA MAO 2ND ANNIVERSARY",
+   "venue_id": "mia-mao",
+   "night": "2027-01-16",
+   "start": "2027-01-16T23:59:00.000",
+   "end": "2027-01-17T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "ken-ishii",
+     "name": "Ken Ishii",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "takaaki-itoh",
+     "name": "Takaaki Itoh",
+     "billing": "support"
+    },
+    {
+     "artist_id": "risa-taniguchi",
+     "name": "Risa Taniguchi",
+     "billing": "support"
+    },
+    {
+     "artist_id": "yuada",
+     "name": "Yuada",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2593791",
+   "event_url": "https://ra.co/events/2593791",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2593791"
+    }
+   ],
+   "interest": {
+    "score": 33,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Ken Ishii (37)",
+     "lieu : Mia Mao (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "5eb2b07075ff",
    "title": "Extra PDP - Happy new year",
    "venue_id": "le-9b",
@@ -20196,43 +20715,6 @@
     "reasons": [
      "tête d'affiche : Extra PDP - Happy new year (8)",
      "lieu : Le 9B (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "40549015bdf2",
-   "title": "JAPAN CALLING - MIA MAO 2ND ANNIVERSARY",
-   "venue_id": "mia-mao",
-   "night": "2027-01-16",
-   "start": "2027-01-16T23:59:00.000",
-   "end": "2027-01-17T07:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "japan-calling-mia-mao-2nd-anniversary",
-     "name": "JAPAN CALLING - MIA MAO 2ND ANNIVERSARY",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2593791",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2593791"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : JAPAN CALLING - MIA MAO 2ND ANNIVERSARY (8)",
-     "lieu : Mia Mao (palier 1)"
     ]
    }
   },
@@ -20315,6 +20797,43 @@
     "reasons": [
      "tête d'affiche : MALKÖ (6)",
      "lieu : Le 9B (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "79bbb446e79d",
+   "title": "Shabaka / Boularès, Segal et Waits",
+   "venue_id": "tba-theatre-romain-rolland-villejuif",
+   "night": "2027-01-22",
+   "start": "2027-01-22T20:00:00.000",
+   "end": "2027-01-22T22:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "shabaka",
+     "name": "Shabaka",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597252",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597252"
+    }
+   ],
+   "interest": {
+    "score": 33,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Shabaka (38)",
+     "lieu : TBA - Théâtre Romain Rolland - Villejuif (palier 1)"
     ]
    }
   },
@@ -20445,6 +20964,57 @@
     "reasons": [
      "tête d'affiche : Pi Ja Ma (37)",
      "lieu : La Cigale (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "12918bccedc8",
+   "title": "WDTNG Party: Mokado, Bonnie Spacey, Baptiste Lagrave",
+   "venue_id": "popup",
+   "night": "2027-01-29",
+   "start": "2027-01-29T23:00:00.000",
+   "end": "2027-01-30T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "mokado",
+     "name": "Mokado",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "bonnie-spacey",
+     "name": "Bonnie Spacey",
+     "billing": "support"
+    },
+    {
+     "artist_id": "baptiste-lagrave",
+     "name": "Baptiste Lagrave",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house"
+   ],
+   "families": [
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2596933",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596933"
+    }
+   ],
+   "interest": {
+    "score": 42,
+    "tier": 1,
+    "reasons": [
+     "tête d'affiche : Mokado (50)",
+     "lieu : POPUP! (palier 1)"
     ]
    }
   },

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-11-30T02:35:05Z",
+ "generated_at": "2026-11-30T22:03:53Z",
  "city": "montreal",
  "city_label": "Montréal",
  "timezone": "America/Toronto",
@@ -14,7 +14,7 @@
   {
    "id": "ra",
    "ok": true,
-   "events": 164
+   "events": 175
   },
   {
    "id": "piknic",
@@ -49,11 +49,12 @@
   "ausgang-plaza",
   "sat",
   "salon-daome",
+  "studio-td",
   "s-a-t",
   "systeme",
-  "studio-td",
   "le-red-room",
   "vino-disco",
+  "club-soda",
   "entrepots-dominion",
   "foufounes",
   "p-tit-ours",
@@ -61,13 +62,13 @@
   "fonderie-darling",
   "le-balcon",
   "la-sotterenea",
-  "entre-nous",
   "nwhr",
   "blue-room",
+  "entre-nous",
+  "kabinet",
+  "esc",
   "cabaret-berlin",
   "le-ritz",
-  "club-soda",
-  "esc",
   "sans-soleil",
   "100lux",
   "ctrllab-art-house-and-gallery",
@@ -216,6 +217,16 @@
   {
    "id": "igloofest",
    "name": "Igloofest",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "kabinet",
+   "name": "Kabinet",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -544,6 +555,16 @@
    "known": false
   },
   {
+   "id": "abel-aiff",
+   "name": "abel.aiff",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "adrian-sherwood",
    "name": "Adrian Sherwood",
    "tier": 0,
@@ -794,6 +815,16 @@
    "known": false
   },
   {
+   "id": "babaganouschka",
+   "name": "Babaganouschka",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "baby-jane",
    "name": "Baby Jane",
    "tier": 0,
@@ -924,6 +955,16 @@
    "known": false
   },
   {
+   "id": "bodaishin",
+   "name": "Bodaishin",
+   "tier": 0,
+   "score": 17,
+   "popularity": 17,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17894e104c1947a5ca117dec173",
+   "known": false
+  },
+  {
    "id": "boogie-t",
    "name": "Boogie T",
    "tier": 0,
@@ -1014,6 +1055,16 @@
    "popularity": 13,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/a740a59eadc1b0b50ebe77a3edc3bb83/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "casa-kobrae",
+   "name": "Casa Kobrae",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -1314,6 +1365,26 @@
    "popularity": 67,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178669860fe69ee33857a3bdeb6",
+   "known": false
+  },
+  {
+   "id": "devo-b",
+   "name": "Devo B",
+   "tier": 0,
+   "score": 22,
+   "popularity": 22,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17886bfb4ea6de9f12ac94eae29",
+   "known": false
+  },
+  {
+   "id": "dexter-crowe",
+   "name": "Dexter Crowe",
+   "tier": 0,
+   "score": 26,
+   "popularity": 26,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178ff2c12b4287b9a585baf6b89",
    "known": false
   },
   {
@@ -1704,6 +1775,16 @@
    "popularity": 73,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178257b47af6ca3a62995dfef9a",
+   "known": false
+  },
+  {
+   "id": "fel",
+   "name": "FEL!",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -2139,6 +2220,16 @@
    "known": false
   },
   {
+   "id": "ilesoniq-presente-boogie-t",
+   "name": "îLESONIQ présente: Boogie T",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "ilesoniq-presente-gorillat",
    "name": "îLESONIQ présente: GorillaT",
    "tier": 0,
@@ -2161,6 +2252,16 @@
   {
    "id": "ilesoniq-presente-layz-outnumbered-tour",
    "name": "îLESONIQ présente: LAYZ - OUTNUMBERED Tour",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "ilesoniq-presente-level-up-the-ritual-tour",
+   "name": "îLESONIQ présente: Level Up - The Ritual Tour",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -2216,6 +2317,16 @@
    "popularity": 8,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178e79a7b87607d9a2118d97305",
+   "known": false
+  },
+  {
+   "id": "ipod-baby",
+   "name": "Ipod Baby",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -2858,6 +2969,16 @@
    "popularity": 22,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178100675257aa91963633aa6d5",
+   "known": false
+  },
+  {
+   "id": "mcherry",
+   "name": "mCherry",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178f24c5631a704262385bfff60",
    "known": false
   },
   {
@@ -4449,6 +4570,52 @@
    }
   },
   {
+   "id": "a69f170c3260",
+   "title": "TANGERINE",
+   "venue_id": "esc",
+   "night": "2026-12-03",
+   "start": "2026-12-03T22:00:00.000",
+   "end": "2026-12-04T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "babaganouschka",
+     "name": "Babaganouschka",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "abel-aiff",
+     "name": "abel.aiff",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2596386",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596386"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Babaganouschka (8)",
+     "lieu : ESC (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "97289c190517",
    "title": "TERRELL, DJ HIDI & Bisou Bizou",
    "venue_id": "bar-datcha",
@@ -4791,6 +4958,53 @@
     "reasons": [
      "tête d'affiche : Youngsta (29)",
      "lieu : Entre Nous (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "88196a1a1102",
+   "title": "NWHR Invites Bodaishin // Dexter Crowe",
+   "venue_id": "nwhr",
+   "night": "2026-12-04",
+   "start": "2026-12-04T22:00:00.000",
+   "end": "2026-12-05T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "dexter-crowe",
+     "name": "Dexter Crowe",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "bodaishin",
+     "name": "Bodaishin",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "progressive house",
+    "house"
+   ],
+   "families": [
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597177",
+   "event_url": "https://ra.co/events/2597177",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597177"
+    }
+   ],
+   "interest": {
+    "score": 25,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Dexter Crowe (26)",
+     "lieu : NWHR (palier 1)"
     ]
    }
   },
@@ -5174,6 +5388,43 @@
    }
   },
   {
+   "id": "2a0487c39378",
+   "title": "Ipod Baby",
+   "venue_id": "kabinet",
+   "night": "2026-12-04",
+   "start": "2026-12-04T19:00:00.000",
+   "end": "2026-12-04T22:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "ipod-baby",
+     "name": "Ipod Baby",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2596429",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596429"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Ipod Baby (8)",
+     "lieu : Kabinet (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "15ef2caed0ad",
    "title": "LE 10EME ANNIVERSAIRE DE LA RAMA",
    "venue_id": "systeme",
@@ -5459,9 +5710,11 @@
    ],
    "genres": [
     "electronica",
-    "pop"
+    "pop",
+    "electro"
    ],
    "families": [
+    "Électro & bass",
     "Pop & club",
     "Expérimental"
    ],
@@ -5584,6 +5837,43 @@
     "reasons": [
      "tête d'affiche : Gone Deville (38)",
      "lieu : Système (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "7c9ed3416cb5",
+   "title": "Devo B",
+   "venue_id": "kabinet",
+   "night": "2026-12-05",
+   "start": "2026-12-05T19:00:00.000",
+   "end": "2026-12-05T22:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "devo-b",
+     "name": "Devo B",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2596433",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596433"
+    }
+   ],
+   "interest": {
+    "score": 22,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Devo B (22)",
+     "lieu : Kabinet (palier 1)"
     ]
    }
   },
@@ -5944,6 +6234,47 @@
     "reasons": [
      "tête d'affiche : Groovy Castle (8)",
      "lieu : Vino Disco (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "2876d5fa0dd0",
+   "title": "Perpetual By: Underpulse",
+   "venue_id": "blue-room",
+   "night": "2026-12-05",
+   "start": "2026-12-05T22:00:00.000",
+   "end": "2026-12-06T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "duza",
+     "name": "DUZA",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "club"
+   ],
+   "families": [
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2596465",
+   "event_url": "https://ra.co/events/2596465",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2596465"
+    }
+   ],
+   "interest": {
+    "score": 10,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : DUZA (5)",
+     "lieu : Blue Room (palier 1)"
     ]
    }
   },
@@ -8884,6 +9215,58 @@
    }
   },
   {
+   "id": "4a2f8c82d5d9",
+   "title": "OSMOSIS VOL.1",
+   "venue_id": "blue-room",
+   "night": "2026-12-26",
+   "start": "2026-12-26T22:00:00.000",
+   "end": "2026-12-27T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "fel",
+     "name": "FEL!",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "casa-kobrae",
+     "name": "Casa Kobrae",
+     "billing": "support"
+    },
+    {
+     "artist_id": "mcherry",
+     "name": "mCherry",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "club",
+    "guaracha"
+   ],
+   "families": [
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2582027",
+   "event_url": "https://ra.co/events/2582027",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2582027"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : FEL! (8)",
+     "lieu : Blue Room (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "2acecb81baa0",
    "title": "Dahomey T-Dance - Don Barbarino, Uzi, Pattes de Velour",
    "venue_id": "salon-daome",
@@ -9278,11 +9661,11 @@
   },
   {
    "id": "fc0654e0d581",
-   "title": "PAUZA, Paskal Daze, Mezz | NYE 2027",
+   "title": "PAUZA, Paskal Daze, Mezz - NYE 2027",
    "venue_id": "new-city-gas",
    "night": "2026-12-31",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T03:00:00-05:00",
+   "start": "2026-12-31T22:00:00.000",
+   "end": "2027-01-01T03:00:00.000",
    "lineup": [
     {
      "artist_id": "pauza",
@@ -9318,10 +9701,14 @@
    "price_min": null,
    "currency": "CAD",
    "ticket_url": "https://newcitygas.com/event/pauza-214314/",
-   "event_url": "https://newcitygas.com/event/pauza-214314/",
+   "event_url": "https://ra.co/events/2597000",
    "image": "",
    "status": "confirmed",
    "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597000"
+    },
     {
      "id": "new_city_gas",
      "url": "https://newcitygas.com/event/pauza-214314/"
@@ -12466,6 +12853,47 @@
    }
   },
   {
+   "id": "3fcd12719fc9",
+   "title": "îLESONIQ présente: Boogie T",
+   "venue_id": "studio-td",
+   "night": "2027-03-13",
+   "start": "2027-03-13T22:00:00.000",
+   "end": "2027-03-14T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "ilesoniq-presente-boogie-t",
+     "name": "îLESONIQ présente: Boogie T",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "dubstep"
+   ],
+   "families": [
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597024",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597024"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : îLESONIQ présente: Boogie T (8)",
+     "lieu : Studio TD (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "d39610296d6e",
    "title": "L'Ultime Soirée Disco Chic",
    "venue_id": "le-balcon",
@@ -12701,6 +13129,53 @@
     "reasons": [
      "tête d'affiche : Dômesicle (8)",
      "lieu : SAT (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "eade2b591fe2",
+   "title": "tiffany day presents HALO",
+   "venue_id": "club-soda",
+   "night": "2027-03-21",
+   "start": "2027-03-21T20:00:00.000",
+   "end": "2027-03-22T23:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "halo",
+     "name": "HALO",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "house",
+    "electro"
+   ],
+   "families": [
+    "House",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597043",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597043"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597043"
+    }
+   ],
+   "interest": {
+    "score": 58,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : HALO (64)",
+     "lieu : Club Soda (palier 2)"
     ]
    }
   },
@@ -13361,9 +13836,11 @@
     }
    ],
    "genres": [
-    "electronic"
+    "dubstep"
    ],
-   "families": [],
+   "families": [
+    "Électro & bass"
+   ],
    "price_min": null,
    "currency": "CAD",
    "ticket_url": "https://www.ticketmaster.ca/event/3100653DEDCE9C8D?lang=fr-ca&brand=mtelus",
@@ -13374,6 +13851,62 @@
     {
      "id": "mtelus",
      "url": "https://evenko.ca/fr/evenements/mtelus/level-up?code=e009245"
+    }
+   ],
+   "interest": {
+    "score": 47,
+    "tier": 1,
+    "reasons": [
+     "tête d'affiche : Level Up (57)",
+     "lieu : MTELUS (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "064fd07660fa",
+   "title": "îLESONIQ présente: Level Up - The Ritual Tour",
+   "venue_id": "mtelus",
+   "night": "2027-04-24",
+   "start": "2027-04-24T22:00:00.000",
+   "end": "2027-04-25T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "level-up",
+     "name": "Level Up",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "modal-nodes",
+     "name": "Modal Nodes",
+     "billing": "support"
+    },
+    {
+     "artist_id": "blvnkspvce",
+     "name": "BLVNKSPVCE",
+     "billing": "support"
+    },
+    {
+     "artist_id": "ilesoniq-presente-level-up-the-ritual-tour",
+     "name": "îLESONIQ présente: Level Up - The Ritual Tour",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "dubstep"
+   ],
+   "families": [
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://www.ticketmaster.ca/level-up-the-ritual-tour-2027-montreal-quebec-04-24-2027/event/3100653DEDCE9C8D",
+   "event_url": "https://ra.co/events/2597058",
+   "image": "https://s1.ticketm.net/dam/a/7c7/b33e9e76-6d94-47ba-bfe7-ccc7239637c7_SOURCE",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597058"
     },
     {
      "id": "ticketmaster",
@@ -13533,6 +14066,13 @@
    "night": "2027-05-14",
    "venue": "MTELUS",
    "photo": "https://i.scdn.co/image/ab6761610000f178497a81cdc9c49a1c118539b3"
+  },
+  {
+   "id": "eade2b591fe2",
+   "name": "HALO",
+   "night": "2027-03-21",
+   "venue": "Club Soda",
+   "photo": "https://i.scdn.co/image/ab6761610000f178f24b13888650d71e050092b9"
   },
   {
    "id": "707eef974a4c",
