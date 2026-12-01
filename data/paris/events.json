@@ -1,32 +1,31 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-11-30T22:04:36Z",
+ "generated_at": "2026-12-01T09:49:53Z",
  "city": "paris",
  "city_label": "Paris",
  "timezone": "Europe/Paris",
  "demo": false,
  "window": {
-  "start": "2026-11-30",
-  "end": "2027-05-29"
+  "start": "2026-12-01",
+  "end": "2027-05-30"
  },
  "sources": [
   {
    "id": "ra",
    "ok": true,
-   "events": 314
+   "events": 328
   },
   {
    "id": "dice",
    "ok": true,
-   "events": 30
+   "events": 29
   }
  ],
  "venue_order": [
   "rex-club",
   "mia-mao",
   "phantom-paris",
-  "central-chapelle",
   "fvtvr",
   "la-machine-du-moulin-rouge",
   "sacre",
@@ -36,6 +35,7 @@
   "essaim",
   "gate-club-paris",
   "104-centquatre",
+  "central-chapelle",
   "la-bellevilloise",
   "le-trabendo",
   "panic-room",
@@ -49,6 +49,7 @@
   "le-211",
   "le-bataclan",
   "tba",
+  "silencio",
   "zenith-paris-la-villette",
   "la-cigale",
   "miniwax",
@@ -68,6 +69,7 @@
   "le-hasard-ludique",
   "peniche-adelaide",
   "la-rotonde-stalingrad",
+  "maison-3",
   "tba-villa-riberolle-75020-paris-france",
   "tba-secret-place",
   "tba-theatre-romain-rolland-villejuif",
@@ -96,6 +98,7 @@
   "chateau-ephemere",
   "folia",
   "frequence-paris",
+  "la-maison-bistrot",
   "le-chinois",
   "le-cirque-electrique",
   "le-discobar",
@@ -103,7 +106,6 @@
   "le-poisson-volant",
   "magasins-generaux",
   "philharmonie-de-paris",
-  "silencio",
   "tba-kolo",
   "tba-le-tlm-paris-105-rue-curial-75019-paris-france",
   "tba-paris-lieu-a-annoncer",
@@ -483,6 +485,16 @@
    ]
   },
   {
+   "id": "la-maison-bistrot",
+   "name": "La Maison Bistrot",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
    "id": "la-maison-de-la-conversation",
    "name": "la Maison de la Conversation",
    "type": "club",
@@ -753,6 +765,16 @@
     "techno",
     "experimental"
    ]
+  },
+  {
+   "id": "maison-3",
+   "name": "Maison 3",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
   },
   {
    "id": "maison-populaire",
@@ -1560,6 +1582,16 @@
    "known": false
   },
   {
+   "id": "andera",
+   "name": "Andera",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/dcf2eb90911c35efd9a7e57087b62bf0/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "anetha",
    "name": "Anetha",
    "tier": 0,
@@ -1782,6 +1814,16 @@
    "known": false
   },
   {
+   "id": "badknife",
+   "name": "Badknife",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1780b0d8b9a9b0a3bc8d832c9db",
+   "known": false
+  },
+  {
    "id": "bady",
    "name": "Bady (FR)",
    "tier": 0,
@@ -1895,6 +1937,16 @@
    "known": false
   },
   {
+   "id": "belaria",
+   "name": "Belaria",
+   "tier": 0,
+   "score": 16,
+   "popularity": 16,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178ab4452bf5761d0783865f4f2",
+   "known": false
+  },
+  {
    "id": "bella-claxton",
    "name": "Bella Claxton",
    "tier": 0,
@@ -1912,16 +1964,6 @@
    "popularity": 59,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17889b999621f0f9e50eba3b5fe",
-   "known": false
-  },
-  {
-   "id": "belleville-boogie-is-10",
-   "name": "Belleville Boogie is 10",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -1964,6 +2006,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d00004851d81cf8313f25e798ecc504d9",
+   "known": false
+  },
+  {
+   "id": "bile-noire",
+   "name": "Bile Noire",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -2034,6 +2086,16 @@
    "popularity": 27,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178814c79d97e5e1b57a39dfd25",
+   "known": false
+  },
+  {
+   "id": "boys-shorts",
+   "name": "Boys' Shorts",
+   "tier": 0,
+   "score": 42,
+   "popularity": 42,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17858d5312a80bb5c01eeaf0ef7",
    "known": false
   },
   {
@@ -2157,6 +2219,16 @@
    "known": false
   },
   {
+   "id": "casa-ata-mood-director",
+   "name": "CASA ATA: MOOD DIRECTOR",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "casual-plaza",
    "name": "Casual Plaza",
    "tier": 0,
@@ -2233,7 +2305,7 @@
    "score": 0,
    "popularity": 0,
    "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/54c152ee28509632b0030bfa10594ff9/250x250-000000-80-0-0.jpg",
+   "image": "https://i.scdn.co/image/ab6761610000f1784997f28088dbbbc1f5a50ac5",
    "known": false
   },
   {
@@ -2877,6 +2949,16 @@
    "known": false
   },
   {
+   "id": "dvde",
+   "name": "DVDE",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1787355aa1c02e2304da2e7b032",
+   "known": false
+  },
+  {
    "id": "dvs1",
    "name": "DVS1",
    "tier": 0,
@@ -2897,6 +2979,16 @@
    "known": false
   },
   {
+   "id": "echonomist",
+   "name": "Echonomist",
+   "tier": 0,
+   "score": 47,
+   "popularity": 47,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178a83159cf9daeba231fa526fd",
+   "known": false
+  },
+  {
    "id": "eczodia",
    "name": "ECZODIA",
    "tier": 0,
@@ -2904,6 +2996,26 @@
    "popularity": 55,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1780769bd171cd923645f348bd1",
+   "known": false
+  },
+  {
+   "id": "ede",
+   "name": "Ede",
+   "tier": 0,
+   "score": 24,
+   "popularity": 24,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/05facf1f0387c309f879ad18f24b7433/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "edouard",
+   "name": "Edouard!",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/989f72a85f0a0ade820f76c3ab19930f/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -3378,7 +3490,7 @@
   },
   {
    "id": "friends",
-   "name": "Friends",
+   "name": "FRIENDS",
    "tier": 0,
    "score": 43,
    "popularity": 43,
@@ -3514,16 +3626,6 @@
    "popularity": 17,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178ce84cc1f4d6ed0db312e7dfc",
-   "known": false
-  },
-  {
-   "id": "glaive",
-   "name": "Glaive",
-   "tier": 0,
-   "score": 70,
-   "popularity": 70,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178f400be855a03bee882dc9dc3",
    "known": false
   },
   {
@@ -3690,6 +3792,16 @@
    "known": false
   },
   {
+   "id": "hen-yanni",
+   "name": "HEN YANNI",
+   "tier": 0,
+   "score": 19,
+   "popularity": 19,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178afd9297d897f8f32040c6976",
+   "known": false
+  },
+  {
    "id": "herr-krank",
    "name": "Herr Krank",
    "tier": 0,
@@ -3833,8 +3945,8 @@
    "id": "iman-janes",
    "name": "Iman Janes",
    "tier": 0,
-   "score": 4,
-   "popularity": 4,
+   "score": 11,
+   "popularity": 11,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178ec02fdc57cbf25678b727445",
    "known": false
@@ -4003,6 +4115,16 @@
    "known": false
   },
   {
+   "id": "jan-decent",
+   "name": "Jan Decent",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "jayda-g",
    "name": "Jayda G",
    "tier": 0,
@@ -4033,6 +4155,16 @@
    "known": false
   },
   {
+   "id": "jazzy-2",
+   "name": "JAZZY (2)",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "jeanne-1",
    "name": "Jeanne (1)",
    "tier": 0,
@@ -4053,6 +4185,16 @@
    "known": false
   },
   {
+   "id": "jen-cardini",
+   "name": "Jen Cardini",
+   "tier": 0,
+   "score": 42,
+   "popularity": 42,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178d7c7de6782f5f79be339bd0e",
+   "known": false
+  },
+  {
    "id": "jersey",
    "name": "Jersey",
    "tier": 0,
@@ -4070,6 +4212,16 @@
    "popularity": null,
    "genres": [],
    "image": "",
+   "known": false
+  },
+  {
+   "id": "john-00-fleming",
+   "name": "John '00' Fleming",
+   "tier": 0,
+   "score": 28,
+   "popularity": 28,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178826be6ed6740a25aca1b097b",
    "known": false
   },
   {
@@ -4196,8 +4348,8 @@
    "id": "kaltblume",
    "name": "KALTBLUME",
    "tier": 0,
-   "score": 25,
-   "popularity": 25,
+   "score": 24,
+   "popularity": 24,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17889a4422de5b1802b4fdb1755",
    "known": false
@@ -4275,6 +4427,16 @@
   {
    "id": "kastet",
    "name": "Kastet",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "katy-de-jesus",
+   "name": "Katy De Jesus",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -4583,16 +4745,6 @@
    "known": false
   },
   {
-   "id": "lalisa",
-   "name": "Lalisa",
-   "tier": 0,
-   "score": 5,
-   "popularity": 5,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f1788084d3897978f3e3fc6f41e0",
-   "known": false
-  },
-  {
    "id": "lamalice",
    "name": "LAMALICE",
    "tier": 0,
@@ -4733,6 +4885,16 @@
    "known": false
   },
   {
+   "id": "lemon-mcwright",
+   "name": "Lemon McWright",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "lemtom",
    "name": "Lemtom",
    "tier": 0,
@@ -4770,6 +4932,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d000048512da140c0eeb793d399f0b729",
+   "known": false
+  },
+  {
+   "id": "life-is-hard",
+   "name": "Life is Hard",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/549b93e854a29cc6f56fc5ae385471eb39cbd678",
    "known": false
   },
   {
@@ -5215,6 +5387,16 @@
    "known": false
   },
   {
+   "id": "martin-fusee",
+   "name": "Martin Fusée",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "maryu",
    "name": "Maryu",
    "tier": 0,
@@ -5472,6 +5654,16 @@
    "popularity": 14,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17803e665583e030a4de8638edb",
+   "known": false
+  },
+  {
+   "id": "miura",
+   "name": "Miura",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/ca21e3948e7437aaef3724b80f4d697f/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -5798,6 +5990,16 @@
    "known": false
   },
   {
+   "id": "nja",
+   "name": "Næja",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17800d99557baed67d08a10f5c6",
+   "known": false
+  },
+  {
    "id": "noch-2",
    "name": "NOCH (2)",
    "tier": 0,
@@ -5895,16 +6097,6 @@
    "popularity": 11,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/df124cdb202b939826aa504e3972b895/250x250-000000-80-0-0.jpg",
-   "known": false
-  },
-  {
-   "id": "nyxvra",
-   "name": "Nyxvra",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17895a14239f31a73f8b7ef91ba",
    "known": false
   },
   {
@@ -6131,8 +6323,8 @@
    "id": "paul-cut",
    "name": "Paul Cut",
    "tier": 0,
-   "score": 27,
-   "popularity": 27,
+   "score": 29,
+   "popularity": 29,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d00004851615d7c6e68de96413f21307f",
    "known": false
@@ -6478,16 +6670,6 @@
    "known": false
   },
   {
-   "id": "rinzler",
-   "name": "Rinzler",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d0000485167193a4fccb6f87b28ef8f00",
-   "known": false
-  },
-  {
    "id": "riria",
    "name": "RIRIA",
    "tier": 0,
@@ -6535,6 +6717,16 @@
    "popularity": 50,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1786eb0849a68f16975eb6ae6b9",
+   "known": false
+  },
+  {
+   "id": "roi-perez",
+   "name": "Roi Perez",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -6815,6 +7007,16 @@
    "popularity": 1,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1785d3c444b2e09c2f564ac2923",
+   "known": false
+  },
+  {
+   "id": "serious-a",
+   "name": "Serious A",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/2daeb9b66b25bdc34a79fb63e6e1e571/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -7265,6 +7467,16 @@
    "popularity": null,
    "genres": [],
    "image": "",
+   "known": false
+  },
+  {
+   "id": "tevea",
+   "name": "Tévéa",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1780b1670031faa7e5bbd338f04",
    "known": false
   },
   {
@@ -7778,6 +7990,26 @@
    "known": false
   },
   {
+   "id": "yessir",
+   "name": "YESSIR",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/00304b5adf50e89389be8e48e909970d/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "yet-more",
+   "name": "Yet More",
+   "tier": 0,
+   "score": 36,
+   "popularity": 36,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17871c47ca0707f34e00ee8cf9d",
+   "known": false
+  },
+  {
    "id": "yolande",
    "name": "Yolande",
    "tier": 0,
@@ -7859,151 +8091,6 @@
   }
  ],
  "events": [
-  {
-   "id": "b3bfe6f1314a",
-   "title": "Glaive",
-   "venue_id": "central-chapelle",
-   "night": "2026-11-30",
-   "start": "2026-11-30T19:00:00.000",
-   "end": "2026-11-30T23:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "glaive",
-     "name": "Glaive",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2495722",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2495722"
-    }
-   ],
-   "interest": {
-    "score": 56,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Glaive (70)",
-     "lieu : Central Chapelle (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "f49faf42cb50",
-   "title": "Core W/ Lalisa ,Rinzler , Nyxvra",
-   "venue_id": "studio56",
-   "night": "2026-11-30",
-   "start": "2026-11-30T23:59:00.000",
-   "end": "2026-12-06T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "nyxvra",
-     "name": "Nyxvra",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "lalisa",
-     "name": "Lalisa",
-     "billing": "support"
-    },
-    {
-     "artist_id": "rinzler",
-     "name": "Rinzler",
-     "billing": "support"
-    }
-   ],
-   "genres": [],
-   "families": [],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2597271",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597271"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Nyxvra (8)",
-     "lieu : Studio56 (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "34d753e82b0b",
-   "title": "Acid Oslo",
-   "venue_id": "la-gare-le-gore",
-   "night": "2026-11-30",
-   "start": "2026-11-30T23:59:00.000",
-   "end": "2026-12-01T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "acid-oslo",
-     "name": "Acid Oslo",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2577405",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2577405"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Acid Oslo (8)",
-     "lieu : La Gare / Le Gore (palier 1)"
-    ]
-   }
-  },
   {
    "id": "1cb0f9ce9742",
    "title": "Signal W/ Møz ,Dox , Bckweel",
@@ -8360,6 +8447,55 @@
    }
   },
   {
+   "id": "995f42fd1daa",
+   "title": "WOH: BONNIE & CLYDE W/ KOBOYO & Life is Hard",
+   "venue_id": "silencio",
+   "night": "2026-12-02",
+   "start": "2026-12-02T23:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "life-is-hard",
+     "name": "Life is Hard",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597380",
+   "event_url": "https://ra.co/events/2597380",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597380"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597380"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597380"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597380"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Life is Hard (0)",
+     "lieu : Silencio (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "6fc36f36d1cf",
    "title": "Grand Theft Auto VI: A Night With Justice",
    "venue_id": "mia-mao",
@@ -8447,6 +8583,64 @@
     "reasons": [
      "tête d'affiche : GEE LEE (76)",
      "lieu : Rex Club (palier 3)"
+    ]
+   }
+  },
+  {
+   "id": "f06bceb7dd06",
+   "title": "CASA ATA: MOOD DIRECTOR & FRIENDS",
+   "venue_id": "silencio",
+   "night": "2026-12-03",
+   "start": "2026-12-03T23:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "friends",
+     "name": "FRIENDS",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "casa-ata-mood-director",
+     "name": "CASA ATA: MOOD DIRECTOR",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "deep house",
+    "afro house",
+    "techno"
+   ],
+   "families": [
+    "Techno",
+    "House",
+    "Afro & latin"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597381",
+   "event_url": "https://ra.co/events/2597381",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597381"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597381"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597381"
+    }
+   ],
+   "interest": {
+    "score": 37,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : FRIENDS (43)",
+     "lieu : Silencio (palier 1)"
     ]
    }
   },
@@ -10008,9 +10202,24 @@
    "end": "2026-12-05T04:30:00.000",
    "lineup": [
     {
-     "artist_id": "belleville-boogie-is-10",
-     "name": "Belleville Boogie is 10",
+     "artist_id": "martin-fusee",
+     "name": "Martin Fusée",
      "billing": "headliner"
+    },
+    {
+     "artist_id": "serious-a",
+     "name": "Serious A",
+     "billing": "support"
+    },
+    {
+     "artist_id": "jan-decent",
+     "name": "Jan Decent",
+     "billing": "support"
+    },
+    {
+     "artist_id": "lemon-mcwright",
+     "name": "Lemon McWright",
+     "billing": "support"
     }
    ],
    "genres": [
@@ -10037,7 +10246,7 @@
     "score": 12,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Belleville Boogie is 10 (8)",
+     "tête d'affiche : Martin Fusée (8)",
      "lieu : FOLIA (palier 1)"
     ]
    }
@@ -10324,6 +10533,61 @@
    }
   },
   {
+   "id": "f5f8e5144dcb",
+   "title": "BELLE ÉPOQUE!: JAALEX, Edouard!, Badknife, Andera",
+   "venue_id": "silencio",
+   "night": "2026-12-04",
+   "start": "2026-12-04T23:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "edouard",
+     "name": "Edouard!",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "badknife",
+     "name": "Badknife",
+     "billing": "support"
+    },
+    {
+     "artist_id": "andera",
+     "name": "Andera",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house"
+   ],
+   "families": [
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597384",
+   "event_url": "https://ra.co/events/2597384",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597384"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597384"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Edouard! (0)",
+     "lieu : Silencio (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "2c176cbf1131",
    "title": "Jazzy: Peace & Patience Tour — Central Chapelle",
    "venue_id": "central-chapelle",
@@ -10345,20 +10609,16 @@
     "Électro & bass",
     "Pop & club"
    ],
-   "price_min": 20.0,
+   "price_min": null,
    "currency": "CAD",
-   "ticket_url": "https://dice.fm/event/l8pwor-jazzy-peace-patience-dj-set-5th-dec-central-chapelle-paris-tickets",
+   "ticket_url": "",
    "event_url": "https://ra.co/events/2551167",
-   "image": "https://dice-media.imgix.net/attachments/2026-09-30/7c626473-0e4e-4c53-bd7c-5c064f16ceaa.jpg?rect=0%2C135%2C1080%2C1080",
+   "image": "",
    "status": "confirmed",
    "sources": [
     {
      "id": "ra",
      "url": "https://ra.co/events/2551167"
-    },
-    {
-     "id": "dice",
-     "url": "https://dice.fm/event/l8pwor-jazzy-peace-patience-dj-set-5th-dec-central-chapelle-paris-tickets"
     }
    ],
    "interest": {
@@ -10792,7 +11052,7 @@
    "lineup": [
     {
      "artist_id": "friends",
-     "name": "Friends",
+     "name": "FRIENDS",
      "billing": "headliner"
     },
     {
@@ -10824,7 +11084,7 @@
     "score": 37,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Friends (43)",
+     "tête d'affiche : FRIENDS (43)",
      "lieu : Le 9B (palier 1)"
     ]
    }
@@ -11113,6 +11373,79 @@
     "reasons": [
      "tête d'affiche : Chico Blanco (33)",
      "lieu : Le Hasard Ludique (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "d10b53f2490e",
+   "title": "Disorder x Ethereal Decibel Festival: Support Party",
+   "venue_id": "le-211",
+   "night": "2026-12-05",
+   "start": "2026-12-05T22:00:00.000",
+   "end": "2026-12-06T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "john-00-fleming",
+     "name": "John '00' Fleming",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "valise",
+     "name": "Valise (FR)",
+     "billing": "support"
+    },
+    {
+     "artist_id": "esteban-desigual",
+     "name": "Esteban Desigual",
+     "billing": "support"
+    },
+    {
+     "artist_id": "69db",
+     "name": "69DB",
+     "billing": "support"
+    },
+    {
+     "artist_id": "vegan-cake",
+     "name": "Vegan Cake",
+     "billing": "support"
+    },
+    {
+     "artist_id": "6thfloor",
+     "name": "6thFloor",
+     "billing": "support"
+    },
+    {
+     "artist_id": "corbeille-dallas",
+     "name": "Corbeille Dallas",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "trance",
+    "techno"
+   ],
+   "families": [
+    "Techno",
+    "Trance & hard"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2581925",
+   "event_url": "https://ra.co/events/2581925",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2581925"
+    }
+   ],
+   "interest": {
+    "score": 26,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : John '00' Fleming (28)",
+     "lieu : Le 211 (palier 1)"
     ]
    }
   },
@@ -11425,70 +11758,48 @@
    }
   },
   {
-   "id": "d10b53f2490e",
-   "title": "Disorder x Ethereal Decibel Festival: Support Party",
-   "venue_id": "le-211",
+   "id": "3ee8a8dc8ab6",
+   "title": "JAZZY, Miura, CAPTNNN",
+   "venue_id": "silencio",
    "night": "2026-12-05",
-   "start": "2026-12-05T22:00:00.000",
-   "end": "2026-12-06T07:00:00.000",
+   "start": "2026-12-05T23:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
    "lineup": [
     {
-     "artist_id": "valise",
-     "name": "Valise (FR)",
+     "artist_id": "jazzy-2",
+     "name": "JAZZY (2)",
      "billing": "headliner"
     },
     {
-     "artist_id": "esteban-desigual",
-     "name": "Esteban Desigual",
-     "billing": "support"
-    },
-    {
-     "artist_id": "69db",
-     "name": "69DB",
-     "billing": "support"
-    },
-    {
-     "artist_id": "vegan-cake",
-     "name": "Vegan Cake",
-     "billing": "support"
-    },
-    {
-     "artist_id": "6thfloor",
-     "name": "6thFloor",
-     "billing": "support"
-    },
-    {
-     "artist_id": "corbeille-dallas",
-     "name": "Corbeille Dallas",
+     "artist_id": "miura",
+     "name": "Miura",
      "billing": "support"
     }
    ],
    "genres": [
-    "trance",
     "techno"
    ],
    "families": [
-    "Techno",
-    "Trance & hard"
+    "Techno"
    ],
    "price_min": null,
    "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2581925",
-   "event_url": "https://ra.co/events/2581925",
+   "ticket_url": "https://ra.co/events/2597386",
+   "event_url": "https://ra.co/events/2597386",
    "image": "",
    "status": "confirmed",
    "sources": [
     {
      "id": "ra",
-     "url": "https://ra.co/events/2581925"
+     "url": "https://ra.co/events/2597386"
     }
    ],
    "interest": {
     "score": 12,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Valise (FR) (8)",
-     "lieu : Le 211 (palier 1)"
+     "tête d'affiche : JAZZY (2) (8)",
+     "lieu : Silencio (palier 1)"
     ]
    }
   },
@@ -12154,6 +12465,54 @@
     "reasons": [
      "tête d'affiche : Tasha (33)",
      "lieu : La Bellevilloise (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "e9cfd005c9e2",
+   "title": "WOH: DVDE & Maison Blanche",
+   "venue_id": "silencio",
+   "night": "2026-12-09",
+   "start": "2026-12-09T23:00:00.000",
+   "end": "2026-12-10T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "maison-blanche",
+     "name": "Maison Blanche",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "dvde",
+     "name": "DVDE",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "families": [
+    "House",
+    "Disco & funk"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597389",
+   "event_url": "https://ra.co/events/2597389",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597389"
+    }
+   ],
+   "interest": {
+    "score": 23,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Maison Blanche (23)",
+     "lieu : Silencio (palier 1)"
     ]
    }
   },
@@ -12969,7 +13328,7 @@
    "lineup": [
     {
      "artist_id": "friends",
-     "name": "Friends",
+     "name": "FRIENDS",
      "billing": "headliner"
     },
     {
@@ -13007,7 +13366,7 @@
     "score": 43,
     "tier": 1,
     "reasons": [
-     "tête d'affiche : Friends (43)",
+     "tête d'affiche : FRIENDS (43)",
      "lieu : La Java (palier 2)"
     ]
    }
@@ -13235,6 +13594,49 @@
    }
   },
   {
+   "id": "75074fd72cf2",
+   "title": "Boys' Shorts & Casey Spooner",
+   "venue_id": "maison-3",
+   "night": "2026-12-11",
+   "start": "2026-12-11T21:30:00.000",
+   "end": "2026-12-12T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "boys-shorts",
+     "name": "Boys' Shorts",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "house",
+    "electro"
+   ],
+   "families": [
+    "House",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597754",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597754"
+    }
+   ],
+   "interest": {
+    "score": 36,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Boys' Shorts (42)",
+     "lieu : Maison 3 (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "2158cad95acc",
    "title": "LYCANTHROPIE: Manu Le Malin, Ophidian, IN5OLENCE &MORE",
    "venue_id": "mia-mao",
@@ -13412,6 +13814,59 @@
     "reasons": [
      "tête d'affiche : NPC (17)",
      "lieu : La Java (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "9a6c84af7b8b",
+   "title": "HUUSH: HEN YANNI, Katy De Jesus, YESSIR",
+   "venue_id": "silencio",
+   "night": "2026-12-11",
+   "start": "2026-12-11T23:00:00.000",
+   "end": "2026-12-12T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "hen-yanni",
+     "name": "HEN YANNI",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "katy-de-jesus",
+     "name": "Katy De Jesus",
+     "billing": "support"
+    },
+    {
+     "artist_id": "yessir",
+     "name": "YESSIR",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "electro",
+    "techno"
+   ],
+   "families": [
+    "Techno",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597391",
+   "event_url": "https://ra.co/events/2597391",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597391"
+    }
+   ],
+   "interest": {
+    "score": 20,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : HEN YANNI (19)",
+     "lieu : Silencio (palier 1)"
     ]
    }
   },
@@ -13776,6 +14231,59 @@
     "reasons": [
      "tête d'affiche : Spectrum Waves: Anniversary (8)",
      "lieu : Magasins Généraux (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "fc85ef1888ed",
+   "title": "Surpat: Couvre x Chefs - Bodji - Zibliko Release Party",
+   "venue_id": "la-maison-bistrot",
+   "night": "2026-12-11",
+   "start": "2026-12-11T19:00:00.000",
+   "end": "2026-12-12T01:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "bile-noire",
+     "name": "Bile Noire",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "nja",
+     "name": "Næja",
+     "billing": "support"
+    },
+    {
+     "artist_id": "tevea",
+     "name": "Tévéa",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "club",
+    "kuduro"
+   ],
+   "families": [
+    "Afro & latin",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597388",
+   "event_url": "https://ra.co/events/2597388",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597388"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Bile Noire (8)",
+     "lieu : La Maison Bistrot (palier 1)"
     ]
    }
   },
@@ -14342,6 +14850,53 @@
     "reasons": [
      "tête d'affiche : KOAN Sound (41)",
      "lieu : Petit Bain (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "cebdd5e2fc71",
+   "title": "MORE OR LESS: Echonomist, Yet More, Ede",
+   "venue_id": "silencio",
+   "night": "2026-12-12",
+   "start": "2026-12-12T23:00:00.000",
+   "end": "2026-12-13T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "echonomist",
+     "name": "Echonomist",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "yet-more",
+     "name": "Yet More",
+     "billing": "support"
+    },
+    {
+     "artist_id": "ede",
+     "name": "Ede",
+     "billing": "support"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597392",
+   "event_url": "https://ra.co/events/2597392",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597392"
+    }
+   ],
+   "interest": {
+    "score": 40,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Echonomist (47)",
+     "lieu : Silencio (palier 1)"
     ]
    }
   },
@@ -16700,6 +17255,54 @@
    }
   },
   {
+   "id": "5276cea201ff",
+   "title": "SKIN: Jen Cardini, Roi Perez",
+   "venue_id": "silencio",
+   "night": "2026-12-18",
+   "start": "2026-12-18T23:59:00.000",
+   "end": "2026-12-19T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "jen-cardini",
+     "name": "Jen Cardini",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "roi-perez",
+     "name": "Roi Perez",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "ambient",
+    "trance"
+   ],
+   "families": [
+    "Trance & hard",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597404",
+   "event_url": "https://ra.co/events/2597404",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597404"
+    }
+   ],
+   "interest": {
+    "score": 36,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Jen Cardini (42)",
+     "lieu : Silencio (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "68bec6ddd117",
    "title": "tribalism - DVS1, Mana Mind",
    "venue_id": "essaim",
@@ -17944,6 +18547,56 @@
    }
   },
   {
+   "id": "b9dcd5c4fda6",
+   "title": "LA CUENTA POR FAVOR: Belaria, Agathe Mougin",
+   "venue_id": "silencio",
+   "night": "2026-12-19",
+   "start": "2026-12-19T23:00:00.000",
+   "end": "2026-12-20T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "belaria",
+     "name": "Belaria",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "agathe-mougin",
+     "name": "Agathe Mougin",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "techno",
+    "acid",
+    "hard techno"
+   ],
+   "families": [
+    "Techno",
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597396",
+   "event_url": "https://ra.co/events/2597396",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597396"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Belaria (16)",
+     "lieu : Silencio (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "28dab9cec6b7",
    "title": "YOUR LOCAL HOUSE CLUB",
    "venue_id": "badaboum",
@@ -19116,10 +19769,10 @@
     }
    ],
    "interest": {
-    "score": 37,
+    "score": 39,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : Paul Cut (27)",
+     "tête d'affiche : Paul Cut (29)",
      "lieu : Rex Club (palier 3)"
     ]
    }
@@ -19148,13 +19801,13 @@
      "billing": "support"
     },
     {
-     "artist_id": "kaltblume",
-     "name": "KALTBLUME",
+     "artist_id": "alex-nantaya",
+     "name": "Alex Nantaya",
      "billing": "support"
     },
     {
-     "artist_id": "alex-nantaya",
-     "name": "Alex Nantaya",
+     "artist_id": "kaltblume",
+     "name": "KALTBLUME",
      "billing": "support"
     }
    ],
@@ -22587,6 +23240,11 @@
      "billing": "support"
     },
     {
+     "artist_id": "iman-janes",
+     "name": "Iman Janes",
+     "billing": "support"
+    },
+    {
      "artist_id": "emma-b",
      "name": "Emma B",
      "billing": "support"
@@ -22604,11 +23262,6 @@
     {
      "artist_id": "maco-maria",
      "name": "Maco Maria",
-     "billing": "support"
-    },
-    {
-     "artist_id": "iman-janes",
-     "name": "Iman Janes",
      "billing": "support"
     },
     {
