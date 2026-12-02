@@ -1,25 +1,25 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-12-01T09:49:53Z",
+ "generated_at": "2026-12-02T06:38:29Z",
  "city": "paris",
  "city_label": "Paris",
  "timezone": "Europe/Paris",
  "demo": false,
  "window": {
-  "start": "2026-12-01",
-  "end": "2027-05-30"
+  "start": "2026-12-02",
+  "end": "2027-05-31"
  },
  "sources": [
   {
    "id": "ra",
    "ok": true,
-   "events": 328
+   "events": 338
   },
   {
    "id": "dice",
    "ok": true,
-   "events": 29
+   "events": 31
   }
  ],
  "venue_order": [
@@ -30,10 +30,10 @@
   "la-machine-du-moulin-rouge",
   "sacre",
   "la-java",
+  "gate-club-paris",
   "la-defense-arena",
   "plage-de-torcy",
   "essaim",
-  "gate-club-paris",
   "104-centquatre",
   "central-chapelle",
   "la-bellevilloise",
@@ -48,30 +48,33 @@
   "cite-de-la-musique",
   "le-211",
   "le-bataclan",
+  "phono-museum",
   "tba",
   "silencio",
   "zenith-paris-la-villette",
   "la-cigale",
   "miniwax",
-  "la-maison-de-la-conversation",
   "le-9b",
   "la-maroquinerie",
   "nouveau-casino",
   "glazart",
+  "le-poisson-volant",
   "le-trianon",
   "wanderlust",
   "espace-alexandre-iii-bridge",
   "popup",
   "elysee-montmartre",
   "bal-chavaux",
+  "magasins-generaux",
   "tba-75013",
   "la-gaite-lyrique",
   "le-hasard-ludique",
+  "le-mazette",
   "peniche-adelaide",
   "la-rotonde-stalingrad",
   "maison-3",
   "tba-villa-riberolle-75020-paris-france",
-  "tba-secret-place",
+  "dojo-de-paris",
   "tba-theatre-romain-rolland-villejuif",
   "eglise-saint-eustache",
   "badaboum",
@@ -82,10 +85,8 @@
   "bourse-de-commerce-pinault-collection",
   "pamela-club",
   "l-olympia",
-  "le-mazette",
   "les-relais-solidaires",
   "mains-doeuvres",
-  "studio56",
   "maison-populaire",
   "punk-paradise",
   "communale-saint-ouen",
@@ -94,17 +95,18 @@
   "42-marches",
   "amaluna-paris",
   "babour-sauvage",
+  "bizz-art",
   "chalet-du-lac",
   "chateau-ephemere",
   "folia",
   "frequence-paris",
+  "kuku-paris",
   "la-maison-bistrot",
   "le-chinois",
   "le-cirque-electrique",
   "le-discobar",
   "le-generator-paris",
-  "le-poisson-volant",
-  "magasins-generaux",
+  "le-river-s-king",
   "philharmonie-de-paris",
   "tba-kolo",
   "tba-le-tlm-paris-105-rue-curial-75019-paris-france",
@@ -178,6 +180,16 @@
   {
    "id": "bal-chavaux",
    "name": "Bal Chavaux",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "bizz-art",
+   "name": "Bizz'Art",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -283,6 +295,16 @@
    "genres": []
   },
   {
+   "id": "dojo-de-paris",
+   "name": "Dojo de Paris",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
    "id": "eglise-saint-eustache",
    "name": "Église Saint-Eustache",
    "type": "club",
@@ -359,7 +381,7 @@
   },
   {
    "id": "gate-club-paris",
-   "name": "GATE CLUB PARIS",
+   "name": "Gate Club Paris",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -380,6 +402,16 @@
     "bass",
     "dub"
    ]
+  },
+  {
+   "id": "kuku-paris",
+   "name": "Kúkú Paris",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
   },
   {
    "id": "l-olympia",
@@ -487,16 +519,6 @@
   {
    "id": "la-maison-bistrot",
    "name": "La Maison Bistrot",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "la-maison-de-la-conversation",
-   "name": "la Maison de la Conversation",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -683,6 +705,16 @@
   {
    "id": "le-poisson-volant",
    "name": "Le Poisson Volant",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "le-river-s-king",
+   "name": "Le River's King",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -898,6 +930,16 @@
    "genres": []
   },
   {
+   "id": "phono-museum",
+   "name": "Phono Museum",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
    "id": "plage-de-torcy",
    "name": "Plage De Torcy",
    "type": "club",
@@ -984,19 +1026,6 @@
    "genres": []
   },
   {
-   "id": "studio56",
-   "name": "Studio56",
-   "type": "club",
-   "tier": 2,
-   "capacity": 500,
-   "address": "Paris",
-   "url": "",
-   "genres": [
-    "techno",
-    "hard"
-   ]
-  },
-  {
    "id": "swell-dance",
    "name": "Swell Dance",
    "type": "club",
@@ -1059,16 +1088,6 @@
   {
    "id": "tba-paris-lieu-a-annoncer",
    "name": "TBA - Paris — Lieu à annoncer",
-   "type": "club",
-   "tier": 1,
-   "capacity": null,
-   "address": "",
-   "url": "",
-   "genres": []
-  },
-  {
-   "id": "tba-secret-place",
-   "name": "TBA - Secret Place",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -1794,6 +1813,26 @@
    "known": false
   },
   {
+   "id": "b-future-beats-night",
+   "name": "B Future Beats Night",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "b3bz",
+   "name": "b3bz",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "baba-stiltz",
    "name": "Baba Stiltz",
    "tier": 0,
@@ -1914,6 +1953,16 @@
    "popularity": 38,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17849ee162711f0e70e9d36bb17",
+   "known": false
+  },
+  {
+   "id": "basic-chanel",
+   "name": "basic chanel",
+   "tier": 0,
+   "score": 33,
+   "popularity": 33,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485145437e9a56394fd55957208a",
    "known": false
   },
   {
@@ -2079,6 +2128,16 @@
    "known": false
   },
   {
+   "id": "bodji",
+   "name": "Bodji",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/b9320f91668d1e273a8905ecdf4ed3cd/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "bonnie-spacey",
    "name": "Bonnie Spacey",
    "tier": 0,
@@ -2216,6 +2275,16 @@
    "popularity": 28,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178f876a591af2cf12c230d8701",
+   "known": false
+  },
+  {
+   "id": "carrier",
+   "name": "Carrier",
+   "tier": 0,
+   "score": 24,
+   "popularity": 24,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17804ed8079805c44948a8acbd1",
    "known": false
   },
   {
@@ -2359,6 +2428,16 @@
    "known": false
   },
   {
+   "id": "chris-collins",
+   "name": "Chris Collins",
+   "tier": 0,
+   "score": 49,
+   "popularity": 49,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17849432985d360b9eca42c0001",
+   "known": false
+  },
+  {
    "id": "chris-thomas",
    "name": "Chris Thomas",
    "tier": 0,
@@ -2486,6 +2565,16 @@
    "popularity": 8,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/d2b8aa41b08320b129912415c7a0f785/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "contrecoeur",
+   "name": "Contrecoeur",
+   "tier": 0,
+   "score": 41,
+   "popularity": 41,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178649d113fc7ee17c32eb68556",
    "known": false
   },
   {
@@ -2816,6 +2905,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17808ebfb10d91e8b7cef562b19",
+   "known": false
+  },
+  {
+   "id": "dj-fart-in-the-club",
+   "name": "DJ Fart in the Club",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -3389,6 +3488,16 @@
    "known": false
   },
   {
+   "id": "fetva",
+   "name": "fetva",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "flash-cocotte",
    "name": "Flash Cocotte",
    "tier": 0,
@@ -3426,6 +3535,16 @@
    "popularity": 45,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17800e0c185a4440cbf9bb9cd28",
+   "known": false
+  },
+  {
+   "id": "forest-drive-west",
+   "name": "Forest Drive West",
+   "tier": 0,
+   "score": 35,
+   "popularity": 35,
+   "genres": [],
+   "image": "https://i.scdn.co/image/4220441795007e7849ea622709df51934319817a",
    "known": false
   },
   {
@@ -3571,6 +3690,16 @@
   {
    "id": "galop-galop",
    "name": "Galop Galop",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "gate-club-paris",
+   "name": "Gate Club Paris",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -3782,6 +3911,26 @@
    "known": false
   },
   {
+   "id": "headache",
+   "name": "Headache",
+   "tier": 0,
+   "score": 57,
+   "popularity": 57,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17865f233b0d88ce3616f7a2275",
+   "known": false
+  },
+  {
+   "id": "helen-island",
+   "name": "Helen Island",
+   "tier": 0,
+   "score": 38,
+   "popularity": 38,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1783eb1c3d9b1bc53fef242959b",
+   "known": false
+  },
+  {
    "id": "helena-hauff",
    "name": "Helena Hauff",
    "tier": 0,
@@ -3922,6 +4071,16 @@
    "known": false
   },
   {
+   "id": "ikonic",
+   "name": "Ikonic",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851610de121d678c960263760bd",
+   "known": false
+  },
+  {
    "id": "ilario-alicante",
    "name": "Ilario Alicante",
    "tier": 0,
@@ -3929,16 +4088,6 @@
    "popularity": 50,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178d5607d60cca5e3c28e88c059",
-   "known": false
-  },
-  {
-   "id": "ill-spleen",
-   "name": "Ill Spleen",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
    "known": false
   },
   {
@@ -4415,6 +4564,16 @@
    "known": false
   },
   {
+   "id": "kasango",
+   "name": "KASANGO",
+   "tier": 0,
+   "score": 78,
+   "popularity": 78,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17808faa46da03ce1a1de05e35e",
+   "known": false
+  },
+  {
    "id": "kasra",
    "name": "Kasra",
    "tier": 0,
@@ -4575,6 +4734,16 @@
    "known": false
   },
   {
+   "id": "konduku",
+   "name": "Konduku",
+   "tier": 0,
+   "score": 20,
+   "popularity": 20,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1789417e47d127302503d0861c2",
+   "known": false
+  },
+  {
    "id": "kriss-da-traxx-recordings",
    "name": "Kriss (da-traxx recordings)",
    "tier": 0,
@@ -4598,10 +4767,10 @@
    "id": "krol",
    "name": "Krol",
    "tier": 0,
-   "score": 36,
-   "popularity": 36,
+   "score": 18,
+   "popularity": 18,
    "genres": [],
-   "image": "https://cdn-images.dzcdn.net/images/artist/b3cdd294c2b9d21f79fed94975e3446d/250x250-000000-80-0-0.jpg",
+   "image": "https://i.scdn.co/image/ab6761610000f1784385dd86ae34f87ed9a114ec",
    "known": false
   },
   {
@@ -4615,6 +4784,16 @@
    "known": false
   },
   {
+   "id": "ksenia-kamikaza",
+   "name": "Ksenia Kamikaza",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178d2c9f0b81310117c34ab5440",
+   "known": false
+  },
+  {
    "id": "kuki",
    "name": "Kuki",
    "tier": 0,
@@ -4622,6 +4801,16 @@
    "popularity": 49,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1789971974d2ef85695af04b09d",
+   "known": false
+  },
+  {
+   "id": "kuku-paris-from-u",
+   "name": "Kuku Paris - From Ü",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -5012,6 +5201,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178ee69ded3cf3a215ff4f25788",
+   "known": false
+  },
+  {
+   "id": "low-jack",
+   "name": "Low Jack",
+   "tier": 0,
+   "score": 15,
+   "popularity": 15,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1789e73d5499acc266b54e3a012",
    "known": false
   },
   {
@@ -5417,16 +5616,6 @@
    "known": false
   },
   {
-   "id": "massai",
-   "name": "Massaï",
-   "tier": 0,
-   "score": 59,
-   "popularity": 59,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17828e51abb79467f7d001059e8",
-   "known": false
-  },
-  {
    "id": "massimo",
    "name": "Massimo (IT)",
    "tier": 0,
@@ -5477,6 +5666,16 @@
    "known": false
   },
   {
+   "id": "mcr-t",
+   "name": "MCR-T",
+   "tier": 0,
+   "score": 66,
+   "popularity": 66,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17813c354bf032479d1c2437f88",
+   "known": false
+  },
+  {
    "id": "medusa",
    "name": "MEDUSA",
    "tier": 0,
@@ -5498,7 +5697,7 @@
   },
   {
    "id": "mel",
-   "name": "Mel (FR)",
+   "name": "Mel",
    "tier": 0,
    "score": 25,
    "popularity": 25,
@@ -6140,6 +6339,16 @@
    "known": false
   },
   {
+   "id": "olga-b",
+   "name": "OLGA B.",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "olivia-mendez",
    "name": "Olivia Mendez",
    "tier": 0,
@@ -6247,6 +6456,16 @@
    "popularity": 58,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17861bf4c504c344eb911b4c901",
+   "known": false
+  },
+  {
+   "id": "pam-unofficial",
+   "name": "pam (unofficial)",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -6470,16 +6689,6 @@
    "known": false
   },
   {
-   "id": "plo-man",
-   "name": "PLO Man",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "polo-jaffa",
    "name": "POLO JAFFA",
    "tier": 0,
@@ -6517,6 +6726,16 @@
    "popularity": null,
    "genres": [],
    "image": "",
+   "known": false
+  },
+  {
+   "id": "promesses",
+   "name": "Promesses",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/e4131e6b005ec1b8cabeb165b0dedb60/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -6622,6 +6841,16 @@
   {
    "id": "rebequita",
    "name": "Rebequita",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "redkoffee",
+   "name": "redkoffee",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -7070,6 +7299,16 @@
    "known": false
   },
   {
+   "id": "shdw",
+   "name": "SHDW",
+   "tier": 0,
+   "score": 31,
+   "popularity": 31,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1780df6d8944298a996ac55b01b",
+   "known": false
+  },
+  {
    "id": "shy-one",
    "name": "Shy One",
    "tier": 0,
@@ -7142,16 +7381,6 @@
   {
    "id": "skrma",
    "name": "SKRMA",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "skrma-2",
-   "name": "SKRMA (2)",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -7237,6 +7466,16 @@
    "popularity": null,
    "genres": [],
    "image": "",
+   "known": false
+  },
+  {
+   "id": "souzo",
+   "name": "Souzo",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d000048518112bd50e2942f80ade89c07",
    "known": false
   },
   {
@@ -7447,6 +7686,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178230335b86fb5e67f26d5a4f5",
+   "known": false
+  },
+  {
+   "id": "temperature-7",
+   "name": "TEMPERATURE #7",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -7680,6 +7929,16 @@
    "known": false
   },
   {
+   "id": "tryce",
+   "name": "TRYCE",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178b1a56d6882618854059bbec0",
+   "known": false
+  },
+  {
    "id": "two-dots",
    "name": "Two Dots (FR)",
    "tier": 0,
@@ -7830,6 +8089,16 @@
    "known": false
   },
   {
+   "id": "vegyn",
+   "name": "Vegyn",
+   "tier": 0,
+   "score": 69,
+   "popularity": 69,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1789e782711ee76bb0df5ad15c3",
+   "known": false
+  },
+  {
    "id": "vel",
    "name": "VEL (MA)",
    "tier": 0,
@@ -7900,6 +8169,16 @@
    "known": false
   },
   {
+   "id": "vladimir-ivkovic",
+   "name": "Vladimir Ivkovic",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d000048512681dd7910a306f7b97bec0b",
+   "known": false
+  },
+  {
    "id": "waeys",
    "name": "Waeys",
    "tier": 0,
@@ -7937,6 +8216,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17849d83d1f1c2b62a6f8c2b24c",
+   "known": false
+  },
+  {
+   "id": "winter-boat-party",
+   "name": "Winter Boat Party",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -8091,90 +8380,6 @@
   }
  ],
  "events": [
-  {
-   "id": "1cb0f9ce9742",
-   "title": "Signal W/ Møz ,Dox , Bckweel",
-   "venue_id": "studio56",
-   "night": "2026-12-01",
-   "start": "2026-12-01T23:59:00.000",
-   "end": "2026-12-02T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "mz",
-     "name": "MØZ",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "techno",
-    "trance"
-   ],
-   "families": [
-    "Techno",
-    "Trance & hard"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2597272",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2597272"
-    }
-   ],
-   "interest": {
-    "score": 18,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : MØZ (8)",
-     "lieu : Studio56 (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "cd356db84834",
-   "title": "JAM DU BPM CONTEST",
-   "venue_id": "la-gare-le-gore",
-   "night": "2026-12-01",
-   "start": "2026-12-01T23:59:00.000",
-   "end": "2026-12-02T05:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "jam-du-bpm-contest",
-     "name": "JAM DU BPM CONTEST",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2592871",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2592871"
-    }
-   ],
-   "interest": {
-    "score": 12,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : JAM DU BPM CONTEST (8)",
-     "lieu : La Gare / Le Gore (palier 1)"
-    ]
-   }
-  },
   {
    "id": "5adcc1b3774a",
    "title": "Baccvs - Rite IV: The Pulse - Camporeale, Tomoo, Droms, Camille Luciani, Bakean",
@@ -8785,6 +8990,54 @@
    }
   },
   {
+   "id": "1ea09c5b72cb",
+   "title": "Kuku Paris - From Ü X Ikonic",
+   "venue_id": "kuku-paris",
+   "night": "2026-12-03",
+   "start": "2026-12-03T23:30:00.000",
+   "end": "2026-12-04T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "kuku-paris-from-u",
+     "name": "Kuku Paris - From Ü",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "ikonic",
+     "name": "Ikonic",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "tech house",
+    "afro house"
+   ],
+   "families": [
+    "House",
+    "Afro & latin"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598249",
+   "event_url": "https://ra.co/events/2598249",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598249"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Kuku Paris - From Ü (8)",
+     "lieu : Kúkú Paris (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "d410d7cdea03",
    "title": "MELANIN release party 'LOW TIDE'",
    "venue_id": "le-poisson-volant",
@@ -8838,6 +9091,49 @@
     "reasons": [
      "tête d'affiche : Kokoprisci (8)",
      "lieu : Le Poisson Volant (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "80d0906d519e",
+   "title": "Winter Boat Party",
+   "venue_id": "le-river-s-king",
+   "night": "2026-12-03",
+   "start": "2026-12-03T19:00:00.000",
+   "end": "2026-12-04T02:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "winter-boat-party",
+     "name": "Winter Boat Party",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "families": [
+    "House",
+    "Disco & funk"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598238",
+   "event_url": "https://ra.co/events/2598238",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598238"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Winter Boat Party (8)",
+     "lieu : Le River's King (palier 1)"
     ]
    }
   },
@@ -9097,6 +9393,54 @@
     "reasons": [
      "tête d'affiche : Interplanetary Criminal (78)",
      "lieu : Mia Mao (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "8d78ab7e4438",
+   "title": "KASANGO X Gate Club Paris",
+   "venue_id": "gate-club-paris",
+   "night": "2026-12-04",
+   "start": "2026-12-04T23:30:00.000",
+   "end": "2026-12-05T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "kasango",
+     "name": "KASANGO",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "gate-club-paris",
+     "name": "Gate Club Paris",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "tech house",
+    "afro house"
+   ],
+   "families": [
+    "House",
+    "Afro & latin"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598263",
+   "event_url": "https://ra.co/events/2598263",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598263"
+    }
+   ],
+   "interest": {
+    "score": 62,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : KASANGO (78)",
+     "lieu : Gate Club Paris (palier 1)"
     ]
    }
   },
@@ -10194,6 +10538,43 @@
    }
   },
   {
+   "id": "cc7972943a49",
+   "title": "3TWI Afterparty with Bobby Beethoven, Cyrus & redkoffee",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-04",
+   "start": "2026-12-04T23:59:00.000",
+   "end": "2026-12-05T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "redkoffee",
+     "name": "redkoffee",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597843",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597843"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : redkoffee (8)",
+     "lieu : Le Poisson Volant (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "54a707b09913",
    "title": "Belleville Boogie is 10",
    "venue_id": "folia",
@@ -10627,6 +11008,48 @@
     "reasons": [
      "tête d'affiche : Jazzy (IRL) (87)",
      "lieu : Central Chapelle (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "e76b339c6f85",
+   "title": "Headache PRESENTS: OFFICIAL AFTER PARTY",
+   "venue_id": "phono-museum",
+   "night": "2026-12-05",
+   "start": "2026-12-05T23:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "vegyn",
+     "name": "Vegyn",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "headache",
+     "name": "Headache",
+     "billing": "support"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598512",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598512"
+    }
+   ],
+   "interest": {
+    "score": 56,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : Vegyn (69)",
+     "lieu : Phono Museum (palier 1)"
     ]
    }
   },
@@ -11941,6 +12364,49 @@
    }
   },
   {
+   "id": "dbbb4955bffe",
+   "title": "TEMPERATURE #7",
+   "venue_id": "bizz-art",
+   "night": "2026-12-05",
+   "start": "2026-12-05T23:00:00.000",
+   "end": "2026-12-06T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "temperature-7",
+     "name": "TEMPERATURE #7",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "hip-hop",
+    "afrobeat"
+   ],
+   "families": [
+    "Afro & latin",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598335",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598335"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : TEMPERATURE #7 (8)",
+     "lieu : Bizz'Art (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "52c82af687ca",
    "title": "Tapas Nocturne Présente Fahrenight#1",
    "venue_id": "la-cite-fertile",
@@ -11985,6 +12451,49 @@
     "reasons": [
      "tête d'affiche : Jacob (UK) (0)",
      "lieu : La Cité Fertile (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "73c83b3b5497",
+   "title": "SHE ATE with Buatoma, Apinti, Corder Bollie & fetva",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-05",
+   "start": "2026-12-05T23:59:00.000",
+   "end": "2026-12-06T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "fetva",
+     "name": "fetva",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "club",
+    "experimental"
+   ],
+   "families": [
+    "Pop & club",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597846",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597846"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : fetva (0)",
+     "lieu : Le Poisson Volant (palier 1)"
     ]
    }
   },
@@ -12934,6 +13443,50 @@
    }
   },
   {
+   "id": "d7d080c72f48",
+   "title": "Yoko Ûno, Ima & b3bz",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-10",
+   "start": "2026-12-10T23:30:00.000",
+   "end": "2026-12-11T04:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "b3bz",
+     "name": "b3bz",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "bass",
+    "techno",
+    "dub techno"
+   ],
+   "families": [
+    "Techno",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598189",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598189"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : b3bz (8)",
+     "lieu : Le Poisson Volant (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "053b2d2122a0",
    "title": "59 BEL RECORDS: AIN'T MARCO & Ian Maur",
    "venue_id": "la-gare-le-gore",
@@ -13257,68 +13810,6 @@
    }
   },
   {
-   "id": "418fb3b2383c",
-   "title": "Memory Lane III By Sentaku",
-   "venue_id": "la-maison-de-la-conversation",
-   "night": "2026-12-11",
-   "start": "2026-12-11T23:59:00.000",
-   "end": "2026-12-12T11:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "massai",
-     "name": "Massaï",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "mel",
-     "name": "Mel (FR)",
-     "billing": "support"
-    },
-    {
-     "artist_id": "plo-man",
-     "name": "PLO Man",
-     "billing": "support"
-    },
-    {
-     "artist_id": "ill-spleen",
-     "name": "Ill Spleen",
-     "billing": "support"
-    },
-    {
-     "artist_id": "lamalice",
-     "name": "LAMALICE",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "minimal techno"
-   ],
-   "families": [
-    "Techno"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2589493",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2589493"
-    }
-   ],
-   "interest": {
-    "score": 48,
-    "tier": 1,
-    "reasons": [
-     "tête d'affiche : Massaï (59)",
-     "lieu : la Maison de la Conversation (palier 1)"
-    ]
-   }
-  },
-  {
    "id": "3a39cf108307",
    "title": "Break The Stage Anniversary with OhDear & Friends",
    "venue_id": "la-java",
@@ -13617,7 +14108,7 @@
    ],
    "price_min": null,
    "currency": "CAD",
-   "ticket_url": "",
+   "ticket_url": "https://ra.co/events/2597754",
    "event_url": "https://ra.co/events/2597754",
    "image": "",
    "status": "confirmed",
@@ -13935,6 +14426,11 @@
      "artist_id": "future-beats-night-11-12-2026",
      "name": "Future Beats Night 11.12.2026",
      "billing": "support"
+    },
+    {
+     "artist_id": "b-future-beats-night",
+     "name": "B Future Beats Night",
+     "billing": "support"
     }
    ],
    "genres": [
@@ -13957,7 +14453,7 @@
     },
     {
      "id": "dice",
-     "url": "https://dice.fm/event/r32k3q-let-me-hold-you-rb-future-beats-night-11122026-11th-dec-djoon-paris-tickets"
+     "url": "https://dice.fm/event/r32k3q-let-me-hold-you-rb-future-beats-night-11th-dec-djoon-paris-tickets"
     }
    ],
    "interest": {
@@ -14256,6 +14752,11 @@
      "artist_id": "tevea",
      "name": "Tévéa",
      "billing": "support"
+    },
+    {
+     "artist_id": "bodji",
+     "name": "Bodji",
+     "billing": "support"
     }
    ],
    "genres": [
@@ -14266,16 +14767,20 @@
     "Afro & latin",
     "Pop & club"
    ],
-   "price_min": null,
+   "price_min": 0.0,
    "currency": "CAD",
    "ticket_url": "https://ra.co/events/2597388",
    "event_url": "https://ra.co/events/2597388",
-   "image": "",
+   "image": "https://dice-media.imgix.net/attachments/2026-11-30/70084c31-7543-4a84-b904-cd8c8bb325b4.jpg?rect=0%2C0%2C1440%2C1440",
    "status": "confirmed",
    "sources": [
     {
      "id": "ra",
      "url": "https://ra.co/events/2597388"
+    },
+    {
+     "id": "dice",
+     "url": "https://dice.fm/event/dlkg9g-bodji-zibliko-release-party-11th-dec-la-maison-bistrot-paris-tickets"
     }
    ],
    "interest": {
@@ -14332,6 +14837,48 @@
     "reasons": [
      "tête d'affiche : Ernesto Chahoud (8)",
      "lieu : Bal Chavaux (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "0a9d9ab4e4d3",
+   "title": "another psyop with pam & TRYCE",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-11",
+   "start": "2026-12-11T23:59:00.000",
+   "end": "2026-12-12T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "pam-unofficial",
+     "name": "pam (unofficial)",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "tryce",
+     "name": "TRYCE",
+     "billing": "support"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598190",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598190"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : pam (unofficial) (8)",
+     "lieu : Le Poisson Volant (palier 1)"
     ]
    }
   },
@@ -15477,6 +16024,47 @@
    }
   },
   {
+   "id": "3e452e1b51ef",
+   "title": "AFTER O'CLOCK: Ksenia Kamikaza, RAZIEL TYMRAK, DCLVIII",
+   "venue_id": "glazart",
+   "night": "2026-12-12",
+   "start": "2026-12-12T06:00:00.000",
+   "end": "2026-12-12T16:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "ksenia-kamikaza",
+     "name": "Ksenia Kamikaza",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598058",
+   "event_url": "https://ra.co/events/2598058",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598058"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Ksenia Kamikaza (0)",
+     "lieu : Glazart (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "41a6a9a6a190",
    "title": "BOYS FROM JAPAN",
    "venue_id": "pamela-club",
@@ -15606,10 +16194,6 @@
     {
      "id": "ra",
      "url": "https://ra.co/events/2584779"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2584775"
     }
    ],
    "interest": {
@@ -15976,6 +16560,43 @@
     "reasons": [
      "tête d'affiche : piaconcept (0)",
      "lieu : Poush (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "e1d3ce8460b9",
+   "title": "REDSTARSTILL & Promesses",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-12",
+   "start": "2026-12-12T23:59:00.000",
+   "end": "2026-12-13T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "promesses",
+     "name": "Promesses",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598194",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598194"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Promesses (0)",
+     "lieu : Le Poisson Volant (palier 1)"
     ]
    }
   },
@@ -16444,7 +17065,7 @@
     "tier": 2,
     "reasons": [
      "tête d'affiche : Bob Sinclar (93)",
-     "lieu : GATE CLUB PARIS (palier 1)"
+     "lieu : Gate Club Paris (palier 1)"
     ]
    }
   },
@@ -17096,11 +17717,6 @@
      "billing": "support"
     },
     {
-     "artist_id": "krol",
-     "name": "Krol",
-     "billing": "support"
-    },
-    {
      "artist_id": "gabriel-belabbas",
      "name": "Gabriel Belabbas",
      "billing": "support"
@@ -17108,6 +17724,11 @@
     {
      "artist_id": "aman-umber",
      "name": "Aman Umber",
+     "billing": "support"
+    },
+    {
+     "artist_id": "krol",
+     "name": "Krol",
      "billing": "support"
     },
     {
@@ -17299,6 +17920,54 @@
     "reasons": [
      "tête d'affiche : Jen Cardini (42)",
      "lieu : Silencio (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "fbd21a8fc67c",
+   "title": "Miracles Residency with Helen Island & Low Lack",
+   "venue_id": "le-poisson-volant",
+   "night": "2026-12-18",
+   "start": "2026-12-18T23:59:00.000",
+   "end": "2026-12-19T05:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "helen-island",
+     "name": "Helen Island",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "low-jack",
+     "name": "Low Jack",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "electro",
+    "r&b"
+   ],
+   "families": [
+    "Électro & bass",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598195",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598195"
+    }
+   ],
+   "interest": {
+    "score": 33,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Helen Island (38)",
+     "lieu : Le Poisson Volant (palier 1)"
     ]
    }
   },
@@ -18169,6 +18838,48 @@
     "reasons": [
      "tête d'affiche : DBBD (57)",
      "lieu : FVTVR (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "cf3288eba4d2",
+   "title": "ZSONGO SAPEURS EDITION",
+   "venue_id": "la-machine-du-moulin-rouge",
+   "night": "2026-12-19",
+   "start": "2026-12-19T23:59:00.000",
+   "end": "2026-12-20T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "chris-collins",
+     "name": "Chris Collins",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "afrobeat",
+    "amapiano"
+   ],
+   "families": [
+    "Afro & latin"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598233",
+   "event_url": "https://ra.co/events/2598233",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598233"
+    }
+   ],
+   "interest": {
+    "score": 53,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : Chris Collins (49)",
+     "lieu : La Machine du Moulin Rouge (palier 3)"
     ]
    }
   },
@@ -19084,18 +19795,13 @@
    "end": "2026-12-20T23:59:00.000",
    "lineup": [
     {
-     "artist_id": "skrma-2",
-     "name": "SKRMA (2)",
+     "artist_id": "pepiita",
+     "name": "PEPIITA",
      "billing": "headliner"
     },
     {
      "artist_id": "kvkn",
      "name": "KVKN",
-     "billing": "support"
-    },
-    {
-     "artist_id": "pepiita",
-     "name": "PEPIITA",
      "billing": "support"
     },
     {
@@ -19129,17 +19835,13 @@
     {
      "id": "ra",
      "url": "https://ra.co/events/2597021"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2595504"
     }
    ],
    "interest": {
-    "score": 19,
+    "score": 18,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : SKRMA (2) (8)",
+     "tête d'affiche : PEPIITA (8)",
      "lieu : La Station - Gare des Mines (palier 2)"
     ]
    }
@@ -19778,12 +20480,12 @@
    }
   },
   {
-   "id": "63af4402c044",
+   "id": "1e82d8e26388",
    "title": "GRÜV NYE • Elli Acula, RUIZ OSC1, Antigone, KALTBLUME, Alex Nantaya",
-   "venue_id": "tba-secret-place",
+   "venue_id": "dojo-de-paris",
    "night": "2026-12-31",
    "start": "2026-12-31T23:00:00.000",
-   "end": "2027-01-01T07:00:00.000",
+   "end": "2027-01-01T09:00:00.000",
    "lineup": [
     {
      "artist_id": "antigone",
@@ -19834,7 +20536,7 @@
     "tier": 0,
     "reasons": [
      "tête d'affiche : Antigone (34)",
-     "lieu : TBA - Secret Place (palier 1)"
+     "lieu : Dojo de Paris (palier 1)"
     ]
    }
   },
@@ -20432,6 +21134,47 @@
    }
   },
   {
+   "id": "54acb2c25648",
+   "title": "tribalism - SHDW - all night long",
+   "venue_id": "essaim",
+   "night": "2027-01-08",
+   "start": "2027-01-08T23:00:00.000",
+   "end": "2027-01-09T06:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "shdw",
+     "name": "SHDW",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2585976",
+   "event_url": "https://ra.co/events/2585976",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2585976"
+    }
+   ],
+   "interest": {
+    "score": 28,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : SHDW (31)",
+     "lieu : essaim (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "60a5f6512d44",
    "title": "F.E.G Take Over",
    "venue_id": "point-ephemere",
@@ -20940,6 +21683,47 @@
     "reasons": [
      "tête d'affiche : Laurence Guy (59)",
      "lieu : Cabaret Sauvage (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "a339051cda19",
+   "title": "GRANDE FÊTE DE PAILLETTES POMPETTES : No rules only glitter",
+   "venue_id": "le-mazette",
+   "night": "2027-01-15",
+   "start": "2027-01-15T18:00:00+01:00",
+   "end": "2027-01-16T04:00:00+01:00",
+   "lineup": [
+    {
+     "artist_id": "contrecoeur",
+     "name": "Contrecoeur",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "house"
+   ],
+   "families": [
+    "House"
+   ],
+   "price_min": 0.0,
+   "currency": "EUR",
+   "ticket_url": "https://dice.fm/event/qn2xlo-grande-fte-de-paillettes-pompettes-no-rules-only-glitter-15th-jan-le-mazette-paris-tickets",
+   "event_url": "https://dice.fm/event/qn2xlo-grande-fte-de-paillettes-pompettes-no-rules-only-glitter-15th-jan-le-mazette-paris-tickets",
+   "image": "https://dice-media.imgix.net/attachments/2026-12-01/10e9a38e-821c-4775-81e5-536816b0791f.jpg?rect=0%2C0%2C3375%2C3375",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "dice",
+     "url": "https://dice.fm/event/qn2xlo-grande-fte-de-paillettes-pompettes-no-rules-only-glitter-15th-jan-le-mazette-paris-tickets"
+    }
+   ],
+   "interest": {
+    "score": 36,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Contrecoeur (41)",
+     "lieu : Le Mazette (palier 1)"
     ]
    }
   },
@@ -21487,6 +22271,89 @@
     "reasons": [
      "tête d'affiche : Shabaka (38)",
      "lieu : TBA - Théâtre Romain Rolland - Villejuif (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "e945cd181871",
+   "title": "useless seconds at Magasins Généraux",
+   "venue_id": "magasins-generaux",
+   "night": "2027-01-23",
+   "start": "2027-01-23T16:00:00.000",
+   "end": "2027-01-24T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "forest",
+     "name": "Forest",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "forest-drive-west",
+     "name": "Forest Drive West",
+     "billing": "support"
+    },
+    {
+     "artist_id": "basic-chanel",
+     "name": "basic chanel",
+     "billing": "support"
+    },
+    {
+     "artist_id": "carrier",
+     "name": "Carrier",
+     "billing": "support"
+    },
+    {
+     "artist_id": "konduku",
+     "name": "Konduku",
+     "billing": "support"
+    },
+    {
+     "artist_id": "dj-fart-in-the-club",
+     "name": "DJ Fart in the Club",
+     "billing": "support"
+    },
+    {
+     "artist_id": "olga-b",
+     "name": "OLGA B.",
+     "billing": "support"
+    },
+    {
+     "artist_id": "souzo",
+     "name": "Souzo",
+     "billing": "support"
+    },
+    {
+     "artist_id": "vladimir-ivkovic",
+     "name": "Vladimir Ivkovic",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno",
+    "bass"
+   ],
+   "families": [
+    "Techno",
+    "Électro & bass"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2547262",
+   "event_url": "https://ra.co/events/2547262",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2547262"
+    }
+   ],
+   "interest": {
+    "score": 40,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Forest (45)",
+     "lieu : Magasins Généraux (palier 1)"
     ]
    }
   },
@@ -22518,7 +23385,7 @@
     },
     {
      "artist_id": "mel",
-     "name": "Mel (FR)",
+     "name": "Mel",
      "billing": "support"
     },
     {
@@ -22588,6 +23455,49 @@
     "reasons": [
      "tête d'affiche : Carl Craig (50)",
      "lieu : FVTVR (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "9bc8976f8a93",
+   "title": "MRC-T IRL TOUR",
+   "venue_id": "rex-club",
+   "night": "2027-03-06",
+   "start": "2027-03-06T23:59:00.000",
+   "end": "2027-03-07T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "mcr-t",
+     "name": "MCR-T",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "trance",
+    "techno"
+   ],
+   "families": [
+    "Techno",
+    "Trance & hard"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598315",
+   "event_url": "https://ra.co/events/2598315",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598315"
+    }
+   ],
+   "interest": {
+    "score": 66,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : MCR-T (66)",
+     "lieu : Rex Club (palier 3)"
     ]
    }
   },
@@ -23498,6 +24408,13 @@
    "photo": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0"
   },
   {
+   "id": "9bc8976f8a93",
+   "name": "MCR-T",
+   "night": "2027-03-06",
+   "venue": "Rex Club",
+   "photo": "https://i.scdn.co/image/ab6761610000f17813c354bf032479d1c2437f88"
+  },
+  {
    "id": "1f7273438b98",
    "name": "Aymen",
    "night": "2026-12-18",
@@ -23512,6 +24429,20 @@
    "photo": "https://i.scdn.co/image/ab6761610000f1785963d289733abd3cb0d9eb34"
   },
   {
+   "id": "8d78ab7e4438",
+   "name": "KASANGO",
+   "night": "2026-12-04",
+   "venue": "Gate Club Paris",
+   "photo": "https://i.scdn.co/image/ab6761610000f17808faa46da03ce1a1de05e35e"
+  },
+  {
+   "id": "e76b339c6f85",
+   "name": "Vegyn",
+   "night": "2026-12-05",
+   "venue": "Phono Museum",
+   "photo": "https://i.scdn.co/image/ab6761610000f1789e782711ee76bb0df5ad15c3"
+  },
+  {
    "id": "9b99120b4805",
    "name": "Walid",
    "night": "2026-12-17",
@@ -23519,11 +24450,11 @@
    "photo": "https://cdn-images.dzcdn.net/images/artist/79c7be70b8f4862162ca035e81aca189/250x250-000000-80-0-0.jpg"
   },
   {
-   "id": "8c78c4cd9f97",
-   "name": "Laurent Garnier",
-   "night": "2026-12-20",
-   "venue": "Rex Club",
-   "photo": "https://i.scdn.co/image/ab6761610000f1787a4809df7e00b6420a18a4c0"
+   "id": "cf3288eba4d2",
+   "name": "Chris Collins",
+   "night": "2026-12-19",
+   "venue": "La Machine du Moulin Rouge",
+   "photo": "https://i.scdn.co/image/ab6761610000f17849432985d360b9eca42c0001"
   }
  ],
  "families": [
@@ -23629,24 +24560,9 @@
   },
   {
    "kind": "event",
-   "day": "SAM 12 DEC",
-   "title": "RIRIA",
-   "venue": "Rex Club",
-   "time": "23:59 → 07:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "Two Shell, POLO JAFFA",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5ebedeeb8d1058265cf5a4a54d0",
-   "event_id": "61ce24289e2a"
-  },
-  {
-   "kind": "event",
    "day": "MER 16 DEC",
    "title": "Bob Sinclar",
-   "venue": "GATE CLUB PARIS",
+   "venue": "Gate Club Paris",
    "time": "21:00 → 03:00",
    "tier": 2,
    "reason": "",
@@ -23716,6 +24632,21 @@
    "footer2": "",
    "photo": "https://i.scdn.co/image/ab6761610000e5ebdfd486bf77462a54894ddac6",
    "event_id": "c5faeca8f216"
+  },
+  {
+   "kind": "event",
+   "day": "JEU 31 DEC",
+   "title": "Creeds",
+   "venue": "Le Grand Dome",
+   "time": "20:00 → 07:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "Vieze Asbak, SANTØS",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5eb6edd94c9c9efd85879f24bd5",
+   "event_id": "cc70eec8529a"
   }
  ]
 }

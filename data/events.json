@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-12-01T09:48:45Z",
+ "generated_at": "2026-12-02T06:37:11Z",
  "city": "montreal",
  "city_label": "Montréal",
  "timezone": "America/Toronto",
  "demo": false,
  "window": {
-  "start": "2026-12-01",
-  "end": "2027-05-30"
+  "start": "2026-12-02",
+  "end": "2027-05-31"
  },
  "sources": [
   {
    "id": "ra",
    "ok": true,
-   "events": 177
+   "events": 179
   },
   {
    "id": "piknic",
@@ -24,7 +24,7 @@
   {
    "id": "new_city_gas",
    "ok": true,
-   "events": 143
+   "events": 144
   },
   {
    "id": "mtelus",
@@ -39,31 +39,31 @@
  ],
  "venue_order": [
   "new-city-gas",
-  "igloofest",
   "mtelus",
+  "igloofest",
   "stereo",
-  "bar-datcha",
   "newspeak",
-  "stereo-bar",
   "theatre-fairmount",
+  "stereo-bar",
   "ausgang-plaza",
-  "sat",
   "salon-daome",
+  "sat",
   "studio-td",
   "s-a-t",
   "systeme",
+  "bar-datcha",
   "le-red-room",
+  "entrepots-dominion",
   "vino-disco",
   "club-soda",
-  "entrepots-dominion",
   "foufounes",
   "p-tit-ours",
   "l-escogriffe-bar-spectacle",
+  "nwhr",
   "fonderie-darling",
   "le-balcon",
   "esc",
   "la-sotterenea",
-  "nwhr",
   "blue-room",
   "entre-nous",
   "kabinet",
@@ -76,6 +76,7 @@
   "le-ministere",
   "red-roof-church",
   "tba-5720-rue-st-andre",
+  "bily-kun",
   "tba-check-description"
  ],
  "venues": [
@@ -116,6 +117,16 @@
     "techno",
     "disco"
    ]
+  },
+  {
+   "id": "bily-kun",
+   "name": "Bily Kun",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
   },
   {
    "id": "blue-room",
@@ -1019,7 +1030,7 @@
   },
   {
    "id": "buymeflovvers",
-   "name": "Buymeflovvers",
+   "name": "BUYMEFLOVVERS",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -1115,6 +1126,16 @@
    "popularity": 28,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1786e7956ce199b7e156c77d8d6",
+   "known": false
+  },
+  {
+   "id": "char-l-n",
+   "name": "Char.l.n",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -1318,16 +1339,6 @@
    "known": false
   },
   {
-   "id": "datcha-nonstop-latex-destiny",
-   "name": "Datcha Nonstop: Latex Destiny",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "daura",
    "name": "Daura",
    "tier": 0,
@@ -1370,6 +1381,16 @@
   {
    "id": "deep-n-acid",
    "name": "Deep n Acid",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "destiny",
+   "name": "Destiny (CA)",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -1685,6 +1706,16 @@
    "popularity": 87,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1786d6febccf758f36c8be8bbd9",
+   "known": false
+  },
+  {
+   "id": "elias-erium",
+   "name": "Elias Erium",
+   "tier": 0,
+   "score": 9,
+   "popularity": 9,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1780ef7d4ba7a22274b17a9a96d",
    "known": false
   },
   {
@@ -2423,16 +2454,6 @@
    "known": false
   },
   {
-   "id": "jade",
-   "name": "Jade",
-   "tier": 0,
-   "score": 84,
-   "popularity": 84,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178b6fff16f1d7f5569cbdf42ac",
-   "known": false
-  },
-  {
    "id": "james-hype",
    "name": "James Hype (UK)",
    "tier": 0,
@@ -2584,7 +2605,7 @@
   },
   {
    "id": "katamina",
-   "name": "KATAMINA",
+   "name": "Katamina",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -2939,6 +2960,16 @@
    "known": false
   },
   {
+   "id": "maddix",
+   "name": "Maddix",
+   "tier": 0,
+   "score": 80,
+   "popularity": 80,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1789ab91aa3f20c72d710b5090e",
+   "known": false
+  },
+  {
    "id": "magda",
    "name": "Magda",
    "tier": 0,
@@ -3262,6 +3293,16 @@
    "known": false
   },
   {
+   "id": "newfriend",
+   "name": "newfriend",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "nicky",
    "name": "nicky_",
    "tier": 0,
@@ -3429,16 +3470,6 @@
    "popularity": 12,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485190c5c539a718c940f815643e",
-   "known": false
-  },
-  {
-   "id": "ossifier",
-   "name": "Ossifier",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab67616d00004851ef13a265c732e5b214758f51",
    "known": false
   },
   {
@@ -3685,6 +3716,16 @@
    "known": false
   },
   {
+   "id": "rekless-behavior",
+   "name": "Rekless Behavior",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "riot-ten-montreal",
    "name": "Riot Ten - Montréal",
    "tier": 0,
@@ -3702,6 +3743,16 @@
    "popularity": 72,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178e0d3bfa4e5595523d18df460",
+   "known": false
+  },
+  {
+   "id": "robinsound",
+   "name": "Robinsound",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -4055,16 +4106,6 @@
    "known": false
   },
   {
-   "id": "syana",
-   "name": "Syana",
-   "tier": 0,
-   "score": 0,
-   "popularity": 0,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f17854c39708bf2688ea4288ff90",
-   "known": false
-  },
-  {
    "id": "syd-woz",
    "name": "Syd Woz",
    "tier": 0,
@@ -4092,6 +4133,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1789155df0a68015528832c8e13",
+   "known": false
+  },
+  {
+   "id": "tchrlz",
+   "name": "TCHRLZ",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851560b7c947869e72fce8c8ae1",
    "known": false
   },
   {
@@ -4125,13 +4176,13 @@
    "known": false
   },
   {
-   "id": "terre",
-   "name": "Terre",
+   "id": "tess-roby",
+   "name": "Tess Roby",
    "tier": 0,
-   "score": 8,
-   "popularity": null,
+   "score": 20,
+   "popularity": 20,
    "genres": [],
-   "image": "",
+   "image": "https://i.scdn.co/image/ab6761610000f17839a5ad5a96a718f4256b0a58",
    "known": false
   },
   {
@@ -4510,11 +4561,12 @@
     }
    ],
    "interest": {
-    "score": 60,
+    "score": 68,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Baby Jane (66)",
-     "lieu : Theatre Fairmount (palier 2)"
+     "lieu : Theatre Fairmount (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -4609,11 +4661,12 @@
     }
    ],
    "interest": {
-    "score": 62,
+    "score": 70,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Marvin (69)",
-     "lieu : Ausgang Plaza (palier 2)"
+     "lieu : Ausgang Plaza (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -4887,11 +4940,12 @@
     }
    ],
    "interest": {
-    "score": 49,
-    "tier": 1,
+    "score": 57,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Loukeman (52)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -5768,24 +5822,17 @@
     },
     {
      "id": "ra",
-     "url": "https://ra.co/events/2589182"
-    },
-    {
-     "id": "ra",
      "url": "https://ra.co/events/2583372"
-    },
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2589182"
     }
    ],
    "interest": {
-    "score": 73,
-    "tier": 2,
+    "score": 81,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Tiga (68)",
      "lieu : Stereo (palier 3)",
-     "plateau dense"
+     "plateau dense",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -5884,11 +5931,12 @@
     }
    ],
    "interest": {
-    "score": 44,
+    "score": 52,
     "tier": 1,
     "reasons": [
      "tête d'affiche : HomeSick (45)",
-     "lieu : Le Red Room (palier 2)"
+     "lieu : Le Red Room (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -6355,6 +6403,52 @@
    }
   },
   {
+   "id": "76be2dea5cb7",
+   "title": "NWHR Invites Char.l.n // Robinsound",
+   "venue_id": "nwhr",
+   "night": "2026-12-05",
+   "start": "2026-12-05T22:00:00.000",
+   "end": "2026-12-06T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "char-l-n",
+     "name": "Char.l.n",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "robinsound",
+     "name": "Robinsound",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2597179",
+   "event_url": "https://ra.co/events/2597179",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597179"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Char.l.n (8)",
+     "lieu : NWHR (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "2876d5fa0dd0",
    "title": "Perpetual By: Underpulse",
    "venue_id": "blue-room",
@@ -6526,11 +6620,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : JOON (57)",
-     "lieu : P'tit Ours (palier 1)"
+     "lieu : P'tit Ours (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -6583,11 +6678,11 @@
    }
   },
   {
-   "id": "ca01bd0e7b02",
-   "title": "Groovy & Chill x ESC x Bootlegger Magazine",
+   "id": "f3f509f92830",
+   "title": "2027 Artist Calendar Launch and Exhibition",
    "venue_id": "esc",
    "night": "2026-12-10",
-   "start": "2026-12-10T19:00:00.000",
+   "start": "2026-12-10T18:00:00.000",
    "end": "2026-12-11T03:00:00.000",
    "lineup": [
     {
@@ -7001,8 +7096,8 @@
    }
   },
   {
-   "id": "e6cf1a64e2de",
-   "title": "Datcha Nonstop: x3butterfly, Fieldnote, Karuna, Syd Woz",
+   "id": "737bb1524106",
+   "title": "Heatmap:x3butterfly [NYC], Syd Woz, Runa, Field Note [Datcha Nonstop]",
    "venue_id": "bar-datcha",
    "night": "2026-12-11",
    "start": "2026-12-11T23:00:00.000",
@@ -7335,11 +7430,12 @@
     }
    ],
    "interest": {
-    "score": 59,
+    "score": 67,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Conrad Taylor (65)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -7378,11 +7474,12 @@
     }
    ],
    "interest": {
-    "score": 53,
+    "score": 61,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Midnight Mass (57)",
-     "lieu : Le Red Room (palier 2)"
+     "lieu : Le Red Room (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -7603,8 +7700,8 @@
    }
   },
   {
-   "id": "fcfd5f0cb5a8",
-   "title": "NONSTOP: Midnite Club presents Jordan Gardner, 999ADJ, Groceries",
+   "id": "11dcee560515",
+   "title": "Datcha NONSTOP: Midnite Club presents Jordan Gardner, 999ADJ, Groceries",
    "venue_id": "bar-datcha",
    "night": "2026-12-12",
    "start": "2026-12-12T23:00:00.000",
@@ -7630,7 +7727,7 @@
    "families": [],
    "price_min": null,
    "currency": "CAD",
-   "ticket_url": "",
+   "ticket_url": "https://ra.co/events/2584291",
    "event_url": "https://ra.co/events/2584291",
    "image": "",
    "status": "confirmed",
@@ -7874,6 +7971,49 @@
    }
   },
   {
+   "id": "bdfec84aaffd",
+   "title": "Between The Grooves - 001",
+   "venue_id": "bily-kun",
+   "night": "2026-12-12",
+   "start": "2026-12-12T22:00:00.000",
+   "end": "2026-12-13T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "tchrlz",
+     "name": "TCHRLZ",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "families": [
+    "House",
+    "Disco & funk"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2597657",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2597657"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : TCHRLZ (0)",
+     "lieu : Bily Kun (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "194dcbc736d0",
    "title": "Madeline Goldstein, Johny Couteau, Puggy Beales, and Hocus",
    "venue_id": "tba-check-description",
@@ -8038,11 +8178,12 @@
     }
    ],
    "interest": {
-    "score": 56,
+    "score": 64,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Unkle (61)",
-     "lieu : Theatre Fairmount (palier 2)"
+     "lieu : Theatre Fairmount (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -8079,11 +8220,12 @@
     }
    ],
    "interest": {
-    "score": 66,
+    "score": 74,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Lynnic (75)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -8129,26 +8271,21 @@
    }
   },
   {
-   "id": "ccfe8202fb9b",
-   "title": "KATAMINA, Ossifier/Max Mira, Buymeflovvers, Pulsum",
+   "id": "a049253258f8",
+   "title": "Nox Cattus: Katamira (Katamina b2b Max Mira), Buymeflovvers, Pulsum",
    "venue_id": "bar-datcha",
    "night": "2026-12-17",
-   "start": "2026-12-17T23:00:00.000",
+   "start": "2026-12-17T22:00:00.000",
    "end": "2026-12-18T03:00:00.000",
    "lineup": [
     {
      "artist_id": "katamina",
-     "name": "KATAMINA",
+     "name": "Katamina",
      "billing": "headliner"
     },
     {
      "artist_id": "buymeflovvers",
-     "name": "Buymeflovvers",
-     "billing": "support"
-    },
-    {
-     "artist_id": "ossifier",
-     "name": "Ossifier",
+     "name": "BUYMEFLOVVERS",
      "billing": "support"
     },
     {
@@ -8188,7 +8325,7 @@
     "score": 18,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : KATAMINA (8)",
+     "tête d'affiche : Katamina (8)",
      "lieu : Bar Datcha (palier 2)"
     ]
    }
@@ -8787,6 +8924,54 @@
    }
   },
   {
+   "id": "1a789fba302c",
+   "title": "Datcha NONSTOP Piano Bisengo: San Farafina & Pierre Kwenders, Dez",
+   "venue_id": "bar-datcha",
+   "night": "2026-12-19",
+   "start": "2026-12-19T23:00:00.000",
+   "end": "2026-12-20T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "pierre-kwenders",
+     "name": "Pierre Kwenders",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "san-farafina",
+     "name": "San Farafina",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "afro tech",
+    "club"
+   ],
+   "families": [
+    "Afro & latin",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2591884",
+   "event_url": "https://ra.co/events/2591884",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2591884"
+    }
+   ],
+   "interest": {
+    "score": 36,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Pierre Kwenders (34)",
+     "lieu : Bar Datcha (palier 2)"
+    ]
+   }
+  },
+  {
    "id": "b7810fbb6a53",
    "title": "Groovy Castle",
    "venue_id": "systeme",
@@ -8833,54 +9018,6 @@
     "reasons": [
      "tête d'affiche : Fred Everything (42)",
      "lieu : Système (palier 1)"
-    ]
-   }
-  },
-  {
-   "id": "a3444ab93775",
-   "title": "NONSTOP Piano Bisengo: San Farafina & Pierre Kwenders, Dez",
-   "venue_id": "bar-datcha",
-   "night": "2026-12-19",
-   "start": "2026-12-19T23:00:00.000",
-   "end": "2026-12-20T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "pierre-kwenders",
-     "name": "Pierre Kwenders",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "san-farafina",
-     "name": "San Farafina",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "afro tech",
-    "club"
-   ],
-   "families": [
-    "Afro & latin",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2591884",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2591884"
-    }
-   ],
-   "interest": {
-    "score": 36,
-    "tier": 0,
-    "reasons": [
-     "tête d'affiche : Pierre Kwenders (34)",
-     "lieu : Bar Datcha (palier 2)"
     ]
    }
   },
@@ -8983,7 +9120,7 @@
     },
     {
      "artist_id": "katamina",
-     "name": "KATAMINA",
+     "name": "Katamina",
      "billing": "support"
     },
     {
@@ -9157,6 +9294,11 @@
      "artist_id": "gi-gi",
      "name": "Gi Gi",
      "billing": "headliner"
+    },
+    {
+     "artist_id": "tess-roby",
+     "name": "Tess Roby",
+     "billing": "support"
     }
    ],
    "genres": [],
@@ -9179,6 +9321,54 @@
     "reasons": [
      "tête d'affiche : Gi Gi (27)",
      "lieu : Système (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "68be5e0c943a",
+   "title": "NOS: Moonrise - Elias Erium b2b Frey // Rekless Behavior",
+   "venue_id": "nwhr",
+   "night": "2026-12-23",
+   "start": "2026-12-23T21:00:00.000",
+   "end": "2026-12-24T04:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "elias-erium",
+     "name": "Elias Erium",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "rekless-behavior",
+     "name": "Rekless Behavior",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "progressive house",
+    "techno"
+   ],
+   "families": [
+    "Techno",
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2598806",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598806"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Elias Erium (9)",
+     "lieu : NWHR (palier 1)"
     ]
    }
   },
@@ -9228,66 +9418,6 @@
     "reasons": [
      "tête d'affiche : Latour (36)",
      "lieu : Stereo Bar (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "abe9bea2e37f",
-   "title": "Datcha Nonstop: Latex Destiny, Syana, Terre, Jade",
-   "venue_id": "bar-datcha",
-   "night": "2026-12-26",
-   "start": "2026-12-26T23:00:00.000",
-   "end": "2026-12-27T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "jade",
-     "name": "Jade",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "datcha-nonstop-latex-destiny",
-     "name": "Datcha Nonstop: Latex Destiny",
-     "billing": "support"
-    },
-    {
-     "artist_id": "terre",
-     "name": "Terre",
-     "billing": "support"
-    },
-    {
-     "artist_id": "syana",
-     "name": "Syana",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "techno",
-    "club",
-    "dancehall"
-   ],
-   "families": [
-    "Techno",
-    "Afro & latin",
-    "Pop & club"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2595125",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2595125"
-    }
-   ],
-   "interest": {
-    "score": 72,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Jade (84)",
-     "lieu : Bar Datcha (palier 2)"
     ]
    }
   },
@@ -9387,6 +9517,58 @@
     "reasons": [
      "tête d'affiche : Oshana (12)",
      "lieu : Stereo (palier 3)"
+    ]
+   }
+  },
+  {
+   "id": "eab67f0156b5",
+   "title": "Datcha Nonstop: Latex Destiny, Abel, Terre, newfriend",
+   "venue_id": "bar-datcha",
+   "night": "2026-12-26",
+   "start": "2026-12-26T23:00:00.000",
+   "end": "2026-12-27T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "destiny",
+     "name": "Destiny (CA)",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "newfriend",
+     "name": "newfriend",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "club",
+    "dancehall",
+    "bass",
+    "house"
+   ],
+   "families": [
+    "House",
+    "Électro & bass",
+    "Afro & latin",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2595125",
+   "event_url": "https://ra.co/events/2595125",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595125"
+    }
+   ],
+   "interest": {
+    "score": 18,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Destiny (CA) (8)",
+     "lieu : Bar Datcha (palier 2)"
     ]
    }
   },
@@ -9714,11 +9896,54 @@
     }
    ],
    "interest": {
-    "score": 71,
-    "tier": 2,
+    "score": 79,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Josh Baker (73)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
+    ]
+   }
+  },
+  {
+   "id": "25fac6fb3265",
+   "title": "Maddix",
+   "venue_id": "new-city-gas",
+   "night": "2026-12-30",
+   "start": "2026-12-30T21:00:00.000",
+   "end": "2026-12-31T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "maddix",
+     "name": "Maddix",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://newcitygas.com/event/maddix-216484/",
+   "event_url": "https://ra.co/events/2598677",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598677"
+    },
+    {
+     "id": "new_city_gas",
+     "url": "https://newcitygas.com/event/maddix-216484/"
+    }
+   ],
+   "interest": {
+    "score": 84,
+    "tier": 3,
+    "reasons": [
+     "tête d'affiche : Maddix (80)",
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -9814,11 +10039,12 @@
     }
    ],
    "interest": {
-    "score": 74,
-    "tier": 2,
+    "score": 82,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Bakermat (78)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -9856,11 +10082,12 @@
     }
    ],
    "interest": {
-    "score": 55,
+    "score": 63,
     "tier": 2,
     "reasons": [
      "tête d'affiche : John Digweed (51)",
-     "lieu : Stereo (palier 3)"
+     "lieu : Stereo (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -9919,11 +10146,12 @@
     }
    ],
    "interest": {
-    "score": 54,
+    "score": 62,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Magda (59)",
-     "lieu : Salon Daome (palier 2)"
+     "lieu : Salon Daome (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -9983,11 +10211,12 @@
     }
    ],
    "interest": {
-    "score": 54,
+    "score": 62,
     "tier": 2,
     "reasons": [
      "tête d'affiche : PAUZA (50)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10041,11 +10270,12 @@
     }
    ],
    "interest": {
-    "score": 49,
-    "tier": 1,
+    "score": 57,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Marie Davidson (60)",
-     "lieu : Entrepôts Dominion (palier 1)"
+     "lieu : Entrepôts Dominion (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10115,11 +10345,12 @@
     }
    ],
    "interest": {
-    "score": 44,
+    "score": 52,
     "tier": 1,
     "reasons": [
      "tête d'affiche : Jump Source (45)",
-     "lieu : SAT (palier 2)"
+     "lieu : SAT (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10457,7 +10688,7 @@
     },
     {
      "artist_id": "katamina",
-     "name": "KATAMINA",
+     "name": "Katamina",
      "billing": "support"
     }
    ],
@@ -10482,11 +10713,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : KRUELTY (57)",
-     "lieu : Entrepôts Dominion (palier 1)"
+     "lieu : Entrepôts Dominion (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10651,11 +10883,12 @@
     }
    ],
    "interest": {
-    "score": 69,
-    "tier": 2,
+    "score": 77,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : James Hype (UK) (88)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10692,11 +10925,12 @@
     }
    ],
    "interest": {
-    "score": 50,
-    "tier": 1,
+    "score": 58,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : GorillaT (53)",
-     "lieu : Studio TD (palier 2)"
+     "lieu : Studio TD (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10840,11 +11074,12 @@
     }
    ],
    "interest": {
-    "score": 66,
+    "score": 74,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Chris Lorenzo (83)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -10979,11 +11214,12 @@
     }
    ],
    "interest": {
-    "score": 66,
+    "score": 74,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Fatboy Slim (83)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11107,11 +11343,12 @@
     }
    ],
    "interest": {
-    "score": 51,
-    "tier": 1,
+    "score": 59,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Infected Mushroom (63)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11191,12 +11428,13 @@
     }
    ],
    "interest": {
-    "score": 65,
+    "score": 73,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Ninajirachi (70)",
      "lieu : Igloofest (palier 1)",
-     "plateau dense"
+     "plateau dense",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11267,11 +11505,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Kompany (55)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11443,11 +11682,12 @@
     }
    ],
    "interest": {
-    "score": 65,
+    "score": 73,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Clarion (73)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11489,11 +11729,12 @@
     }
    ],
    "interest": {
-    "score": 56,
+    "score": 64,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Mosimann (69)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11550,11 +11791,12 @@
     }
    ],
    "interest": {
-    "score": 56,
+    "score": 64,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Seven Lions (69)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11600,11 +11842,12 @@
     }
    ],
    "interest": {
-    "score": 51,
-    "tier": 1,
+    "score": 59,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Ourson (62)",
-     "lieu : Système (palier 1)"
+     "lieu : Système (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11647,11 +11890,12 @@
     }
    ],
    "interest": {
-    "score": 46,
-    "tier": 1,
+    "score": 54,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : DJ SWISHA (47)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11764,11 +12008,12 @@
     }
    ],
    "interest": {
-    "score": 65,
+    "score": 73,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Deadmau5 (80)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11806,11 +12051,12 @@
     }
    ],
    "interest": {
-    "score": 63,
+    "score": 71,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Klangkarussell (79)",
-     "lieu : S.A.T (palier 1)"
+     "lieu : S.A.T (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11920,11 +12166,12 @@
     }
    ],
    "interest": {
-    "score": 59,
+    "score": 67,
     "tier": 2,
     "reasons": [
      "tête d'affiche : FCUKERS (73)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -11971,11 +12218,12 @@
     }
    ],
    "interest": {
-    "score": 56,
+    "score": 64,
     "tier": 2,
     "reasons": [
      "tête d'affiche : French 79 (70)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12035,11 +12283,12 @@
     }
    ],
    "interest": {
-    "score": 71,
-    "tier": 2,
+    "score": 79,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : tINI (90)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12082,57 +12331,12 @@
     }
    ],
    "interest": {
-    "score": 58,
+    "score": 66,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Romain Garcia (64)",
-     "lieu : Theatre Fairmount (palier 2)"
-    ]
-   }
-  },
-  {
-   "id": "431836b6f692",
-   "title": "Dômesicle: Jacques Greene - Cirque Cosmic",
-   "venue_id": "sat",
-   "night": "2027-02-06",
-   "start": "2027-02-06T22:00:00.000",
-   "end": "2027-02-07T03:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "jacques-greene",
-     "name": "Jacques Greene",
-     "billing": "headliner"
-    },
-    {
-     "artist_id": "cirque-cosmic",
-     "name": "Cirque Cosmic",
-     "billing": "support"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "",
-   "event_url": "https://ra.co/events/2594024",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2594024"
-    }
-   ],
-   "interest": {
-    "score": 54,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Jacques Greene (59)",
-     "lieu : SAT (palier 2)"
+     "lieu : Theatre Fairmount (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12179,11 +12383,58 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Miss Bashful (57)",
-     "lieu : Igloofest (palier 1)"
+     "lieu : Igloofest (palier 1)",
+     "premier passage en ville depuis 3 mois"
+    ]
+   }
+  },
+  {
+   "id": "431836b6f692",
+   "title": "Dômesicle: Jacques Greene - Cirque Cosmic",
+   "venue_id": "sat",
+   "night": "2027-02-06",
+   "start": "2027-02-06T22:00:00.000",
+   "end": "2027-02-07T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "jacques-greene",
+     "name": "Jacques Greene",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "cirque-cosmic",
+     "name": "Cirque Cosmic",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house"
+   ],
+   "families": [
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2594024",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2594024"
+    }
+   ],
+   "interest": {
+    "score": 54,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : Jacques Greene (59)",
+     "lieu : SAT (palier 2)"
     ]
    }
   },
@@ -12268,11 +12519,12 @@
     }
    ],
    "interest": {
-    "score": 51,
-    "tier": 1,
+    "score": 59,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Modeselektor (54)",
-     "lieu : Theatre Fairmount (palier 2)"
+     "lieu : Theatre Fairmount (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12348,11 +12600,12 @@
     }
    ],
    "interest": {
-    "score": 68,
-    "tier": 2,
+    "score": 76,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : TWINSICK (69)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12387,11 +12640,12 @@
     }
    ],
    "interest": {
-    "score": 60,
+    "score": 68,
     "tier": 2,
     "reasons": [
      "tête d'affiche : What So Not (66)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12539,11 +12793,12 @@
     }
    ],
    "interest": {
-    "score": 75,
-    "tier": 2,
+    "score": 83,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Alan Walker (96)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12589,11 +12844,12 @@
     }
    ],
    "interest": {
-    "score": 75,
-    "tier": 2,
+    "score": 83,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Alan Walker (96)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12633,11 +12889,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Galdive (57)",
-     "lieu : Foufounes Electriques (palier 1)"
+     "lieu : Foufounes Electriques (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12723,11 +12980,12 @@
     }
    ],
    "interest": {
-    "score": 49,
-    "tier": 1,
+    "score": 57,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : ALLEYCVT (60)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12849,11 +13107,12 @@
     }
    ],
    "interest": {
-    "score": 80,
+    "score": 88,
     "tier": 3,
     "reasons": [
      "tête d'affiche : Ely Oaks (86)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12888,11 +13147,12 @@
     }
    ],
    "interest": {
-    "score": 60,
+    "score": 68,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Devault (67)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -12970,11 +13230,12 @@
     }
    ],
    "interest": {
-    "score": 45,
-    "tier": 1,
+    "score": 53,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Islandman (54)",
-     "lieu : l'Escogriffe Bar Spectacle (palier 1)"
+     "lieu : l'Escogriffe Bar Spectacle (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13011,11 +13272,12 @@
     }
    ],
    "interest": {
-    "score": 79,
+    "score": 87,
     "tier": 3,
     "reasons": [
      "tête d'affiche : D.O.D. (85)",
-     "lieu : New City Gas (palier 3)"
+     "lieu : New City Gas (palier 3)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13060,11 +13322,12 @@
     }
    ],
    "interest": {
-    "score": 51,
-    "tier": 1,
+    "score": 59,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Boogie T (54)",
-     "lieu : Studio TD (palier 2)"
+     "lieu : Studio TD (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13247,11 +13510,12 @@
     }
    ],
    "interest": {
-    "score": 69,
-    "tier": 2,
+    "score": 77,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Elderbrook (87)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13300,11 +13564,12 @@
     }
    ],
    "interest": {
-    "score": 69,
-    "tier": 2,
+    "score": 77,
+    "tier": 3,
     "reasons": [
      "tête d'affiche : Elderbrook (87)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13352,11 +13617,12 @@
     }
    ],
    "interest": {
-    "score": 62,
+    "score": 70,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Angrybaby (69)",
-     "lieu : Newspeak (palier 2)"
+     "lieu : Newspeak (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13492,11 +13758,12 @@
     }
    ],
    "interest": {
-    "score": 56,
+    "score": 64,
     "tier": 2,
     "reasons": [
      "tête d'affiche : NTO (69)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13622,11 +13889,12 @@
     }
    ],
    "interest": {
-    "score": 51,
-    "tier": 1,
+    "score": 59,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Jersey (54)",
-     "lieu : SAT (palier 2)"
+     "lieu : SAT (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13665,11 +13933,12 @@
     }
    ],
    "interest": {
-    "score": 65,
+    "score": 73,
     "tier": 2,
     "reasons": [
      "tête d'affiche : DJ Shadow (82)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13704,11 +13973,12 @@
     }
    ],
    "interest": {
-    "score": 58,
+    "score": 66,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Kid Francescoli (72)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13834,11 +14104,12 @@
     }
    ],
    "interest": {
-    "score": 52,
-    "tier": 1,
+    "score": 60,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Noga Erez (64)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13885,11 +14156,12 @@
     }
    ],
    "interest": {
-    "score": 39,
-    "tier": 0,
+    "score": 47,
+    "tier": 1,
     "reasons": [
      "tête d'affiche : Layz (46)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -13945,11 +14217,12 @@
     }
    ],
    "interest": {
-    "score": 39,
-    "tier": 0,
+    "score": 47,
+    "tier": 1,
     "reasons": [
      "tête d'affiche : Layz (46)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14025,11 +14298,12 @@
     }
    ],
    "interest": {
-    "score": 49,
-    "tier": 1,
+    "score": 57,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Chasing Abbey (52)",
-     "lieu : Theatre Fairmount (palier 2)"
+     "lieu : Theatre Fairmount (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14124,11 +14398,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Level Up (57)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14184,11 +14459,12 @@
     }
    ],
    "interest": {
-    "score": 47,
-    "tier": 1,
+    "score": 55,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Level Up (57)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14227,11 +14503,12 @@
     }
    ],
    "interest": {
-    "score": 49,
-    "tier": 1,
+    "score": 57,
+    "tier": 2,
     "reasons": [
      "tête d'affiche : Klangphonics (52)",
-     "lieu : SAT (palier 2)"
+     "lieu : SAT (palier 2)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14270,11 +14547,12 @@
     }
    ],
    "interest": {
-    "score": 66,
+    "score": 74,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Trinix (84)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   },
@@ -14313,22 +14591,30 @@
     }
    ],
    "interest": {
-    "score": 66,
+    "score": 74,
     "tier": 2,
     "reasons": [
      "tête d'affiche : Trinix (84)",
-     "lieu : MTELUS (palier 1)"
+     "lieu : MTELUS (palier 1)",
+     "premier passage en ville depuis 3 mois"
     ]
    }
   }
  ],
  "announcements": [
   {
-   "id": "abe9bea2e37f",
-   "name": "Jade",
-   "night": "2026-12-26",
-   "venue": "Bar Datcha",
-   "photo": "https://i.scdn.co/image/ab6761610000f178b6fff16f1d7f5569cbdf42ac"
+   "id": "25fac6fb3265",
+   "name": "Maddix",
+   "night": "2026-12-30",
+   "venue": "New City Gas",
+   "photo": "https://i.scdn.co/image/ab6761610000f1789ab91aa3f20c72d710b5090e"
+  },
+  {
+   "id": "707eef974a4c",
+   "name": "Magda",
+   "night": "2026-12-31",
+   "venue": "Salon Daome",
+   "photo": "https://cdn-images.dzcdn.net/images/artist/7791dd75aa15e4bb1fda2092bad8eefd/250x250-000000-80-0-0.jpg"
   },
   {
    "id": "eade2b591fe2",
@@ -14338,11 +14624,11 @@
    "photo": "https://i.scdn.co/image/ab6761610000f178f24b13888650d71e050092b9"
   },
   {
-   "id": "707eef974a4c",
-   "name": "Magda",
-   "night": "2026-12-31",
-   "venue": "Salon Daome",
-   "photo": "https://cdn-images.dzcdn.net/images/artist/7791dd75aa15e4bb1fda2092bad8eefd/250x250-000000-80-0-0.jpg"
+   "id": "8f352f557171",
+   "name": "KRUELTY",
+   "night": "2027-01-08",
+   "venue": "Entrepôts Dominion",
+   "photo": "https://i.scdn.co/image/ab6761610000f178ba38f5b72fd429cfeded2b68"
   },
   {
    "id": "431836b6f692",
@@ -14370,7 +14656,7 @@
    "venue": "Theatre Fairmount",
    "time": "19:00 → 22:30",
    "tier": 2,
-   "reason": "",
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "Flleur",
    "subtitle": "",
    "footer": "",
@@ -14385,7 +14671,7 @@
    "venue": "Ausgang Plaza",
    "time": "19:00 → 23:00",
    "tier": 2,
-   "reason": "",
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "Gone Deville, Akpossoul, Lost Heroes",
    "subtitle": "",
    "footer": "",
@@ -14399,29 +14685,14 @@
    "title": "Tiga",
    "venue": "Stereo",
    "time": "22:00 → 22:00",
-   "tier": 2,
-   "reason": "Plateau dense",
+   "tier": 3,
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "Priori, musa, Èbony",
    "subtitle": "",
    "footer": "",
    "footer2": "",
    "photo": "https://i.scdn.co/image/ab6761610000e5eb4cadec9a07cd964d1420a7bc",
    "event_id": "18b7a9ca8d47"
-  },
-  {
-   "kind": "event",
-   "day": "SAM 5 DEC",
-   "title": "HALO",
-   "venue": "Bar Datcha",
-   "time": "22:00 → 03:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "HEY: ALBERT",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5ebf24b13888650d71e050092b9",
-   "event_id": "c4719dd08d9a"
   },
   {
    "kind": "event",
@@ -14460,7 +14731,7 @@
    "venue": "Newspeak",
    "time": "22:00 → 03:00",
    "tier": 2,
-   "reason": "",
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "",
    "subtitle": "",
    "footer": "",
@@ -14470,27 +14741,12 @@
   },
   {
    "kind": "event",
-   "day": "SAM 12 DEC",
-   "title": "Midnight Mass",
-   "venue": "Le Red Room",
-   "time": "22:00 → 03:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5eb07d236ee61152b4fad8b1e6a",
-   "event_id": "b957e7777232"
-  },
-  {
-   "kind": "event",
    "day": "LUN 14 DEC",
    "title": "Unkle",
    "venue": "Theatre Fairmount",
    "time": "20:00",
    "tier": 2,
-   "reason": "",
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "",
    "subtitle": "",
    "footer": "",
@@ -14505,7 +14761,7 @@
    "venue": "Newspeak",
    "time": "19:30 → 23:30",
    "tier": 2,
-   "reason": "",
+   "reason": "Premier passage en ville depuis 3 mois",
    "supports": "",
    "subtitle": "",
    "footer": "",
@@ -14515,26 +14771,11 @@
   },
   {
    "kind": "event",
-   "day": "SAM 26 DEC",
-   "title": "Jade",
-   "venue": "Bar Datcha",
-   "time": "23:00 → 06:00",
-   "tier": 2,
-   "reason": "",
-   "supports": "Datcha Nonstop: Latex Destiny, Terre, Syana",
-   "subtitle": "",
-   "footer": "",
-   "footer2": "",
-   "photo": "https://i.scdn.co/image/ab6761610000e5ebb6fff16f1d7f5569cbdf42ac",
-   "event_id": "abe9bea2e37f"
-  },
-  {
-   "kind": "event",
    "day": "MAR 29 DEC",
    "title": "Josh Baker",
    "venue": "New City Gas",
    "time": "21:00 → 03:00",
-   "tier": 2,
+   "tier": 3,
    "reason": "",
    "supports": "Jay Pryor, Mezz",
    "subtitle": "",
@@ -14542,6 +14783,51 @@
    "footer2": "",
    "photo": "https://i.scdn.co/image/ab6761610000e5ebe5cc0458e5c13ef8ab6c2441",
    "event_id": "606036914856"
+  },
+  {
+   "kind": "event",
+   "day": "MER 30 DEC",
+   "title": "Maddix",
+   "venue": "New City Gas",
+   "time": "21:00 → 03:00",
+   "tier": 3,
+   "reason": "",
+   "supports": "",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5eb9ab91aa3f20c72d710b5090e",
+   "event_id": "25fac6fb3265"
+  },
+  {
+   "kind": "event",
+   "day": "JEU 31 DEC",
+   "title": "Bakermat",
+   "venue": "New City Gas",
+   "time": "21:00 → 03:00",
+   "tier": 3,
+   "reason": "DJ set",
+   "supports": "Vandelux (DJ set), NYE 2027: Bakermat, Stef Agostino",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5ebdc73b337b677f8ccf91b2ae3",
+   "event_id": "fd0bbe7fdeeb"
+  },
+  {
+   "kind": "event",
+   "day": "JEU 31 DEC",
+   "title": "John Digweed",
+   "venue": "Stereo",
+   "time": "01:00 → 09:00",
+   "tier": 2,
+   "reason": "",
+   "supports": "Simply City",
+   "subtitle": "",
+   "footer": "",
+   "footer2": "",
+   "photo": "https://i.scdn.co/image/ab6761610000e5eb4ef0189e07eec59460b46c17",
+   "event_id": "dff3783b17c3"
   }
  ]
 }
