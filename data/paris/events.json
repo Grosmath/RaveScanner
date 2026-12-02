@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-12-02T06:38:29Z",
+ "generated_at": "2026-12-02T16:41:05Z",
  "city": "paris",
  "city_label": "Paris",
  "timezone": "Europe/Paris",
@@ -14,7 +14,7 @@
   {
    "id": "ra",
    "ok": true,
-   "events": 338
+   "events": 344
   },
   {
    "id": "dice",
@@ -38,12 +38,12 @@
   "central-chapelle",
   "la-bellevilloise",
   "le-trabendo",
+  "cabaret-sauvage",
   "panic-room",
   "le-grand-dome",
   "parc-des-expositions",
   "petit-bain",
   "la-station-gare-des-mines",
-  "cabaret-sauvage",
   "la-cite-fertile",
   "cite-de-la-musique",
   "le-211",
@@ -79,6 +79,7 @@
   "eglise-saint-eustache",
   "badaboum",
   "la-marbrerie",
+  "lafayette-anticipations",
   "la-gare-le-gore",
   "point-ephemere",
   "djoon",
@@ -579,6 +580,16 @@
     "experimental",
     "bass"
    ]
+  },
+  {
+   "id": "lafayette-anticipations",
+   "name": "Lafayette Anticipations",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
   },
   {
    "id": "le-211",
@@ -1770,6 +1781,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178716ecb2671c823080c46f7dc",
+   "known": false
+  },
+  {
+   "id": "aya",
+   "name": "aya",
+   "tier": 0,
+   "score": 28,
+   "popularity": 28,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/e14b14bdf96203da42eb8f64f2db26bc/250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -3078,6 +3099,16 @@
    "known": false
   },
   {
+   "id": "eargasm-god",
+   "name": "EARGASM GOD",
+   "tier": 0,
+   "score": 49,
+   "popularity": 49,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17828c68a7dbd00250ff707f42c",
+   "known": false
+  },
+  {
    "id": "echonomist",
    "name": "Echonomist",
    "tier": 0,
@@ -3245,6 +3276,16 @@
    "popularity": 14,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178dc7c96d0cdec99a1985dfca1",
+   "known": false
+  },
+  {
+   "id": "emilija",
+   "name": "EMILIJA",
+   "tier": 0,
+   "score": 28,
+   "popularity": 28,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178bde57b9556f7ae291fd0cbfb",
    "known": false
   },
   {
@@ -4214,6 +4255,16 @@
    "known": false
   },
   {
+   "id": "jacidorex",
+   "name": "Jacidorex",
+   "tier": 0,
+   "score": 43,
+   "popularity": 43,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178fd14920e0eff08b195e6f077",
+   "known": false
+  },
+  {
    "id": "jacklyn",
    "name": "Jacklyn",
    "tier": 0,
@@ -4341,6 +4392,26 @@
    "popularity": 42,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f178d7c7de6782f5f79be339bd0e",
+   "known": false
+  },
+  {
+   "id": "jennifer-walton",
+   "name": "Jennifer Walton",
+   "tier": 0,
+   "score": 12,
+   "popularity": 12,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1789c1fba00174a096718553027",
+   "known": false
+  },
+  {
+   "id": "jeremy-underground",
+   "name": "Jeremy Underground",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -4604,6 +4675,16 @@
    "known": false
   },
   {
+   "id": "kavari",
+   "name": "KAVARI",
+   "tier": 0,
+   "score": 33,
+   "popularity": 33,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178b2ec025b873da3100982bc0f",
+   "known": false
+  },
+  {
    "id": "keeno",
    "name": "Keeno",
    "tier": 0,
@@ -4621,6 +4702,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f1786a5842b1bf24514647248da3",
+   "known": false
+  },
+  {
+   "id": "kelman-duran",
+   "name": "Kelman Duran",
+   "tier": 0,
+   "score": 20,
+   "popularity": 20,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17868d67d1f2ed1d5c83118f910",
    "known": false
   },
   {
@@ -5304,16 +5395,6 @@
    "known": false
   },
   {
-   "id": "m-o-n-a",
-   "name": "M O N A (US)",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
    "id": "m3hm3t",
    "name": "M3HM3T",
    "tier": 0,
@@ -5596,6 +5677,16 @@
    "known": false
   },
   {
+   "id": "maruwa",
+   "name": "Maruwa",
+   "tier": 0,
+   "score": 28,
+   "popularity": 28,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17880022f1f782ef56aa29c5282",
+   "known": false
+  },
+  {
    "id": "maryu",
    "name": "Maryu",
    "tier": 0,
@@ -5706,6 +5797,16 @@
    "known": false
   },
   {
+   "id": "melanin",
+   "name": "MELANIN",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist/50a605cb3a0d50a89f9cbe89b9f6297e/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
    "id": "melody-ra",
    "name": "Melody RA",
    "tier": 0,
@@ -5776,6 +5877,16 @@
    "known": false
   },
   {
+   "id": "microplastics",
+   "name": "Microplastics",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851358636d686ddd3bc41fff930",
+   "known": false
+  },
+  {
    "id": "midland",
    "name": "Midland",
    "tier": 0,
@@ -5796,6 +5907,16 @@
    "known": false
   },
   {
+   "id": "mika-oki",
+   "name": "Mika Oki",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851e97cb68501f6211809c83f97",
+   "known": false
+  },
+  {
    "id": "mila-dietrich",
    "name": "Mila Dietrich",
    "tier": 0,
@@ -5808,16 +5929,6 @@
   {
    "id": "mila-moja",
    "name": "MILA MOJA",
-   "tier": 0,
-   "score": 8,
-   "popularity": null,
-   "genres": [],
-   "image": "",
-   "known": false
-  },
-  {
-   "id": "mimi-melanin",
-   "name": "MIMI MELANIN",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -5943,6 +6054,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://cdn-images.dzcdn.net/images/artist/56c083e950b5c2e993051162d8262098/250x250-000000-80-0-0.jpg",
+   "known": false
+  },
+  {
+   "id": "mona-2",
+   "name": "Mona (2)",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -6299,6 +6420,16 @@
    "known": false
   },
   {
+   "id": "o-b-f",
+   "name": "O.B.F",
+   "tier": 0,
+   "score": 58,
+   "popularity": 58,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1782c870d65a4841b3f91d98f94",
+   "known": false
+  },
+  {
    "id": "obscure-shape",
    "name": "Obscure Shape",
    "tier": 0,
@@ -6569,6 +6700,16 @@
    "known": false
   },
   {
+   "id": "pawlowski",
+   "name": "Pawlowski (UK)",
+   "tier": 0,
+   "score": 50,
+   "popularity": 50,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f17851730d15e0d2c636a02e9361",
+   "known": false
+  },
+  {
    "id": "peaksou",
    "name": "PEAKSOU",
    "tier": 0,
@@ -6686,6 +6827,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d00004851879624fe742aa29cabbc4b57",
+   "known": false
+  },
+  {
+   "id": "pitaya-soundsystem",
+   "name": "Pitaya Soundsystem",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -7449,16 +7600,6 @@
    "known": false
   },
   {
-   "id": "soul-wun",
-   "name": "Soul Wun",
-   "tier": 0,
-   "score": 62,
-   "popularity": 62,
-   "genres": [],
-   "image": "https://i.scdn.co/image/ab6761610000f178f5b5e8b0cc9282142594d3c9",
-   "known": false
-  },
-  {
    "id": "sous-le-radar-club-02-joe-la-panic",
    "name": "SOUS LE RADAR CLUB #02 - JOE LA PANIC",
    "tier": 0,
@@ -7561,6 +7702,16 @@
   {
    "id": "stella-k",
    "name": "Stella K",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "sto",
+   "name": "STO (FR)",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -8665,8 +8816,12 @@
      "billing": "headliner"
     }
    ],
-   "genres": [],
-   "families": [],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
    "price_min": null,
    "currency": "CAD",
    "ticket_url": "https://ra.co/events/2597380",
@@ -9056,13 +9211,13 @@
      "billing": "support"
     },
     {
-     "artist_id": "mimi-melanin",
-     "name": "MIMI MELANIN",
+     "artist_id": "teddy-kitano",
+     "name": "Teddy Kitano",
      "billing": "support"
     },
     {
-     "artist_id": "teddy-kitano",
-     "name": "Teddy Kitano",
+     "artist_id": "melanin",
+     "name": "MELANIN",
      "billing": "support"
     }
    ],
@@ -13400,8 +13555,8 @@
      "billing": "headliner"
     },
     {
-     "artist_id": "m-o-n-a",
-     "name": "M O N A (US)",
+     "artist_id": "mona-2",
+     "name": "Mona (2)",
      "billing": "support"
     },
     {
@@ -17924,8 +18079,8 @@
    }
   },
   {
-   "id": "fbd21a8fc67c",
-   "title": "Miracles Residency with Helen Island & Low Lack",
+   "id": "41eea793e1dd",
+   "title": "Miracles Residency with Helen Island & Low Jack",
    "venue_id": "le-poisson-volant",
    "night": "2026-12-18",
    "start": "2026-12-18T23:59:00.000",
@@ -19835,6 +19990,10 @@
     {
      "id": "ra",
      "url": "https://ra.co/events/2597021"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2595504"
     }
    ],
    "interest": {
@@ -21175,6 +21334,54 @@
    }
   },
   {
+   "id": "2d6734913a11",
+   "title": "Pitaya Soundsystem invites: Jeremy Underground",
+   "venue_id": "rex-club",
+   "night": "2027-01-08",
+   "start": "2027-01-08T23:59:00.000",
+   "end": "2027-01-09T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "jeremy-underground",
+     "name": "Jeremy Underground",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "pitaya-soundsystem",
+     "name": "Pitaya Soundsystem",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "disco"
+   ],
+   "families": [
+    "House",
+    "Disco & funk"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2599049",
+   "event_url": "https://ra.co/events/2599049",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599049"
+    }
+   ],
+   "interest": {
+    "score": 24,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Jeremy Underground (8)",
+     "lieu : Rex Club (palier 3)"
+    ]
+   }
+  },
+  {
    "id": "60a5f6512d44",
    "title": "F.E.G Take Over",
    "venue_id": "point-ephemere",
@@ -21400,6 +21607,59 @@
     "reasons": [
      "tête d'affiche : Mac Declos (42)",
      "lieu : Élysée Montmartre (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "ff19d0991f70",
+   "title": "3 ans Deepsea Grooves: Mad Rey, Maruwa, Sto, Unagi",
+   "venue_id": "rex-club",
+   "night": "2027-01-09",
+   "start": "2027-01-09T23:59:00.000",
+   "end": "2027-01-10T07:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "mad-rey",
+     "name": "Mad Rey",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "maruwa",
+     "name": "Maruwa",
+     "billing": "support"
+    },
+    {
+     "artist_id": "sto",
+     "name": "STO (FR)",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "house",
+    "minimal"
+   ],
+   "families": [
+    "Techno",
+    "House"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "https://ra.co/events/2598087",
+   "event_url": "https://ra.co/events/2598087",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2598087"
+    }
+   ],
+   "interest": {
+    "score": 40,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Mad Rey (30)",
+     "lieu : Rex Club (palier 3)"
     ]
    }
   },
@@ -22691,6 +22951,67 @@
    }
   },
   {
+   "id": "4ebbd0b9f7d9",
+   "title": "PHANTOM x 23:59 - EARGASM GOD INVITES Jacidorex, PAWLOWSKI, EMILIJA & Life is Hard",
+   "venue_id": "phantom-paris",
+   "night": "2027-01-30",
+   "start": "2027-01-30T23:00:00.000",
+   "end": "2027-01-31T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "pawlowski",
+     "name": "Pawlowski (UK)",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "eargasm-god",
+     "name": "EARGASM GOD",
+     "billing": "support"
+    },
+    {
+     "artist_id": "jacidorex",
+     "name": "Jacidorex",
+     "billing": "support"
+    },
+    {
+     "artist_id": "emilija",
+     "name": "EMILIJA",
+     "billing": "support"
+    },
+    {
+     "artist_id": "life-is-hard",
+     "name": "Life is Hard",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599203",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599203"
+    }
+   ],
+   "interest": {
+    "score": 45,
+    "tier": 1,
+    "reasons": [
+     "tête d'affiche : Pawlowski (UK) (50)",
+     "lieu : Phantom, Paris (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "a368a62e2fba",
    "title": "Acid Arab - Zénith Paris - La Villette",
    "venue_id": "zenith-paris-la-villette",
@@ -22895,6 +23216,87 @@
     "reasons": [
      "tête d'affiche : Locky (71)",
      "lieu : Sacré (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "90aeebc95362",
+   "title": "Festival Closer Music 2027",
+   "venue_id": "lafayette-anticipations",
+   "night": "2027-02-05",
+   "start": "2027-02-05T19:00:00.000",
+   "end": "2027-02-06T23:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "kavari",
+     "name": "KAVARI",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "aya",
+     "name": "aya",
+     "billing": "support"
+    },
+    {
+     "artist_id": "kelman-duran",
+     "name": "Kelman Duran",
+     "billing": "support"
+    },
+    {
+     "artist_id": "jennifer-walton",
+     "name": "Jennifer Walton",
+     "billing": "support"
+    },
+    {
+     "artist_id": "microplastics",
+     "name": "Microplastics",
+     "billing": "support"
+    },
+    {
+     "artist_id": "sebastien-forrester",
+     "name": "Sébastien Forrester",
+     "billing": "support"
+    },
+    {
+     "artist_id": "mika-oki",
+     "name": "Mika Oki",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "club",
+    "hardcore",
+    "bass",
+    "experimental"
+   ],
+   "families": [
+    "Électro & bass",
+    "Trance & hard",
+    "Pop & club",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599021",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599021"
+    },
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599021"
+    }
+   ],
+   "interest": {
+    "score": 30,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : KAVARI (33)",
+     "lieu : Lafayette Anticipations (palier 1)"
     ]
    }
   },
@@ -23130,47 +23532,6 @@
     "reasons": [
      "tête d'affiche : Julian Fijma (69)",
      "lieu : Rex Club (palier 3)"
-    ]
-   }
-  },
-  {
-   "id": "a40e33e62def",
-   "title": "Sacré présente: Soul Wun & Monsamp",
-   "venue_id": "sacre",
-   "night": "2027-02-19",
-   "start": "2027-02-19T23:30:00.000",
-   "end": "2027-02-20T06:00:00.000",
-   "lineup": [
-    {
-     "artist_id": "soul-wun",
-     "name": "Soul Wun",
-     "billing": "headliner"
-    }
-   ],
-   "genres": [
-    "house"
-   ],
-   "families": [
-    "House"
-   ],
-   "price_min": null,
-   "currency": "CAD",
-   "ticket_url": "https://ra.co/events/2584736",
-   "event_url": "https://ra.co/events/2584736",
-   "image": "",
-   "status": "confirmed",
-   "sources": [
-    {
-     "id": "ra",
-     "url": "https://ra.co/events/2584736"
-    }
-   ],
-   "interest": {
-    "score": 57,
-    "tier": 2,
-    "reasons": [
-     "tête d'affiche : Soul Wun (62)",
-     "lieu : Sacré (palier 2)"
     ]
    }
   },
@@ -23801,6 +24162,49 @@
     "reasons": [
      "tête d'affiche : Pony Pony Run Run (51)",
      "lieu : Le Trianon (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "fd931ea3b2d2",
+   "title": "Dubquake Paris - O.B.F Sound System",
+   "venue_id": "cabaret-sauvage",
+   "night": "2027-03-27",
+   "start": "2027-03-27T23:59:00.000",
+   "end": "2027-03-28T06:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "o-b-f",
+     "name": "O.B.F",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "bass",
+    "dub"
+   ],
+   "families": [
+    "Électro & bass",
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599081",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599081"
+    }
+   ],
+   "interest": {
+    "score": 54,
+    "tier": 2,
+    "reasons": [
+     "tête d'affiche : O.B.F (58)",
+     "lieu : Cabaret Sauvage (palier 2)"
     ]
    }
   },
@@ -24448,6 +24852,13 @@
    "night": "2026-12-17",
    "venue": "Panic Room",
    "photo": "https://cdn-images.dzcdn.net/images/artist/79c7be70b8f4862162ca035e81aca189/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": "fd931ea3b2d2",
+   "name": "O.B.F",
+   "night": "2027-03-27",
+   "venue": "Cabaret Sauvage",
+   "photo": "https://i.scdn.co/image/ab6761610000f1782c870d65a4841b3f91d98f94"
   },
   {
    "id": "cf3288eba4d2",

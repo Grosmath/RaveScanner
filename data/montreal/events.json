@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "engine_version": "0.1.0",
- "generated_at": "2026-12-02T06:37:11Z",
+ "generated_at": "2026-12-02T16:40:28Z",
  "city": "montreal",
  "city_label": "Montréal",
  "timezone": "America/Toronto",
@@ -14,7 +14,7 @@
   {
    "id": "ra",
    "ok": true,
-   "events": 179
+   "events": 185
   },
   {
    "id": "piknic",
@@ -49,10 +49,10 @@
   "salon-daome",
   "sat",
   "studio-td",
+  "le-red-room",
   "s-a-t",
   "systeme",
   "bar-datcha",
-  "le-red-room",
   "entrepots-dominion",
   "vino-disco",
   "club-soda",
@@ -69,7 +69,9 @@
   "kabinet",
   "cabaret-berlin",
   "le-ritz",
+  "atelier-des-chronotopies-urbaines",
   "sans-soleil",
+  "le-mal-necessaire",
   "100lux",
   "ctrllab-art-house-and-gallery",
   "la-recre",
@@ -77,12 +79,23 @@
   "red-roof-church",
   "tba-5720-rue-st-andre",
   "bily-kun",
-  "tba-check-description"
+  "tba-check-description",
+  "world-creation-studio"
  ],
  "venues": [
   {
    "id": "100lux",
    "name": "100Lux",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "atelier-des-chronotopies-urbaines",
+   "name": "Atelier des chronotopies urbaines",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -278,6 +291,16 @@
   {
    "id": "le-balcon",
    "name": "Le Balcon",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "le-mal-necessaire",
+   "name": "Le Mal Nécessaire",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -526,6 +549,16 @@
   {
    "id": "vino-disco",
    "name": "Vino Disco",
+   "type": "club",
+   "tier": 1,
+   "capacity": null,
+   "address": "",
+   "url": "",
+   "genres": []
+  },
+  {
+   "id": "world-creation-studio",
+   "name": "World Creation Studio",
    "type": "club",
    "tier": 1,
    "capacity": null,
@@ -946,6 +979,16 @@
    "known": false
   },
   {
+   "id": "bj-holy",
+   "name": "BJ Holy",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f1785ce9f4abd3888a594870266c",
+   "known": false
+  },
+  {
    "id": "blanke",
    "name": "Blanke",
    "tier": 0,
@@ -983,6 +1026,16 @@
    "popularity": 17,
    "genres": [],
    "image": "https://i.scdn.co/image/ab6761610000f17894e104c1947a5ca117dec173",
+   "known": false
+  },
+  {
+   "id": "boogaloo-jones",
+   "name": "Boogaloo Jones",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
    "known": false
   },
   {
@@ -1679,6 +1732,16 @@
    "known": false
   },
   {
+   "id": "echange-nocturne",
+   "name": "Échange Nocturne",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "ekho",
    "name": "Ekho",
    "tier": 0,
@@ -1789,6 +1852,16 @@
    "known": false
   },
   {
+   "id": "esprit-libre",
+   "name": "ESPRIT LIBRE",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485135e2b5dd7b8c886f35dd1795",
+   "known": false
+  },
+  {
    "id": "esther-cote",
    "name": "Esther Côté",
    "tier": 0,
@@ -1826,6 +1899,16 @@
    "popularity": 0,
    "genres": [],
    "image": "https://i.scdn.co/image/ab67616d0000485116bd549b4c50d4bf11e345c7",
+   "known": false
+  },
+  {
+   "id": "faire-le-club",
+   "name": "Faire le club",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
    "known": false
   },
   {
@@ -2604,6 +2687,16 @@
    "known": false
   },
   {
+   "id": "kanatonik",
+   "name": "Kanatonik",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485167f0135ca5814b84e0a3f720",
+   "known": false
+  },
+  {
    "id": "katamina",
    "name": "Katamina",
    "tier": 0,
@@ -3000,6 +3093,16 @@
    "known": false
   },
   {
+   "id": "making-the-club",
+   "name": "Making the Club",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
    "id": "manuel-falardeau",
    "name": "Manuel Falardeau",
    "tier": 0,
@@ -3304,7 +3407,7 @@
   },
   {
    "id": "nicky",
-   "name": "nicky_",
+   "name": "Nicky",
    "tier": 0,
    "score": 8,
    "popularity": null,
@@ -3654,6 +3757,26 @@
    ],
    "image": "https://i.scdn.co/image/ab6761610000f178cef61d36357ff9586c4b7d3b",
    "known": true
+  },
+  {
+   "id": "producing-the-party",
+   "name": "Producing the Party!",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
+  },
+  {
+   "id": "produire-la-fete",
+   "name": "produire la fête!",
+   "tier": 0,
+   "score": 8,
+   "popularity": null,
+   "genres": [],
+   "image": "",
+   "known": false
   },
   {
    "id": "puggy-beales",
@@ -4136,6 +4259,16 @@
    "known": false
   },
   {
+   "id": "tati-au-miel",
+   "name": "Tati au Miel",
+   "tier": 0,
+   "score": 0,
+   "popularity": 0,
+   "genres": [],
+   "image": "https://i.scdn.co/image/ab6761610000f178b70557c442f0f76c332d8d7c",
+   "known": false
+  },
+  {
    "id": "tchrlz",
    "name": "TCHRLZ",
    "tier": 0,
@@ -4571,6 +4704,190 @@
    }
   },
   {
+   "id": "134c662a450b",
+   "title": "Making the Club, Producing the Party! / Faire le club, produire la fête!",
+   "venue_id": "atelier-des-chronotopies-urbaines",
+   "night": "2026-12-02",
+   "start": "2026-12-02T18:00:00.000",
+   "end": "2026-12-02T20:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "making-the-club",
+     "name": "Making the Club",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "producing-the-party",
+     "name": "Producing the Party!",
+     "billing": "support"
+    },
+    {
+     "artist_id": "faire-le-club",
+     "name": "Faire le club",
+     "billing": "support"
+    },
+    {
+     "artist_id": "produire-la-fete",
+     "name": "produire la fête!",
+     "billing": "support"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599066",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599066"
+    }
+   ],
+   "interest": {
+    "score": 13,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Making the Club (8)",
+     "lieu : Atelier des chronotopies urbaines (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "ed5cf26e6dae",
+   "title": "Down2Techno: Esprit Libre, Kanatonik, Trigalm",
+   "venue_id": "le-red-room",
+   "night": "2026-12-02",
+   "start": "2026-12-02T22:00:00.000",
+   "end": "2026-12-03T03:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "esprit-libre",
+     "name": "ESPRIT LIBRE",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "kanatonik",
+     "name": "Kanatonik",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "techno"
+   ],
+   "families": [
+    "Techno"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599070",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599070"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : ESPRIT LIBRE (0)",
+     "lieu : Le Red Room (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "e42541039f9e",
+   "title": "Nicky",
+   "venue_id": "le-mal-necessaire",
+   "night": "2026-12-02",
+   "start": "2026-12-02T10:00:00.000",
+   "end": "2026-12-03T02:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "nicky",
+     "name": "Nicky",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "bass",
+    "club"
+   ],
+   "families": [
+    "Électro & bass",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599496",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599496"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Nicky (8)",
+     "lieu : Le Mal Nécessaire (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "a958ed38f836",
+   "title": "Boogaloo Jones",
+   "venue_id": "le-mal-necessaire",
+   "night": "2026-12-02",
+   "start": "2026-12-02T17:00:00.000",
+   "end": "2026-12-02T22:00:00.000",
+   "lineup": [
+    {
+     "artist_id": "boogaloo-jones",
+     "name": "Boogaloo Jones",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [
+    "hip-hop",
+    "house"
+   ],
+   "families": [
+    "House",
+    "Pop & club"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599491",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599491"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Boogaloo Jones (0)",
+     "lieu : Le Mal Nécessaire (palier 1)"
+    ]
+   }
+  },
+  {
    "id": "158a862cec79",
    "title": "Festival De La House",
    "venue_id": "ausgang-plaza",
@@ -4893,6 +5210,89 @@
     "reasons": [
      "tête d'affiche : Gene Tellem (0)",
      "lieu : Ausgang Plaza (palier 2)"
+    ]
+   }
+  },
+  {
+   "id": "adc4164f0ed9",
+   "title": "Échange Nocturne",
+   "venue_id": "atelier-des-chronotopies-urbaines",
+   "night": "2026-12-03",
+   "start": "2026-12-03T18:00:00.000",
+   "end": "2026-12-03T20:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "echange-nocturne",
+     "name": "Échange Nocturne",
+     "billing": "headliner"
+    }
+   ],
+   "genres": [],
+   "families": [],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599061",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599061"
+    }
+   ],
+   "interest": {
+    "score": 12,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Échange Nocturne (8)",
+     "lieu : Atelier des chronotopies urbaines (palier 1)"
+    ]
+   }
+  },
+  {
+   "id": "60b863d22072",
+   "title": "Tati au Miel / BJ Holy / Event – present form(s)",
+   "venue_id": "world-creation-studio",
+   "night": "2026-12-03",
+   "start": "2026-12-03T21:00:00.000",
+   "end": "2026-12-03T23:30:00.000",
+   "lineup": [
+    {
+     "artist_id": "tati-au-miel",
+     "name": "Tati au Miel",
+     "billing": "headliner"
+    },
+    {
+     "artist_id": "bj-holy",
+     "name": "BJ Holy",
+     "billing": "support"
+    }
+   ],
+   "genres": [
+    "experimental"
+   ],
+   "families": [
+    "Expérimental"
+   ],
+   "price_min": null,
+   "currency": "CAD",
+   "ticket_url": "",
+   "event_url": "https://ra.co/events/2599094",
+   "image": "",
+   "status": "confirmed",
+   "sources": [
+    {
+     "id": "ra",
+     "url": "https://ra.co/events/2599094"
+    }
+   ],
+   "interest": {
+    "score": 6,
+    "tier": 0,
+    "reasons": [
+     "tête d'affiche : Tati au Miel (0)",
+     "lieu : World Creation Studio (palier 1)"
     ]
    }
   },
@@ -8754,7 +9154,7 @@
    "lineup": [
     {
      "artist_id": "nicky",
-     "name": "nicky_",
+     "name": "Nicky",
      "billing": "headliner"
     },
     {
@@ -8798,7 +9198,7 @@
     "score": 12,
     "tier": 0,
     "reasons": [
-     "tête d'affiche : nicky_ (8)",
+     "tête d'affiche : Nicky (8)",
      "lieu : Système (palier 1)"
     ]
    }
